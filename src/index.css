@@ -1,0 +1,62 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-ar: 'Noto Sans Arabic', 'Inter', system-ui, sans-serif;
+  --font-de: 'Inter', 'Noto Sans Arabic', system-ui, sans-serif;
+  --color-bg: #0b0b12;
+  --color-surface: #171722;
+  --color-surface-2: #222232;
+  --color-ink: #f4f4f8;
+  --color-muted: #a3a3b8;
+  --color-accent: #f5b041;
+  --color-mafia: #8b1e2d;
+  --color-impostor: #6d3fc0;
+  --color-headsup: #0f8a6a;
+  --color-whoamong: #c2541b;
+  --color-wyr: #1f6fb5;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-ar);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+/* Safe-area aware page padding (notch + home indicator). */
+.safe-page {
+  padding-top: max(env(safe-area-inset-top), 1rem);
+  padding-bottom: max(env(safe-area-inset-bottom), 1rem);
+  padding-inline-start: max(env(safe-area-inset-left), 1rem);
+  padding-inline-end: max(env(safe-area-inset-right), 1rem);
+}
+
+/* Spec: no long-press menu, magnifier or text selection on the reveal card. */
+.reveal-card {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: none;
+}
+
+.btn {
+  min-height: 56px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
