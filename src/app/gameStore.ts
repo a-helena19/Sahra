@@ -1,0 +1,46 @@
+import { create } from 'zustand';
+import { createJSONStorage, persist } from 'zustand/middleware';
+import type { DemoGame } from '../features/demo/types';
+import { onResume } from '../features/reveal/engine';
+import { onResumeVote } from '../features/vote/engine';
+
+/** The game in progress. Persisted after every change so iOS killing the app loses nothing. */
+export type ActiveGame = { kind: 'demo'; route: '/demo'; data: DemoGame };
+
+interface GameStore {
+  active: ActiveGame | null;
+  start: (g: ActiveGame) => void;
+  update: (fn: (g: ActiveGame) => ActiveGame) => void;
+  end: () => void;
+}
+
+/** Never resume straight into a secret screen (card, ballot). */
+export function sanitizeOnResume(g: ActiveGame | null): ActiveGame | null {
+  if (!g) return g;
+  if (g.kind === 'demo') {
+    const d = g.data;
+    return { ...g, data: { ...d, reveal: onResume(d.reveal), vote: d.vote ? onResumeVote(d.vote) : null } };
+  }
+  return g;
+}
+
+export const useGameStore = create<GameStore>()(
+  persist(
+    (set) => ({
+      active: null,
+      start: (g) => set({ active: g }),
+      update: (fn) => set((s) => (s.active ? { active: fn(s.active) } : s)),
+      end: () => set({ active: null }),
+    }),
+    {
+      name: 'sahra-active-game',
+      version: 1,
+      storage: createJSONStorage(() => localStorage),
+      partialize: (s) => ({ active: s.active }),
+      merge: (persisted, current) => ({
+        ...current,
+        active: sanitizeOnResume((persisted as { active?: ActiveGame | null } | undefined)?.active ?? null),
+      }),
+    },
+  ),
+);

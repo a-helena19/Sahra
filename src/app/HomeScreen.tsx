@@ -1,60 +1,142 @@
-import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { BiText } from '../components/BiText';
+import { Button, Screen } from '../components/ui';
+import { useGameStore } from './gameStore';
+import { useRoster } from '../db/players';
 
-/** Phase 0 placeholder home: proves install, fonts, RTL/LTR and offline mode. */
+const GAMES = [
+  {
+    id: 'impostor',
+    ar: 'امبوستر',
+    de: 'Impostor',
+    line: 'الكل يعرف الكلمة… إلا واحد',
+    players: '3+',
+    color: 'var(--color-impostor)',
+  },
+  {
+    id: 'mafia',
+    ar: 'مافيا',
+    de: 'Mafia',
+    line: 'المدينة ضد المافيا',
+    players: '5+',
+    color: 'var(--color-mafia)',
+  },
+  {
+    id: 'headsup',
+    ar: 'خمّنها',
+    de: 'Errate es',
+    line: 'الجوال على الجبين',
+    players: '4+',
+    color: 'var(--color-headsup)',
+  },
+  {
+    id: 'whoAmong',
+    ar: 'مين فينا؟',
+    de: 'Wer von uns?',
+    line: 'صوّت على أصحابك',
+    players: '4+',
+    color: 'var(--color-whoamong)',
+  },
+  {
+    id: 'wyr',
+    ar: 'لو خيّروك',
+    de: 'Würdest du eher?',
+    line: 'خياران وتوقّع الأغلبية',
+    players: '3+',
+    color: 'var(--color-wyr)',
+  },
+] as const;
+
 export function HomeScreen() {
-  const online = useOnline();
-  const standalone =
-    typeof window !== 'undefined' &&
-    (window.matchMedia?.('(display-mode: standalone)').matches ||
-      (navigator as Navigator & { standalone?: boolean }).standalone === true);
+  const active = useGameStore((s) => s.active);
+  const end = useGameStore((s) => s.end);
+  const roster = useRoster();
 
   return (
-    <main className="safe-page mx-auto flex min-h-full max-w-md flex-col gap-6">
-      <header className="pt-6 text-center">
+    <Screen>
+      <header className="pt-4 text-center">
         <BiText ar="سهرة" de="Spieleabend" size="card" as="h1" />
       </header>
 
-      <section className="rounded-2xl bg-surface p-5">
-        <BiText ar="أهلاً وسهلاً!" de="Herzlich willkommen!" size="lg" />
-        <p className="mt-3 text-center text-muted">نسخة تجريبية (المرحلة 0) — الألعاب قادمة قريباً.</p>
-      </section>
+      {active && (
+        <section
+          className="flex flex-col gap-2 rounded-2xl bg-accent/15 p-4 ring-2 ring-accent"
+          data-testid="resume-banner"
+        >
+          <p className="text-lg font-bold">في لعبة جارية</p>
+          <div className="flex gap-2">
+            <Link
+              to={active.route}
+              className="btn grid flex-1 place-items-center rounded-2xl bg-accent font-bold text-black"
+            >
+              متابعة اللعبة
+            </Link>
+            <Button variant="secondary" onClick={() => window.confirm('إنهاء اللعبة الجارية؟') && end()}>
+              إنهاء
+            </Button>
+          </div>
+        </section>
+      )}
 
-      <ul className="flex flex-col gap-3 text-lg" data-testid="status">
-        <StatusRow ok={online} label={online ? 'متصل بالإنترنت' : 'بدون إنترنت — شغّال عادي'} />
-        <StatusRow ok={standalone} label={standalone ? 'مثبّت على الشاشة الرئيسية' : 'مفتوح من المتصفح'} />
+      <div className="grid grid-cols-3 gap-2">
+        <NavTile
+          to="/players"
+          icon="👥"
+          label="اللاعبون"
+          sub={roster ? `${roster.playing.length} يلعب` : ''}
+        />
+        <NavTile to="/scores" icon="🏆" label="النقاط" />
+        <NavTile to="/settings" icon="⚙️" label="الإعدادات" />
+      </div>
+
+      <ul className="flex flex-col gap-3">
+        {GAMES.map((g) => (
+          <li
+            key={g.id}
+            className="flex items-center gap-4 rounded-2xl bg-surface p-4 opacity-60"
+            style={{ borderInlineStart: `6px solid ${g.color}` }}
+          >
+            <div className="flex-1">
+              <p className="text-xl font-bold">
+                {g.ar}{' '}
+                <span lang="de" dir="ltr" className="font-de text-base font-normal text-muted">
+                  · {g.de}
+                </span>
+              </p>
+              <p className="text-muted">{g.line}</p>
+            </div>
+            <span className="text-sm text-muted">
+              <span dir="ltr">{g.players}</span> · قريباً
+            </span>
+          </li>
+        ))}
       </ul>
+
+      <Link
+        to="/demo"
+        className="btn grid place-items-center rounded-2xl border-2 border-dashed border-accent text-lg text-accent"
+      >
+        جولة تجريبية (كشف + تصويت)
+      </Link>
 
       <p className="mt-auto text-center text-sm text-muted" dir="ltr">
         v{__APP_VERSION__}
       </p>
-    </main>
+    </Screen>
   );
 }
 
-function StatusRow({ ok, label }: { ok: boolean; label: string }) {
+function NavTile({ to, icon, label, sub }: { to: string; icon: string; label: string; sub?: string }) {
   return (
-    <li className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3">
-      <span
-        aria-hidden
-        className={`inline-block size-3 rounded-full ${ok ? 'bg-emerald-400' : 'bg-amber-400'}`}
-      />
-      <span>{label}</span>
-    </li>
+    <Link
+      to={to}
+      className="flex min-h-20 flex-col items-center justify-center rounded-2xl bg-surface-2 p-2 text-center"
+    >
+      <span className="text-2xl" aria-hidden>
+        {icon}
+      </span>
+      <span className="font-bold">{label}</span>
+      {sub ? <span className="text-xs text-muted">{sub}</span> : null}
+    </Link>
   );
-}
-
-function useOnline() {
-  const [online, setOnline] = useState(() => navigator.onLine);
-  useEffect(() => {
-    const on = () => setOnline(true);
-    const off = () => setOnline(false);
-    window.addEventListener('online', on);
-    window.addEventListener('offline', off);
-    return () => {
-      window.removeEventListener('online', on);
-      window.removeEventListener('offline', off);
-    };
-  }, []);
-  return online;
 }

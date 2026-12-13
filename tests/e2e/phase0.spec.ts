@@ -42,7 +42,10 @@ test('works offline after first load (app, fonts)', async ({ page, context }) =>
   await context.setOffline(true);
   await page.reload();
   await expect(page.getByText('Spieleabend', { exact: true })).toBeVisible();
-  await expect(page.getByText('بدون إنترنت', { exact: false })).toBeVisible();
+  expect(await page.evaluate(() => navigator.onLine)).toBe(false);
+  // IndexedDB-backed screens work offline too.
+  await page.goto('./#/players');
+  await expect(page.getByLabel('اسم اللاعب')).toBeVisible();
 
   // Fonts came from the precache, not the network.
   const fontsOk = await page.evaluate(async () => {

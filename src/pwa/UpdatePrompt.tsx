@@ -1,4 +1,5 @@
 import { useRegisterSW } from 'virtual:pwa-register/react';
+import { useGameStore } from '../app/gameStore';
 
 /**
  * Service worker registration with registerType 'prompt':
@@ -11,7 +12,10 @@ export function UpdatePrompt() {
     updateServiceWorker,
   } = useRegisterSW();
 
-  if (!needRefresh) return null;
+  const inGame = useGameStore((st) => st.active !== null);
+
+  // Never offer an update in the middle of a game (it would reload the page).
+  if (!needRefresh || inGame) return null;
 
   return (
     <div
