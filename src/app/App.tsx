@@ -7,6 +7,7 @@ import { ScoresScreen } from '../features/scores/ScoresScreen';
 import { SettingsScreen } from '../features/settings/SettingsScreen';
 import { DemoScreen } from '../features/demo/DemoScreen';
 import { ImpostorScreen } from '../features/impostor/ImpostorScreen';
+import { MafiaScreen } from '../features/mafia/MafiaScreen';
 import { useGameStore } from './gameStore';
 
 /** iOS relaunches an installed PWA at its start URL: jump straight back into a running game. */
@@ -33,6 +34,7 @@ export function App() {
         <Route path="/settings" element={<SettingsScreen />} />
         <Route path="/demo" element={<DemoScreen />} />
         <Route path="/impostor" element={<ImpostorScreen />} />
+        <Route path="/mafia" element={<MafiaScreen />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       <UpdatePrompt />

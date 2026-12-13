@@ -2,13 +2,16 @@ import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import type { DemoGame } from '../features/demo/types';
 import type { ImpostorGame } from '../features/impostor/types';
+import type { MafiaGame } from '../features/mafia/types';
+import { closePanel } from '../features/mafia/engine';
 import { onResume } from '../features/reveal/engine';
 import { onResumeVote } from '../features/vote/engine';
 
 /** The game in progress. Persisted after every change so iOS killing the app loses nothing. */
 export type ActiveGame =
   | { kind: 'demo'; route: '/demo'; data: DemoGame }
-  | { kind: 'impostor'; route: '/impostor'; data: ImpostorGame };
+  | { kind: 'impostor'; route: '/impostor'; data: ImpostorGame }
+  | { kind: 'mafia'; route: '/mafia'; data: MafiaGame };
 
 interface GameStore {
   active: ActiveGame | null;
@@ -22,6 +25,8 @@ export function sanitizeOnResume(g: ActiveGame | null): ActiveGame | null {
   if (!g) return g;
   const d = g.data;
   const data = { ...d, reveal: onResume(d.reveal), vote: d.vote ? onResumeVote(d.vote) : null };
+  // A night panel is secret too: back to that player's handover screen.
+  if (g.kind === 'mafia') return { ...g, data: closePanel(data as MafiaGame) };
   return { ...g, data } as ActiveGame;
 }
 

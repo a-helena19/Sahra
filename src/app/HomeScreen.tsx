@@ -31,6 +31,7 @@ const GAMES: GameTile[] = [
     line: 'المدينة ضد المافيا',
     players: '5+',
     color: 'var(--color-mafia)',
+    to: '/mafia',
   },
   {
     id: 'headsup',

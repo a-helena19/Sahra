@@ -443,12 +443,10 @@ function RoundScore({
           <li key={p.id} className="flex min-h-12 items-center gap-3 rounded-xl bg-surface px-3">
             <PlayerChip name={p.name} color={p.color} size="sm" />
             {game.round.impostorIds.includes(p.id) && <span aria-label="امبوستر">🕵️</span>}
-            <span
-              className="ms-auto text-2xl font-bold tabular-nums"
-              dir="ltr"
-              data-testid={`points-${p.name}`}
-            >
-              +{points?.[p.id] ?? 0}
+            <span className="ms-auto text-2xl font-bold tabular-nums">
+              <span dir="ltr" data-testid={`points-${p.name}`}>
+                +{points?.[p.id] ?? 0}
+              </span>
             </span>
           </li>
         ))}

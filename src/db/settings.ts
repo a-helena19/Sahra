@@ -1,6 +1,7 @@
 import { useDbQuery } from './live';
 import { db } from './dexie';
 import type { ImpostorConfig } from '../features/impostor/types';
+import type { MafiaConfig } from '../features/mafia/types';
 
 export interface AppSettings {
   soundOn: boolean;
@@ -14,6 +15,9 @@ export interface AppSettings {
   /** Last Impostor setup (spec: remember last choices). */
   impostorConfig: ImpostorConfig | null;
   impostorLastCategory: string | null;
+  /** Last Mafia setup and human narrator. */
+  mafiaConfig: MafiaConfig | null;
+  mafiaNarratorId: string | null;
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
@@ -25,6 +29,8 @@ export const DEFAULT_SETTINGS: AppSettings = {
   currentSessionId: null,
   impostorConfig: null,
   impostorLastCategory: null,
+  mafiaConfig: null,
+  mafiaNarratorId: null,
 };
 
 export async function getSetting<K extends keyof AppSettings>(key: K): Promise<AppSettings[K]> {
