@@ -1,0 +1,1356 @@
+{
+  "category": {
+    "id": "countries",
+    "name": {
+      "ar": "دول",
+      "de": "Länder"
+    },
+    "icon": "🌍"
+  },
+  "words": [
+    {
+      "id": "countries-001",
+      "text": {
+        "ar": "ألمانيا",
+        "de": "Deutschland"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نظام",
+            "de": "Ordnung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "برلين",
+            "de": "Berlin"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-002",
+      "text": {
+        "ar": "فرنسا",
+        "de": "Frankreich"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "موضة",
+            "de": "Mode"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "برج إيفل",
+            "de": "Eiffelturm"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-003",
+      "text": {
+        "ar": "إيطاليا",
+        "de": "Italien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بيتزا",
+            "de": "Pizza"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "روما",
+            "de": "Rom"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-004",
+      "text": {
+        "ar": "إسبانيا",
+        "de": "Spanien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شمس",
+            "de": "Sonne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فلامنكو",
+            "de": "Flamenco"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-005",
+      "text": {
+        "ar": "بريطانيا",
+        "de": "Großbritannien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مطر",
+            "de": "Regen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لندن",
+            "de": "London"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-006",
+      "text": {
+        "ar": "اليونان",
+        "de": "Griechenland"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جزر",
+            "de": "Inseln"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أثينا",
+            "de": "Athen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-007",
+      "text": {
+        "ar": "تركيا",
+        "de": "Türkei"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سياحة",
+            "de": "Urlaub"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إسطنبول",
+            "de": "Istanbul"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-008",
+      "text": {
+        "ar": "مصر",
+        "de": "Ägypten"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تاريخ",
+            "de": "Geschichte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أهرامات",
+            "de": "Pyramiden"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-009",
+      "text": {
+        "ar": "المغرب",
+        "de": "Marokko"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ألوان",
+            "de": "Farben"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طاجين",
+            "de": "Tajine"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-010",
+      "text": {
+        "ar": "تونس",
+        "de": "Tunesien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شاطئ",
+            "de": "Strand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كسكس",
+            "de": "Couscous"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-011",
+      "text": {
+        "ar": "الجزائر",
+        "de": "Algerien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كسكس",
+            "de": "Couscous"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-012",
+      "text": {
+        "ar": "لبنان",
+        "de": "Libanon"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبال",
+            "de": "Berge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرز",
+            "de": "Zedern"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-013",
+      "text": {
+        "ar": "سوريا",
+        "de": "Syrien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ياسمين",
+            "de": "Jasmin"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دمشق",
+            "de": "Damaskus"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-014",
+      "text": {
+        "ar": "الأردن",
+        "de": "Jordanien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "البتراء",
+            "de": "Petra"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-015",
+      "text": {
+        "ar": "العراق",
+        "de": "Irak"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نهرين",
+            "de": "zwei Flüsse"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بغداد",
+            "de": "Bagdad"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-016",
+      "text": {
+        "ar": "السعودية",
+        "de": "Saudi-Arabien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تمر",
+            "de": "Datteln"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-017",
+      "text": {
+        "ar": "الإمارات",
+        "de": "Vereinigte Arabische Emirate"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أبراج",
+            "de": "Hochhäuser"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دبي",
+            "de": "Dubai"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-018",
+      "text": {
+        "ar": "قطر",
+        "de": "Katar"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كرة القدم",
+            "de": "Fußball"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "الدوحة",
+            "de": "Doha"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-019",
+      "text": {
+        "ar": "الكويت",
+        "de": "Kuwait"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حر",
+            "de": "Hitze"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أبراج",
+            "de": "Türme"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-020",
+      "text": {
+        "ar": "عمان",
+        "de": "Oman"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبال",
+            "de": "Berge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بخور",
+            "de": "Weihrauch"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-021",
+      "text": {
+        "ar": "اليمن",
+        "de": "Jemen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قهوة",
+            "de": "Kaffee"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبال",
+            "de": "Berge"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-022",
+      "text": {
+        "ar": "السودان",
+        "de": "Sudan"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نهر النيل",
+            "de": "Nil"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حرارة",
+            "de": "Hitze"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-023",
+      "text": {
+        "ar": "الولايات المتحدة",
+        "de": "USA"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "هوليوود",
+            "de": "Hollywood"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نيويورك",
+            "de": "New York"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-024",
+      "text": {
+        "ar": "كندا",
+        "de": "Kanada"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ثلج",
+            "de": "Schnee"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ورقة القيقب",
+            "de": "Ahornblatt"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-025",
+      "text": {
+        "ar": "المكسيك",
+        "de": "Mexiko"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قبعة كبيرة",
+            "de": "Sombrero"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تاكو",
+            "de": "Taco"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-026",
+      "text": {
+        "ar": "البرازيل",
+        "de": "Brasilien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كرة القدم",
+            "de": "Fußball"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كرنفال",
+            "de": "Karneval"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-027",
+      "text": {
+        "ar": "الأرجنتين",
+        "de": "Argentinien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رقص",
+            "de": "Tanz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تانغو",
+            "de": "Tango"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-028",
+      "text": {
+        "ar": "اليابان",
+        "de": "Japan"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تكنولوجيا",
+            "de": "Technik"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سوشي",
+            "de": "Sushi"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-029",
+      "text": {
+        "ar": "الصين",
+        "de": "China"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سور",
+            "de": "Mauer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "باندا",
+            "de": "Panda"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-030",
+      "text": {
+        "ar": "الهند",
+        "de": "Indien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ألوان",
+            "de": "Farben"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كاري",
+            "de": "Curry"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-031",
+      "text": {
+        "ar": "كوريا الجنوبية",
+        "de": "Südkorea"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "موسيقى",
+            "de": "Musik"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كيمتشي",
+            "de": "Kimchi"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-032",
+      "text": {
+        "ar": "أستراليا",
+        "de": "Australien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شاطئ",
+            "de": "Strand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كنغر",
+            "de": "Känguru"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-033",
+      "text": {
+        "ar": "روسيا",
+        "de": "Russland"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برد",
+            "de": "Kälte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "موسكو",
+            "de": "Moskau"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-034",
+      "text": {
+        "ar": "سويسرا",
+        "de": "Schweiz"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبال",
+            "de": "Berge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ساعات",
+            "de": "Uhren"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-035",
+      "text": {
+        "ar": "النمسا",
+        "de": "Österreich"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبال",
+            "de": "Berge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فيينا",
+            "de": "Wien"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-036",
+      "text": {
+        "ar": "هولندا",
+        "de": "Niederlande"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دراجات",
+            "de": "Fahrräder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "توليب",
+            "de": "Tulpen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "countries-037",
+      "text": {
+        "ar": "بلجيكا",
+        "de": "Belgien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوكولاتة",
+            "de": "Schokolade"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بروكسل",
+            "de": "Brüssel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-038",
+      "text": {
+        "ar": "السويد",
+        "de": "Schweden"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برد",
+            "de": "Kälte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أثاث",
+            "de": "Möbel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-039",
+      "text": {
+        "ar": "النرويج",
+        "de": "Norwegen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ثلج",
+            "de": "Schnee"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خلجان",
+            "de": "Fjorde"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-040",
+      "text": {
+        "ar": "الدنمارك",
+        "de": "Dänemark"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دراجات",
+            "de": "Fahrräder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مكعبات",
+            "de": "Bausteine"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-041",
+      "text": {
+        "ar": "فنلندا",
+        "de": "Finnland"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ساونا",
+            "de": "Sauna"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بحيرات",
+            "de": "Seen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-042",
+      "text": {
+        "ar": "البرتغال",
+        "de": "Portugal"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "محيط",
+            "de": "Ozean"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لشبونة",
+            "de": "Lissabon"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-043",
+      "text": {
+        "ar": "بولندا",
+        "de": "Polen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تاريخ",
+            "de": "Geschichte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وارسو",
+            "de": "Warschau"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-044",
+      "text": {
+        "ar": "أيرلندا",
+        "de": "Irland"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مطر",
+            "de": "Regen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-045",
+      "text": {
+        "ar": "آيسلندا",
+        "de": "Island"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "براكين",
+            "de": "Vulkane"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جليد",
+            "de": "Gletscher"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-046",
+      "text": {
+        "ar": "تايلاند",
+        "de": "Thailand"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شواطئ",
+            "de": "Strände"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فيلة",
+            "de": "Elefanten"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-047",
+      "text": {
+        "ar": "إندونيسيا",
+        "de": "Indonesien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جزر",
+            "de": "Inseln"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بالي",
+            "de": "Bali"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-048",
+      "text": {
+        "ar": "الفلبين",
+        "de": "Philippinen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جزر",
+            "de": "Inseln"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شواطئ",
+            "de": "Strände"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-049",
+      "text": {
+        "ar": "فيتنام",
+        "de": "Vietnam"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أرز",
+            "de": "Reis"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دراجات نارية",
+            "de": "Motorroller"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-050",
+      "text": {
+        "ar": "جنوب أفريقيا",
+        "de": "Südafrika"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سفاري",
+            "de": "Safari"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كيب تاون",
+            "de": "Kapstadt"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "countries-051",
+      "text": {
+        "ar": "كينيا",
+        "de": "Kenia"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سفاري",
+            "de": "Safari"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جري",
+            "de": "Laufen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-052",
+      "text": {
+        "ar": "نيجيريا",
+        "de": "Nigeria"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أفريقيا",
+            "de": "Afrika"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "موسيقى",
+            "de": "Musik"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-053",
+      "text": {
+        "ar": "نيوزيلندا",
+        "de": "Neuseeland"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خراف",
+            "de": "Schafe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طبيعة",
+            "de": "Natur"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-054",
+      "text": {
+        "ar": "البيرو",
+        "de": "Peru"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبال",
+            "de": "Berge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لاما",
+            "de": "Lama"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-055",
+      "text": {
+        "ar": "تشيلي",
+        "de": "Chile"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طويل",
+            "de": "lang"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبال",
+            "de": "Anden"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "countries-056",
+      "text": {
+        "ar": "كولومبيا",
+        "de": "Kolumbien"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قهوة",
+            "de": "Kaffee"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ورد",
+            "de": "Blumen"
+          }
+        }
+      ],
+      "difficulty": 3
+    }
+  ]
+}

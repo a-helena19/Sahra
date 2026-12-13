@@ -1,0 +1,1357 @@
+{
+  "category": {
+    "id": "fruits-veg",
+    "name": {
+      "ar": "فواكه وخضار",
+      "de": "Obst & Gemüse"
+    },
+    "icon": "🍎"
+  },
+  "words": [
+    {
+      "id": "fruits-veg-001",
+      "text": {
+        "ar": "تفاح",
+        "de": "Apfel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحة",
+            "de": "Gesundheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شجرة",
+            "de": "Baum"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-002",
+      "text": {
+        "ar": "موز",
+        "de": "Banane"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قرد",
+            "de": "Affe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أصفر",
+            "de": "Gelb"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-003",
+      "text": {
+        "ar": "برتقال",
+        "de": "Orange"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عصير",
+            "de": "Saft"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-004",
+      "text": {
+        "ar": "فراولة",
+        "de": "Erdbeere"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ربيع",
+            "de": "Frühling"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أحمر",
+            "de": "Rot"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-005",
+      "text": {
+        "ar": "عنب",
+        "de": "Weintrauben"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زبيب",
+            "de": "Rosinen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-006",
+      "text": {
+        "ar": "بطيخ",
+        "de": "Wassermelone"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بذور",
+            "de": "Kerne"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-007",
+      "text": {
+        "ar": "شمام",
+        "de": "Honigmelone"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حلاوة",
+            "de": "Süße"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-008",
+      "text": {
+        "ar": "مانجو",
+        "de": "Mango"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "استوائي",
+            "de": "tropisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عصير",
+            "de": "Saft"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-009",
+      "text": {
+        "ar": "أناناس",
+        "de": "Ananas"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "استوائي",
+            "de": "tropisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تاج",
+            "de": "Krone"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-010",
+      "text": {
+        "ar": "كرز",
+        "de": "Kirsche"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ربيع",
+            "de": "Frühling"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بذرة",
+            "de": "Kern"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-011",
+      "text": {
+        "ar": "خوخ",
+        "de": "Pfirsich"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زغب",
+            "de": "Flaum"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-012",
+      "text": {
+        "ar": "مشمش",
+        "de": "Aprikose"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مربى",
+            "de": "Marmelade"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-013",
+      "text": {
+        "ar": "إجاص",
+        "de": "Birne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خريف",
+            "de": "Herbst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شجرة",
+            "de": "Baum"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-014",
+      "text": {
+        "ar": "رمان",
+        "de": "Granatapfel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خريف",
+            "de": "Herbst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حبات",
+            "de": "Kerne"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-015",
+      "text": {
+        "ar": "تين",
+        "de": "Feige"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شجرة",
+            "de": "Baum"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-016",
+      "text": {
+        "ar": "تمر",
+        "de": "Dattel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نخلة",
+            "de": "Palme"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-017",
+      "text": {
+        "ar": "ليمون",
+        "de": "Zitrone"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حامض",
+            "de": "sauer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عصير",
+            "de": "Saft"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-018",
+      "text": {
+        "ar": "كيوي",
+        "de": "Kiwi"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نيوزيلندا",
+            "de": "Neuseeland"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-019",
+      "text": {
+        "ar": "أفوكادو",
+        "de": "Avocado"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحي",
+            "de": "gesund"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بذرة كبيرة",
+            "de": "großer Kern"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-020",
+      "text": {
+        "ar": "جوز الهند",
+        "de": "Kokosnuss"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شاطئ",
+            "de": "Strand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نخلة",
+            "de": "Palme"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-021",
+      "text": {
+        "ar": "توت أزرق",
+        "de": "Heidelbeere"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غابة",
+            "de": "Wald"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مافن",
+            "de": "Muffin"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-022",
+      "text": {
+        "ar": "توت العليق",
+        "de": "Himbeere"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غابة",
+            "de": "Wald"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أحمر",
+            "de": "Rot"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "fruits-veg-023",
+      "text": {
+        "ar": "بابايا",
+        "de": "Papaya"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "استوائي",
+            "de": "tropisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بذور سوداء",
+            "de": "schwarze Kerne"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "fruits-veg-024",
+      "text": {
+        "ar": "جوافة",
+        "de": "Guave"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "استوائي",
+            "de": "tropisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عصير",
+            "de": "Saft"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "fruits-veg-025",
+      "text": {
+        "ar": "يوسفي",
+        "de": "Mandarine"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قشر",
+            "de": "Schale"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-026",
+      "text": {
+        "ar": "جريب فروت",
+        "de": "Grapefruit"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حامض",
+            "de": "sauer"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-027",
+      "text": {
+        "ar": "بندورة",
+        "de": "Tomate",
+        "arAlt": "طماطم"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سلطة",
+            "de": "Salat"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أحمر",
+            "de": "Rot"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-028",
+      "text": {
+        "ar": "خيار",
+        "de": "Gurke"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سلطة",
+            "de": "Salat"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-029",
+      "text": {
+        "ar": "جزر",
+        "de": "Karotte"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عيون",
+            "de": "Augen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقرمش",
+            "de": "knackig"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-030",
+      "text": {
+        "ar": "بطاطا",
+        "de": "Kartoffel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تراب",
+            "de": "Erde"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مهروس",
+            "de": "Püree"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-031",
+      "text": {
+        "ar": "بصل",
+        "de": "Zwiebel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دموع",
+            "de": "Tränen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طبقات",
+            "de": "Schichten"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-032",
+      "text": {
+        "ar": "ثوم",
+        "de": "Knoblauch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رائحة",
+            "de": "Geruch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فص",
+            "de": "Zehe"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-033",
+      "text": {
+        "ar": "فلفل حلو",
+        "de": "Paprika"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ألوان",
+            "de": "Farben"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقرمش",
+            "de": "knackig"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-034",
+      "text": {
+        "ar": "فلفل حار",
+        "de": "Chili"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حرارة",
+            "de": "Hitze"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أحمر",
+            "de": "Rot"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-035",
+      "text": {
+        "ar": "باذنجان",
+        "de": "Aubergine"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مقلي",
+            "de": "frittiert"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بنفسجي",
+            "de": "Lila"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-036",
+      "text": {
+        "ar": "كوسا",
+        "de": "Zucchini"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "محشي",
+            "de": "gefüllt"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-037",
+      "text": {
+        "ar": "ملفوف",
+        "de": "Kohl"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أوراق",
+            "de": "Blätter"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-038",
+      "text": {
+        "ar": "قرنبيط",
+        "de": "Blumenkohl"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أبيض",
+            "de": "Weiß"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقلي",
+            "de": "frittiert"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-039",
+      "text": {
+        "ar": "بروكلي",
+        "de": "Brokkoli"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحة",
+            "de": "Gesundheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-040",
+      "text": {
+        "ar": "سبانخ",
+        "de": "Spinat"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قوة",
+            "de": "Kraft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أوراق",
+            "de": "Blätter"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-041",
+      "text": {
+        "ar": "خس",
+        "de": "Kopfsalat"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سندويش",
+            "de": "Sandwich"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-042",
+      "text": {
+        "ar": "بقدونس",
+        "de": "Petersilie"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تبولة",
+            "de": "Taboulé"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أعشاب",
+            "de": "Kräuter"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-043",
+      "text": {
+        "ar": "نعناع",
+        "de": "Minze"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شاي",
+            "de": "Tee"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "انتعاش",
+            "de": "Frische"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-044",
+      "text": {
+        "ar": "فطر",
+        "de": "Pilze"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غابة",
+            "de": "Wald"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رطوبة",
+            "de": "Feuchtigkeit"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-045",
+      "text": {
+        "ar": "ذرة",
+        "de": "Mais"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أصفر",
+            "de": "Gelb"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-046",
+      "text": {
+        "ar": "بازلاء",
+        "de": "Erbsen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قرون",
+            "de": "Schoten"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-047",
+      "text": {
+        "ar": "فاصوليا خضراء",
+        "de": "Grüne Bohnen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طبيخ",
+            "de": "Eintopf"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قرون",
+            "de": "Schoten"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-048",
+      "text": {
+        "ar": "شمندر",
+        "de": "Rote Bete"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سلطة",
+            "de": "Salat"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لون قوي",
+            "de": "kräftige Farbe"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "fruits-veg-049",
+      "text": {
+        "ar": "فجل",
+        "de": "Radieschen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حار",
+            "de": "scharf"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سلطة",
+            "de": "Salat"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-050",
+      "text": {
+        "ar": "كرفس",
+        "de": "Sellerie"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوربة",
+            "de": "Suppe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أعواد",
+            "de": "Stangen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "fruits-veg-051",
+      "text": {
+        "ar": "لفت",
+        "de": "Steckrübe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مخلل",
+            "de": "eingelegt"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "fruits-veg-052",
+      "text": {
+        "ar": "بطاطا حلوة",
+        "de": "Süßkartoffel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خريف",
+            "de": "Herbst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fruits-veg-053",
+      "text": {
+        "ar": "زيتون",
+        "de": "Oliven"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مالح",
+            "de": "salzig"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شجرة",
+            "de": "Baum"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "fruits-veg-054",
+      "text": {
+        "ar": "خرشوف",
+        "de": "Artischocke"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قلب",
+            "de": "Herz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أوراق",
+            "de": "Blätter"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "fruits-veg-055",
+      "text": {
+        "ar": "هليون",
+        "de": "Spargel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ربيع",
+            "de": "Frühling"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أعواد",
+            "de": "Stangen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "fruits-veg-056",
+      "text": {
+        "ar": "قرع",
+        "de": "Kürbis"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خريف",
+            "de": "Herbst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شوربة",
+            "de": "Suppe"
+          }
+        }
+      ],
+      "difficulty": 2
+    }
+  ]
+}

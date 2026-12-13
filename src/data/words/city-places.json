@@ -1,0 +1,1236 @@
+{
+  "category": {
+    "id": "city-places",
+    "name": {
+      "ar": "أماكن في المدينة",
+      "de": "Orte in der Stadt"
+    },
+    "icon": "🏙️"
+  },
+  "words": [
+    {
+      "id": "city-places-001",
+      "text": {
+        "ar": "مستشفى",
+        "de": "Krankenhaus"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طوارئ",
+            "de": "Notaufnahme"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سرير",
+            "de": "Bett"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-002",
+      "text": {
+        "ar": "مدرسة",
+        "de": "Schule"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جرس",
+            "de": "Klingel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-003",
+      "text": {
+        "ar": "جامعة",
+        "de": "Universität"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طلاب",
+            "de": "Studenten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "محاضرة",
+            "de": "Vorlesung"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-004",
+      "text": {
+        "ar": "مطعم",
+        "de": "Restaurant"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جوع",
+            "de": "Hunger"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قائمة طعام",
+            "de": "Speisekarte"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-005",
+      "text": {
+        "ar": "مقهى",
+        "de": "Café"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أصحاب",
+            "de": "Freunde"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فنجان",
+            "de": "Tasse"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-006",
+      "text": {
+        "ar": "سوبرماركت",
+        "de": "Supermarkt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تسوق",
+            "de": "Einkaufen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عربة",
+            "de": "Einkaufswagen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-007",
+      "text": {
+        "ar": "مخبز",
+        "de": "Bäckerei"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كعك",
+            "de": "Brötchen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-008",
+      "text": {
+        "ar": "صيدلية",
+        "de": "Apotheke"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دواء",
+            "de": "Medikament"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وصفة",
+            "de": "Rezept"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-009",
+      "text": {
+        "ar": "بنك",
+        "de": "Bank"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نقود",
+            "de": "Geld"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حساب",
+            "de": "Konto"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-010",
+      "text": {
+        "ar": "بريد",
+        "de": "Post"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رسائل",
+            "de": "Briefe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طوابع",
+            "de": "Briefmarken"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-011",
+      "text": {
+        "ar": "محطة قطار",
+        "de": "Bahnhof"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سفر",
+            "de": "Reise"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سكة",
+            "de": "Gleis"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-012",
+      "text": {
+        "ar": "مطار",
+        "de": "Flughafen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سفر",
+            "de": "Reise"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جواز سفر",
+            "de": "Reisepass"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-013",
+      "text": {
+        "ar": "موقف باص",
+        "de": "Bushaltestelle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "انتظار",
+            "de": "Warten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جدول",
+            "de": "Fahrplan"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-014",
+      "text": {
+        "ar": "محطة بنزين",
+        "de": "Tankstelle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سيارة",
+            "de": "Auto"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وقود",
+            "de": "Benzin"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-015",
+      "text": {
+        "ar": "مكتبة",
+        "de": "Bibliothek"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "هدوء",
+            "de": "Ruhe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رفوف",
+            "de": "Regale"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-016",
+      "text": {
+        "ar": "متحف",
+        "de": "Museum"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تاريخ",
+            "de": "Geschichte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تماثيل",
+            "de": "Statuen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-017",
+      "text": {
+        "ar": "سينما",
+        "de": "Kino"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فشار",
+            "de": "Popcorn"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شاشة",
+            "de": "Leinwand"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-018",
+      "text": {
+        "ar": "مسرح",
+        "de": "Theater"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ستارة",
+            "de": "Vorhang"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ممثلين",
+            "de": "Schauspieler"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-019",
+      "text": {
+        "ar": "حديقة عامة",
+        "de": "Park"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نزهة",
+            "de": "Spaziergang"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقعد",
+            "de": "Bank"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-020",
+      "text": {
+        "ar": "حديقة حيوانات",
+        "de": "Zoo"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أقفاص",
+            "de": "Käfige"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أسد",
+            "de": "Löwe"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-021",
+      "text": {
+        "ar": "ملعب",
+        "de": "Stadion"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جمهور",
+            "de": "Publikum"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مباراة",
+            "de": "Spiel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-022",
+      "text": {
+        "ar": "مسبح",
+        "de": "Schwimmbad"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "منقذ",
+            "de": "Bademeister"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-023",
+      "text": {
+        "ar": "نادي رياضي",
+        "de": "Fitnessstudio"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عضلات",
+            "de": "Muskeln"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أوزان",
+            "de": "Gewichte"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-024",
+      "text": {
+        "ar": "مول",
+        "de": "Einkaufszentrum"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تسوق",
+            "de": "Shopping"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "محلات",
+            "de": "Geschäfte"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-025",
+      "text": {
+        "ar": "سوق",
+        "de": "Markt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خضار",
+            "de": "Gemüse"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بائعين",
+            "de": "Händler"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-026",
+      "text": {
+        "ar": "مركز شرطة",
+        "de": "Polizeiwache"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قانون",
+            "de": "Gesetz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سجن",
+            "de": "Zelle"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-027",
+      "text": {
+        "ar": "مركز إطفاء",
+        "de": "Feuerwache"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إنذار",
+            "de": "Alarm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سيارة حمراء",
+            "de": "rotes Auto"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-028",
+      "text": {
+        "ar": "بلدية",
+        "de": "Rathaus"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أوراق",
+            "de": "Papiere"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "معاملات",
+            "de": "Anträge"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-029",
+      "text": {
+        "ar": "محكمة",
+        "de": "Gericht"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قاضي",
+            "de": "Richter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عدالة",
+            "de": "Justiz"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-030",
+      "text": {
+        "ar": "فندق",
+        "de": "Hotel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سفر",
+            "de": "Reise"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غرفة",
+            "de": "Zimmer"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-031",
+      "text": {
+        "ar": "مغسلة سيارات",
+        "de": "Autowäsche"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رغوة",
+            "de": "Schaum"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-032",
+      "text": {
+        "ar": "مصبغة",
+        "de": "Reinigung"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ملابس",
+            "de": "Kleidung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كي",
+            "de": "Bügeln"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "city-places-033",
+      "text": {
+        "ar": "صالون حلاقة",
+        "de": "Friseursalon"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مقص",
+            "de": "Schere"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مرآة",
+            "de": "Spiegel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-034",
+      "text": {
+        "ar": "محل ألعاب",
+        "de": "Spielzeugladen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أطفال",
+            "de": "Kinder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هدايا",
+            "de": "Geschenke"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-035",
+      "text": {
+        "ar": "محل ورد",
+        "de": "Blumenladen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حب",
+            "de": "Liebe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "باقة",
+            "de": "Strauß"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-036",
+      "text": {
+        "ar": "محل ملابس",
+        "de": "Modegeschäft"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تسوق",
+            "de": "Shopping"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غرفة قياس",
+            "de": "Umkleidekabine"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-037",
+      "text": {
+        "ar": "ملحمة",
+        "de": "Metzgerei"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوي",
+            "de": "Grillen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سكين",
+            "de": "Messer"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-038",
+      "text": {
+        "ar": "كراج",
+        "de": "Autowerkstatt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ميكانيكي",
+            "de": "Mechaniker"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زيت",
+            "de": "Öl"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-039",
+      "text": {
+        "ar": "موقف سيارات",
+        "de": "Parkplatz"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "زحمة",
+            "de": "Gedränge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عداد",
+            "de": "Parkuhr"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-040",
+      "text": {
+        "ar": "جسر",
+        "de": "Brücke"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نهر",
+            "de": "Fluss"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عبور",
+            "de": "Überqueren"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-041",
+      "text": {
+        "ar": "نفق",
+        "de": "Tunnel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ظلام",
+            "de": "Dunkelheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبل",
+            "de": "Berg"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-042",
+      "text": {
+        "ar": "إشارة مرور",
+        "de": "Ampel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أحمر",
+            "de": "Rot"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سيارات",
+            "de": "Autos"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "city-places-043",
+      "text": {
+        "ar": "ساحة",
+        "de": "Platz"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وسط المدينة",
+            "de": "Stadtmitte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تجمع",
+            "de": "Versammlung"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-044",
+      "text": {
+        "ar": "نافورة",
+        "de": "Brunnen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عملات",
+            "de": "Münzen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-045",
+      "text": {
+        "ar": "مدينة ملاهي",
+        "de": "Freizeitpark"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دوامة",
+            "de": "Karussell"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صراخ",
+            "de": "Kreischen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-046",
+      "text": {
+        "ar": "سجن",
+        "de": "Gefängnis"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قضبان",
+            "de": "Gitter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حارس",
+            "de": "Wärter"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "city-places-047",
+      "text": {
+        "ar": "مصنع",
+        "de": "Fabrik"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عمال",
+            "de": "Arbeiter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "آلات",
+            "de": "Maschinen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-048",
+      "text": {
+        "ar": "ميناء",
+        "de": "Hafen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سفن",
+            "de": "Schiffe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حاويات",
+            "de": "Container"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-049",
+      "text": {
+        "ar": "برج",
+        "de": "Turm"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ارتفاع",
+            "de": "Höhe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "منظر",
+            "de": "Aussicht"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-050",
+      "text": {
+        "ar": "روضة أطفال",
+        "de": "Kindergarten"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ألعاب",
+            "de": "Spiele"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "معلمة",
+            "de": "Erzieherin"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "city-places-051",
+      "text": {
+        "ar": "عيادة",
+        "de": "Arztpraxis"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "موعد",
+            "de": "Termin"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "انتظار",
+            "de": "Warten"
+          }
+        }
+      ],
+      "difficulty": 2
+    }
+  ]
+}

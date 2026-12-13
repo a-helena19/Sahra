@@ -1,0 +1,1236 @@
+{
+  "category": {
+    "id": "nature",
+    "name": {
+      "ar": "طبيعة وطقس",
+      "de": "Natur & Wetter"
+    },
+    "icon": "🌦️"
+  },
+  "words": [
+    {
+      "id": "nature-001",
+      "text": {
+        "ar": "شمس",
+        "de": "Sonne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حرارة",
+            "de": "Hitze"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-002",
+      "text": {
+        "ar": "مطر",
+        "de": "Regen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غيوم",
+            "de": "Wolken"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بلل",
+            "de": "Nässe"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-003",
+      "text": {
+        "ar": "ثلج",
+        "de": "Schnee"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أبيض",
+            "de": "Weiß"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-004",
+      "text": {
+        "ar": "غيوم",
+        "de": "Wolken"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سماء",
+            "de": "Himmel"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رمادي",
+            "de": "Grau"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-005",
+      "text": {
+        "ar": "رياح",
+        "de": "Wind"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خريف",
+            "de": "Herbst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طائرة ورقية",
+            "de": "Drachen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-006",
+      "text": {
+        "ar": "عاصفة",
+        "de": "Sturm"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خوف",
+            "de": "Angst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أشجار تسقط",
+            "de": "umgestürzte Bäume"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-007",
+      "text": {
+        "ar": "رعد",
+        "de": "Donner"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صوت عالي",
+            "de": "Lärm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مطر",
+            "de": "Regen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-008",
+      "text": {
+        "ar": "برق",
+        "de": "Blitz"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضوء",
+            "de": "Licht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عاصفة",
+            "de": "Sturm"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-009",
+      "text": {
+        "ar": "قوس قزح",
+        "de": "Regenbogen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ألوان",
+            "de": "Farben"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سماء",
+            "de": "Himmel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-010",
+      "text": {
+        "ar": "ضباب",
+        "de": "Nebel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رؤية",
+            "de": "Sicht"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-011",
+      "text": {
+        "ar": "صقيع",
+        "de": "Frost"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زجاج السيارة",
+            "de": "Autoscheibe"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-012",
+      "text": {
+        "ar": "إعصار",
+        "de": "Tornado"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دوران",
+            "de": "Drehung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دمار",
+            "de": "Zerstörung"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-013",
+      "text": {
+        "ar": "زلزال",
+        "de": "Erdbeben"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اهتزاز",
+            "de": "Wackeln"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرض",
+            "de": "Boden"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-014",
+      "text": {
+        "ar": "بركان",
+        "de": "Vulkan"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نار",
+            "de": "Feuer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حمم",
+            "de": "Lava"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-015",
+      "text": {
+        "ar": "جبل",
+        "de": "Berg"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تسلق",
+            "de": "Klettern"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قمة",
+            "de": "Gipfel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-016",
+      "text": {
+        "ar": "تلة",
+        "de": "Hügel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نزهة",
+            "de": "Spaziergang"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عشب",
+            "de": "Gras"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-017",
+      "text": {
+        "ar": "وادي",
+        "de": "Tal"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبال",
+            "de": "Berge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نهر",
+            "de": "Fluss"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-018",
+      "text": {
+        "ar": "نهر",
+        "de": "Fluss"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جسر",
+            "de": "Brücke"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-019",
+      "text": {
+        "ar": "بحيرة",
+        "de": "See"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "هدوء",
+            "de": "Ruhe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قارب",
+            "de": "Boot"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-020",
+      "text": {
+        "ar": "شلال",
+        "de": "Wasserfall"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صوت",
+            "de": "Rauschen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صخور",
+            "de": "Felsen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-021",
+      "text": {
+        "ar": "غابة",
+        "de": "Wald"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أشجار",
+            "de": "Bäume"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ذئب",
+            "de": "Wolf"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-022",
+      "text": {
+        "ar": "صحراء",
+        "de": "Wüste"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عطش",
+            "de": "Durst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رمل",
+            "de": "Sand"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-023",
+      "text": {
+        "ar": "واحة",
+        "de": "Oase"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نخيل",
+            "de": "Palmen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-024",
+      "text": {
+        "ar": "كهف",
+        "de": "Höhle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ظلام",
+            "de": "Dunkelheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صدى",
+            "de": "Echo"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-025",
+      "text": {
+        "ar": "جزيرة",
+        "de": "Insel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عزلة",
+            "de": "Einsamkeit"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-026",
+      "text": {
+        "ar": "شجرة",
+        "de": "Baum"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ظل",
+            "de": "Schatten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أغصان",
+            "de": "Äste"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-027",
+      "text": {
+        "ar": "وردة",
+        "de": "Rose"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حب",
+            "de": "Liebe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شوك",
+            "de": "Dornen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-028",
+      "text": {
+        "ar": "زهرة",
+        "de": "Blume"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ربيع",
+            "de": "Frühling"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رائحة",
+            "de": "Duft"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-029",
+      "text": {
+        "ar": "عشب",
+        "de": "Gras"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حديقة",
+            "de": "Garten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-030",
+      "text": {
+        "ar": "ورقة شجر",
+        "de": "Blatt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خريف",
+            "de": "Herbst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-031",
+      "text": {
+        "ar": "صخرة",
+        "de": "Felsen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ثقيل",
+            "de": "schwer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبل",
+            "de": "Berg"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-032",
+      "text": {
+        "ar": "رمل",
+        "de": "Sand"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شاطئ",
+            "de": "Strand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-033",
+      "text": {
+        "ar": "طين",
+        "de": "Schlamm"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مطر",
+            "de": "Regen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جزمة",
+            "de": "Stiefel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-034",
+      "text": {
+        "ar": "قمر",
+        "de": "Mond"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليل",
+            "de": "Nacht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هلال",
+            "de": "Sichel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-035",
+      "text": {
+        "ar": "نجمة",
+        "de": "Stern"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليل",
+            "de": "Nacht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سماء",
+            "de": "Himmel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "nature-036",
+      "text": {
+        "ar": "غروب",
+        "de": "Sonnenuntergang"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مساء",
+            "de": "Abend"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "برتقالي",
+            "de": "Orange"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-037",
+      "text": {
+        "ar": "شروق",
+        "de": "Sonnenaufgang"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أمل",
+            "de": "Hoffnung"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-038",
+      "text": {
+        "ar": "ندى",
+        "de": "Tau"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عشب",
+            "de": "Gras"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "nature-039",
+      "text": {
+        "ar": "موجة حر",
+        "de": "Hitzewelle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عرق",
+            "de": "Schweiß"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-040",
+      "text": {
+        "ar": "فيضان",
+        "de": "Überschwemmung"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مطر",
+            "de": "Regen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نهر",
+            "de": "Fluss"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-041",
+      "text": {
+        "ar": "جليد",
+        "de": "Glatteis"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برد",
+            "de": "Kälte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "انزلاق",
+            "de": "Ausrutschen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-042",
+      "text": {
+        "ar": "نهر جليدي",
+        "de": "Gletscher"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبال",
+            "de": "Berge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بطء",
+            "de": "Langsamkeit"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "nature-043",
+      "text": {
+        "ar": "كثبان رملية",
+        "de": "Sanddüne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ريح",
+            "de": "Wind"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "nature-044",
+      "text": {
+        "ar": "مستنقع",
+        "de": "Sumpf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضفادع",
+            "de": "Frösche"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طين",
+            "de": "Schlamm"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "nature-045",
+      "text": {
+        "ar": "غابة مطرية",
+        "de": "Regenwald"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "استوائي",
+            "de": "tropisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رطوبة",
+            "de": "Feuchtigkeit"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "nature-046",
+      "text": {
+        "ar": "سافانا",
+        "de": "Savanne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أفريقيا",
+            "de": "Afrika"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أسد",
+            "de": "Löwe"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "nature-047",
+      "text": {
+        "ar": "قطب شمالي",
+        "de": "Arktis"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برد",
+            "de": "Kälte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دب أبيض",
+            "de": "Eisbär"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "nature-048",
+      "text": {
+        "ar": "بركة",
+        "de": "Teich"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حديقة",
+            "de": "Garten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بط",
+            "de": "Enten"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-049",
+      "text": {
+        "ar": "نبع",
+        "de": "Quelle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماء صافي",
+            "de": "klares Wasser"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبل",
+            "de": "Berg"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "nature-050",
+      "text": {
+        "ar": "خريف",
+        "de": "Herbst"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مدرسة",
+            "de": "Schulanfang"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أوراق",
+            "de": "Blätter"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nature-051",
+      "text": {
+        "ar": "ربيع",
+        "de": "Frühling"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "زهور",
+            "de": "Blumen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دفء",
+            "de": "Wärme"
+          }
+        }
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,1260 @@
+{
+  "category": {
+    "id": "body",
+    "name": {
+      "ar": "جسم الإنسان",
+      "de": "Körper"
+    },
+    "icon": "🫀"
+  },
+  "words": [
+    {
+      "id": "body-001",
+      "text": {
+        "ar": "رأس",
+        "de": "Kopf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تفكير",
+            "de": "Denken"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شعر",
+            "de": "Haare"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-002",
+      "text": {
+        "ar": "شعر",
+        "de": "Haare"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حلاق",
+            "de": "Friseur"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مشط",
+            "de": "Kamm"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-003",
+      "text": {
+        "ar": "عين",
+        "de": "Auge"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نظر",
+            "de": "Sehen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دموع",
+            "de": "Tränen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-004",
+      "text": {
+        "ar": "أذن",
+        "de": "Ohr"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سمع",
+            "de": "Hören"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صوت",
+            "de": "Geräusch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-005",
+      "text": {
+        "ar": "أنف",
+        "de": "Nase"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رائحة",
+            "de": "Geruch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عطسة",
+            "de": "Niesen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-006",
+      "text": {
+        "ar": "فم",
+        "de": "Mund"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أكل",
+            "de": "Essen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كلام",
+            "de": "Sprechen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-007",
+      "text": {
+        "ar": "أسنان",
+        "de": "Zähne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ابتسامة",
+            "de": "Lächeln"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مضغ",
+            "de": "Kauen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-008",
+      "text": {
+        "ar": "لسان",
+        "de": "Zunge"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طعم",
+            "de": "Geschmack"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لعاب",
+            "de": "Speichel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-009",
+      "text": {
+        "ar": "شفايف",
+        "de": "Lippen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ابتسامة",
+            "de": "Lächeln"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بوسة",
+            "de": "Kuss"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-010",
+      "text": {
+        "ar": "وجه",
+        "de": "Gesicht"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مرآة",
+            "de": "Spiegel"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ملامح",
+            "de": "Züge"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-011",
+      "text": {
+        "ar": "رقبة",
+        "de": "Hals"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "زرافة",
+            "de": "Giraffe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شال",
+            "de": "Schal"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-012",
+      "text": {
+        "ar": "كتف",
+        "de": "Schulter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حمل",
+            "de": "Tragen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ذراع",
+            "de": "Arm"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-013",
+      "text": {
+        "ar": "ذراع",
+        "de": "Arm"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قوة",
+            "de": "Kraft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عضلات",
+            "de": "Muskeln"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-014",
+      "text": {
+        "ar": "يد",
+        "de": "Hand"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سلام",
+            "de": "Begrüßung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أصابع",
+            "de": "Finger"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-015",
+      "text": {
+        "ar": "إصبع",
+        "de": "Finger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عد",
+            "de": "Zählen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خاتم",
+            "de": "Ring"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-016",
+      "text": {
+        "ar": "ظفر",
+        "de": "Fingernagel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مقص",
+            "de": "Schere"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طلاء",
+            "de": "Lack"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-017",
+      "text": {
+        "ar": "صدر",
+        "de": "Brust"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تنفس",
+            "de": "Atmen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ضلوع",
+            "de": "Rippen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-018",
+      "text": {
+        "ar": "بطن",
+        "de": "Bauch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جوع",
+            "de": "Hunger"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حزام",
+            "de": "Gürtel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-019",
+      "text": {
+        "ar": "ظهر",
+        "de": "Rücken"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ألم",
+            "de": "Schmerzen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عمود فقري",
+            "de": "Wirbelsäule"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-020",
+      "text": {
+        "ar": "رجل",
+        "de": "Bein"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مشي",
+            "de": "Gehen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بنطلون",
+            "de": "Hose"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-021",
+      "text": {
+        "ar": "ركبة",
+        "de": "Knie"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سقوط",
+            "de": "Hinfallen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مفصل",
+            "de": "Gelenk"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-022",
+      "text": {
+        "ar": "قدم",
+        "de": "Fuß"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مشي",
+            "de": "Gehen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حذاء",
+            "de": "Schuh"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-023",
+      "text": {
+        "ar": "كعب",
+        "de": "Ferse"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حذاء",
+            "de": "Schuh"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خلف",
+            "de": "hinten"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-024",
+      "text": {
+        "ar": "أصابع القدم",
+        "de": "Zehen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جوارب",
+            "de": "Socken"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رمل",
+            "de": "Sand"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-025",
+      "text": {
+        "ar": "قلب",
+        "de": "Herz"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حب",
+            "de": "Liebe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نبض",
+            "de": "Puls"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-026",
+      "text": {
+        "ar": "رئتين",
+        "de": "Lunge"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تنفس",
+            "de": "Atmen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هواء",
+            "de": "Luft"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-027",
+      "text": {
+        "ar": "معدة",
+        "de": "Magen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جوع",
+            "de": "Hunger"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هضم",
+            "de": "Verdauung"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-028",
+      "text": {
+        "ar": "دماغ",
+        "de": "Gehirn"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ذكاء",
+            "de": "Intelligenz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أفكار",
+            "de": "Gedanken"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-029",
+      "text": {
+        "ar": "كبد",
+        "de": "Leber"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دم",
+            "de": "Blut"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عضو",
+            "de": "Organ"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "body-030",
+      "text": {
+        "ar": "كلية",
+        "de": "Niere"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عضو",
+            "de": "Organ"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "body-031",
+      "text": {
+        "ar": "عظم",
+        "de": "Knochen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كالسيوم",
+            "de": "Kalzium"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كلب",
+            "de": "Hund"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-032",
+      "text": {
+        "ar": "جلد",
+        "de": "Haut"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شمس",
+            "de": "Sonne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كريم",
+            "de": "Creme"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-033",
+      "text": {
+        "ar": "دم",
+        "de": "Blut"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أحمر",
+            "de": "Rot"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جرح",
+            "de": "Wunde"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-034",
+      "text": {
+        "ar": "عضلات",
+        "de": "Muskeln"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رياضة",
+            "de": "Sport"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قوة",
+            "de": "Kraft"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-035",
+      "text": {
+        "ar": "خد",
+        "de": "Wange"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خجل",
+            "de": "Erröten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حمرة",
+            "de": "Rouge"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-036",
+      "text": {
+        "ar": "جبين",
+        "de": "Stirn"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تفكير",
+            "de": "Nachdenken"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حرارة",
+            "de": "Fieber"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-037",
+      "text": {
+        "ar": "حاجب",
+        "de": "Augenbraue"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دهشة",
+            "de": "Staunen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شعر",
+            "de": "Haare"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-038",
+      "text": {
+        "ar": "رموش",
+        "de": "Wimpern"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماسكارا",
+            "de": "Mascara"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جفن",
+            "de": "Lid"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-039",
+      "text": {
+        "ar": "ذقن",
+        "de": "Kinn"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضربة",
+            "de": "Schlag"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وجه",
+            "de": "Gesicht"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-040",
+      "text": {
+        "ar": "لحية",
+        "de": "Bart"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رجال",
+            "de": "Männer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حلاقة",
+            "de": "Rasur"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "body-041",
+      "text": {
+        "ar": "شارب",
+        "de": "Schnurrbart"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رجال",
+            "de": "Männer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مشط",
+            "de": "Kamm"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-042",
+      "text": {
+        "ar": "خصر",
+        "de": "Taille"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رقص",
+            "de": "Tanz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حزام",
+            "de": "Gürtel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-043",
+      "text": {
+        "ar": "كوع",
+        "de": "Ellbogen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طاولة",
+            "de": "Tisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مفصل",
+            "de": "Gelenk"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-044",
+      "text": {
+        "ar": "معصم",
+        "de": "Handgelenk"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ساعة",
+            "de": "Uhr"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إسوارة",
+            "de": "Armband"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "body-045",
+      "text": {
+        "ar": "كاحل",
+        "de": "Knöchel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التواء",
+            "de": "Verstauchung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جوارب",
+            "de": "Socken"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "body-046",
+      "text": {
+        "ar": "فخذ",
+        "de": "Oberschenkel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جري",
+            "de": "Laufen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عضلة",
+            "de": "Muskel"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "body-047",
+      "text": {
+        "ar": "سرة",
+        "de": "Bauchnabel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صغير",
+            "de": "klein"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وسط",
+            "de": "Mitte"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "body-048",
+      "text": {
+        "ar": "حلق",
+        "de": "Rachen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برد",
+            "de": "Erkältung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بلع",
+            "de": "Schlucken"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "body-049",
+      "text": {
+        "ar": "لوزتين",
+        "de": "Mandeln"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "التهاب",
+            "de": "Entzündung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طبيب",
+            "de": "Arzt"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "body-050",
+      "text": {
+        "ar": "أعصاب",
+        "de": "Nerven"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "توتر",
+            "de": "Stress"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دماغ",
+            "de": "Gehirn"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "body-051",
+      "text": {
+        "ar": "هيكل عظمي",
+        "de": "Skelett"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "متحف",
+            "de": "Museum"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عظام",
+            "de": "Knochen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "body-052",
+      "text": {
+        "ar": "عرق",
+        "de": "Schweiß"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حر",
+            "de": "Hitze"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رياضة",
+            "de": "Sport"
+          }
+        }
+      ],
+      "difficulty": 2
+    }
+  ]
+}

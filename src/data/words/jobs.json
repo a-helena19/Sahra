@@ -1,0 +1,1428 @@
+{
+  "category": {
+    "id": "jobs",
+    "name": {
+      "ar": "مهن",
+      "de": "Berufe"
+    },
+    "icon": "👩‍⚕️"
+  },
+  "words": [
+    {
+      "id": "jobs-001",
+      "text": {
+        "ar": "طبيب",
+        "de": "Arzt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحة",
+            "de": "Gesundheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سماعة",
+            "de": "Stethoskop"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-002",
+      "text": {
+        "ar": "ممرض",
+        "de": "Krankenpfleger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رعاية",
+            "de": "Fürsorge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حقنة",
+            "de": "Spritze"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-003",
+      "text": {
+        "ar": "معلم",
+        "de": "Lehrer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مدرسة",
+            "de": "Schule"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سبورة",
+            "de": "Tafel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-004",
+      "text": {
+        "ar": "شرطي",
+        "de": "Polizist"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قانون",
+            "de": "Gesetz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سيارة دورية",
+            "de": "Streifenwagen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-005",
+      "text": {
+        "ar": "إطفائي",
+        "de": "Feuerwehrmann"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شجاعة",
+            "de": "Mut"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خرطوم",
+            "de": "Schlauch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-006",
+      "text": {
+        "ar": "طباخ",
+        "de": "Koch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مطعم",
+            "de": "Restaurant"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قبعة بيضاء",
+            "de": "weiße Mütze"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-007",
+      "text": {
+        "ar": "خباز",
+        "de": "Bäcker"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-008",
+      "text": {
+        "ar": "نجار",
+        "de": "Tischler"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خشب",
+            "de": "Holz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "منشار",
+            "de": "Säge"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-009",
+      "text": {
+        "ar": "حداد",
+        "de": "Schmied"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نار",
+            "de": "Feuer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مطرقة",
+            "de": "Hammer"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "jobs-010",
+      "text": {
+        "ar": "سباك",
+        "de": "Klempner"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أنابيب",
+            "de": "Rohre"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-011",
+      "text": {
+        "ar": "كهربائي",
+        "de": "Elektriker"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خطر",
+            "de": "Gefahr"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أسلاك",
+            "de": "Kabel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-012",
+      "text": {
+        "ar": "ميكانيكي",
+        "de": "Mechaniker"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سيارة",
+            "de": "Auto"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زيت",
+            "de": "Öl"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-013",
+      "text": {
+        "ar": "طيار",
+        "de": "Pilot"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سماء",
+            "de": "Himmel"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مطار",
+            "de": "Flughafen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-014",
+      "text": {
+        "ar": "مضيفة طيران",
+        "de": "Flugbegleiter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سفر",
+            "de": "Reise"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ابتسامة",
+            "de": "Lächeln"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-015",
+      "text": {
+        "ar": "سائق تاكسي",
+        "de": "Taxifahrer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "زحمة",
+            "de": "Stau"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عداد",
+            "de": "Taxameter"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-016",
+      "text": {
+        "ar": "محامي",
+        "de": "Anwalt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عدالة",
+            "de": "Gerechtigkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "محكمة",
+            "de": "Gericht"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-017",
+      "text": {
+        "ar": "قاضي",
+        "de": "Richter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عدالة",
+            "de": "Gerechtigkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مطرقة",
+            "de": "Hammer"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-018",
+      "text": {
+        "ar": "مهندس",
+        "de": "Ingenieur"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تصميم",
+            "de": "Entwurf"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خوذة",
+            "de": "Helm"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-019",
+      "text": {
+        "ar": "مهندس معماري",
+        "de": "Architekt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بناء",
+            "de": "Bau"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رسم",
+            "de": "Zeichnung"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-020",
+      "text": {
+        "ar": "عامل بناء",
+        "de": "Bauarbeiter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خوذة",
+            "de": "Helm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إسمنت",
+            "de": "Zement"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-021",
+      "text": {
+        "ar": "مزارع",
+        "de": "Bauer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أرض",
+            "de": "Feld"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جرار",
+            "de": "Traktor"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-022",
+      "text": {
+        "ar": "صياد سمك",
+        "de": "Fischer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شبكة",
+            "de": "Netz"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-023",
+      "text": {
+        "ar": "طبيب أسنان",
+        "de": "Zahnarzt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خوف",
+            "de": "Angst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ابتسامة",
+            "de": "Lächeln"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-024",
+      "text": {
+        "ar": "طبيب بيطري",
+        "de": "Tierarzt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مزرعة",
+            "de": "Bauernhof"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كلب",
+            "de": "Hund"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-025",
+      "text": {
+        "ar": "صيدلي",
+        "de": "Apotheker"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دواء",
+            "de": "Medikament"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وصفة",
+            "de": "Rezept"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-026",
+      "text": {
+        "ar": "حلاق",
+        "de": "Friseur"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شعر",
+            "de": "Haare"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقص",
+            "de": "Schere"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-027",
+      "text": {
+        "ar": "خياط",
+        "de": "Schneider"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قماش",
+            "de": "Stoff"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إبرة",
+            "de": "Nadel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-028",
+      "text": {
+        "ar": "مصور",
+        "de": "Fotograf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ذكريات",
+            "de": "Erinnerungen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كاميرا",
+            "de": "Kamera"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-029",
+      "text": {
+        "ar": "رسام",
+        "de": "Maler"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ألوان",
+            "de": "Farben"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فرشاة",
+            "de": "Pinsel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-030",
+      "text": {
+        "ar": "مغني",
+        "de": "Sänger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مسرح",
+            "de": "Bühne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ميكروفون",
+            "de": "Mikrofon"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-031",
+      "text": {
+        "ar": "ممثل",
+        "de": "Schauspieler"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فيلم",
+            "de": "Film"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مسرح",
+            "de": "Bühne"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-032",
+      "text": {
+        "ar": "صحفي",
+        "de": "Journalist"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أخبار",
+            "de": "Nachrichten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقابلة",
+            "de": "Interview"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-033",
+      "text": {
+        "ar": "ساعي بريد",
+        "de": "Briefträger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دراجة",
+            "de": "Fahrrad"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-034",
+      "text": {
+        "ar": "رائد فضاء",
+        "de": "Astronaut"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نجوم",
+            "de": "Sterne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صاروخ",
+            "de": "Rakete"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-035",
+      "text": {
+        "ar": "عالم",
+        "de": "Wissenschaftler"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تجربة",
+            "de": "Experiment"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مختبر",
+            "de": "Labor"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-036",
+      "text": {
+        "ar": "مبرمج",
+        "de": "Programmierer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حاسوب",
+            "de": "Computer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كود",
+            "de": "Code"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-037",
+      "text": {
+        "ar": "محاسب",
+        "de": "Buchhalter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أرقام",
+            "de": "Zahlen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ضرائب",
+            "de": "Steuern"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "jobs-038",
+      "text": {
+        "ar": "بائع",
+        "de": "Verkäufer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "محل",
+            "de": "Laden"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زبائن",
+            "de": "Kunden"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-039",
+      "text": {
+        "ar": "كاشير",
+        "de": "Kassierer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سوبرماركت",
+            "de": "Supermarkt"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نقود",
+            "de": "Geld"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-040",
+      "text": {
+        "ar": "نادل",
+        "de": "Kellner"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مطعم",
+            "de": "Restaurant"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صينية",
+            "de": "Tablett"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-041",
+      "text": {
+        "ar": "حارس أمن",
+        "de": "Wachmann"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليل",
+            "de": "Nacht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كاميرات",
+            "de": "Kameras"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-042",
+      "text": {
+        "ar": "بستاني",
+        "de": "Gärtner"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ورد",
+            "de": "Blumen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقص",
+            "de": "Schere"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-043",
+      "text": {
+        "ar": "عامل نظافة",
+        "de": "Reinigungskraft"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مكنسة",
+            "de": "Besen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-044",
+      "text": {
+        "ar": "دليل سياحي",
+        "de": "Reiseleiter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "آثار",
+            "de": "Sehenswürdigkeiten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خريطة",
+            "de": "Karte"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-045",
+      "text": {
+        "ar": "مترجم",
+        "de": "Übersetzer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لغات",
+            "de": "Sprachen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قاموس",
+            "de": "Wörterbuch"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-046",
+      "text": {
+        "ar": "مذيع",
+        "de": "Moderator"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إذاعة",
+            "de": "Radio"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ميكروفون",
+            "de": "Mikrofon"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-047",
+      "text": {
+        "ar": "مدرب",
+        "de": "Trainer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رياضة",
+            "de": "Sport"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صافرة",
+            "de": "Pfeife"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-048",
+      "text": {
+        "ar": "جزار",
+        "de": "Metzger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لحم",
+            "de": "Fleisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سكين",
+            "de": "Messer"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-049",
+      "text": {
+        "ar": "بائع خضار",
+        "de": "Gemüsehändler"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سوق",
+            "de": "Markt"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ميزان",
+            "de": "Waage"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-050",
+      "text": {
+        "ar": "ساحر",
+        "de": "Zauberer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سيرك",
+            "de": "Zirkus"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قبعة",
+            "de": "Hut"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-051",
+      "text": {
+        "ar": "مهرج",
+        "de": "Clown"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سيرك",
+            "de": "Zirkus"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أنف أحمر",
+            "de": "rote Nase"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jobs-052",
+      "text": {
+        "ar": "بحار",
+        "de": "Seemann"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سفينة",
+            "de": "Schiff"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-053",
+      "text": {
+        "ar": "قبطان",
+        "de": "Kapitän"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سفينة",
+            "de": "Schiff"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-054",
+      "text": {
+        "ar": "مربية",
+        "de": "Babysitter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أطفال",
+            "de": "Kinder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لعب",
+            "de": "Spielen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-055",
+      "text": {
+        "ar": "موسيقي",
+        "de": "Musiker"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حفلة",
+            "de": "Konzert"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "آلة",
+            "de": "Instrument"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-056",
+      "text": {
+        "ar": "كاتب",
+        "de": "Schriftsteller"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قلم",
+            "de": "Stift"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كتاب",
+            "de": "Buch"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "jobs-057",
+      "text": {
+        "ar": "ساعاتي",
+        "de": "Uhrmacher"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وقت",
+            "de": "Zeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عدسة",
+            "de": "Lupe"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "jobs-058",
+      "text": {
+        "ar": "نحات",
+        "de": "Bildhauer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حجر",
+            "de": "Stein"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إزميل",
+            "de": "Meißel"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "jobs-059",
+      "text": {
+        "ar": "عامل منجم",
+        "de": "Bergmann"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ظلام",
+            "de": "Dunkelheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خوذة",
+            "de": "Helm"
+          }
+        }
+      ],
+      "difficulty": 3
+    }
+  ]
+}

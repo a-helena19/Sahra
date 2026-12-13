@@ -1,0 +1,1236 @@
+{
+  "category": {
+    "id": "household",
+    "name": {
+      "ar": "أغراض البيت",
+      "de": "Haushalt"
+    },
+    "icon": "🛋️"
+  },
+  "words": [
+    {
+      "id": "household-001",
+      "text": {
+        "ar": "كنبة",
+        "de": "Sofa"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "راحة",
+            "de": "Gemütlichkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صالة",
+            "de": "Wohnzimmer"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-002",
+      "text": {
+        "ar": "سرير",
+        "de": "Bett"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نوم",
+            "de": "Schlaf"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غرفة",
+            "de": "Zimmer"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-003",
+      "text": {
+        "ar": "وسادة",
+        "de": "Kissen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نوم",
+            "de": "Schlaf"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ريش",
+            "de": "Federn"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-004",
+      "text": {
+        "ar": "بطانية",
+        "de": "Decke"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دفء",
+            "de": "Wärme"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-005",
+      "text": {
+        "ar": "خزانة",
+        "de": "Kleiderschrank"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غرفة نوم",
+            "de": "Schlafzimmer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شماعة",
+            "de": "Bügel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-006",
+      "text": {
+        "ar": "طاولة",
+        "de": "Tisch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عائلة",
+            "de": "Familie"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كراسي",
+            "de": "Stühle"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-007",
+      "text": {
+        "ar": "كرسي",
+        "de": "Stuhl"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جلوس",
+            "de": "Sitzen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرجل",
+            "de": "Beine"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-008",
+      "text": {
+        "ar": "مكتب",
+        "de": "Schreibtisch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "واجبات",
+            "de": "Hausaufgaben"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "درج",
+            "de": "Schublade"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-009",
+      "text": {
+        "ar": "رف كتب",
+        "de": "Bücherregal"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قراءة",
+            "de": "Lesen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خشب",
+            "de": "Holz"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-010",
+      "text": {
+        "ar": "سجادة",
+        "de": "Teppich"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أرض",
+            "de": "Boden"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ناعم",
+            "de": "weich"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-011",
+      "text": {
+        "ar": "ستارة",
+        "de": "Vorhang"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شباك",
+            "de": "Fenster"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ضوء",
+            "de": "Licht"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-012",
+      "text": {
+        "ar": "مرآة",
+        "de": "Spiegel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حمام",
+            "de": "Bad"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-013",
+      "text": {
+        "ar": "مصباح",
+        "de": "Lampe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليل",
+            "de": "Nacht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كهرباء",
+            "de": "Strom"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-014",
+      "text": {
+        "ar": "ثريا",
+        "de": "Kronleuchter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فخامة",
+            "de": "Luxus"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سقف",
+            "de": "Decke"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-015",
+      "text": {
+        "ar": "تلفزيون",
+        "de": "Fernseher"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مسلسل",
+            "de": "Serie"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شاشة",
+            "de": "Bildschirm"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-016",
+      "text": {
+        "ar": "ريموت",
+        "de": "Fernbedienung"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كسل",
+            "de": "Faulheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بطاريات",
+            "de": "Batterien"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-017",
+      "text": {
+        "ar": "ساعة حائط",
+        "de": "Wanduhr"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وقت",
+            "de": "Zeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عقارب",
+            "de": "Zeiger"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-018",
+      "text": {
+        "ar": "مكنسة",
+        "de": "Besen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غبار",
+            "de": "Staub"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرض",
+            "de": "Boden"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-019",
+      "text": {
+        "ar": "مكنسة كهربائية",
+        "de": "Staubsauger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضجيج",
+            "de": "Lärm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرض",
+            "de": "Boden"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-020",
+      "text": {
+        "ar": "ممسحة",
+        "de": "Wischmopp"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أرض",
+            "de": "Boden"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-021",
+      "text": {
+        "ar": "دلو",
+        "de": "Eimer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تنظيف",
+            "de": "Putzen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-022",
+      "text": {
+        "ar": "غسالة",
+        "de": "Waschmaschine"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ملابس",
+            "de": "Kleidung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دوران",
+            "de": "Schleudern"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-023",
+      "text": {
+        "ar": "مكواة",
+        "de": "Bügeleisen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قميص",
+            "de": "Hemd"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حرارة",
+            "de": "Hitze"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-024",
+      "text": {
+        "ar": "نشافة",
+        "de": "Wäschetrockner"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ملابس",
+            "de": "Kleidung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حرارة",
+            "de": "Hitze"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-025",
+      "text": {
+        "ar": "حبل غسيل",
+        "de": "Wäscheleine"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شمس",
+            "de": "Sonne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ملاقط",
+            "de": "Klammern"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-026",
+      "text": {
+        "ar": "ملقط غسيل",
+        "de": "Wäscheklammer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شمس",
+            "de": "Sonne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حبل",
+            "de": "Leine"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-027",
+      "text": {
+        "ar": "سلة غسيل",
+        "de": "Wäschekorb"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ملابس",
+            "de": "Kleidung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "متسخ",
+            "de": "schmutzig"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-028",
+      "text": {
+        "ar": "سلة مهملات",
+        "de": "Mülleimer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "زبالة",
+            "de": "Abfall"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كيس",
+            "de": "Tüte"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-029",
+      "text": {
+        "ar": "مفتاح",
+        "de": "Schlüssel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "باب",
+            "de": "Tür"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قفل",
+            "de": "Schloss"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-030",
+      "text": {
+        "ar": "جرس الباب",
+        "de": "Türklingel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضيوف",
+            "de": "Gäste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صوت",
+            "de": "Ton"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-031",
+      "text": {
+        "ar": "لوحة",
+        "de": "Bild"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حائط",
+            "de": "Wand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إطار",
+            "de": "Rahmen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-032",
+      "text": {
+        "ar": "مزهرية",
+        "de": "Vase"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ورد",
+            "de": "Blumen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-033",
+      "text": {
+        "ar": "نبتة",
+        "de": "Zimmerpflanze"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سقاية",
+            "de": "Gießen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أصيص",
+            "de": "Blumentopf"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-034",
+      "text": {
+        "ar": "شمعة",
+        "de": "Kerze"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عشاء",
+            "de": "Abendessen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نار",
+            "de": "Feuer"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-035",
+      "text": {
+        "ar": "مروحة",
+        "de": "Ventilator"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هواء",
+            "de": "Luft"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-036",
+      "text": {
+        "ar": "مكيف",
+        "de": "Klimaanlage"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "برد",
+            "de": "Kälte"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-037",
+      "text": {
+        "ar": "دفاية",
+        "de": "Heizung"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سخونة",
+            "de": "Wärme"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-038",
+      "text": {
+        "ar": "منبه",
+        "de": "Wecker"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رنين",
+            "de": "Klingeln"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-039",
+      "text": {
+        "ar": "شماعة",
+        "de": "Kleiderbügel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خزانة",
+            "de": "Schrank"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قميص",
+            "de": "Hemd"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-040",
+      "text": {
+        "ar": "مفرش طاولة",
+        "de": "Tischdecke"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عزيمة",
+            "de": "Einladung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قماش",
+            "de": "Stoff"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-041",
+      "text": {
+        "ar": "ممسحة أرجل",
+        "de": "Fußmatte"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "باب",
+            "de": "Tür"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وحل",
+            "de": "Schmutz"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-042",
+      "text": {
+        "ar": "رف أحذية",
+        "de": "Schuhregal"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مدخل",
+            "de": "Eingang"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خشب",
+            "de": "Holz"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-043",
+      "text": {
+        "ar": "مقبس كهرباء",
+        "de": "Steckdose"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حائط",
+            "de": "Wand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شاحن",
+            "de": "Ladegerät"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-044",
+      "text": {
+        "ar": "لمبة",
+        "de": "Glühbirne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضوء",
+            "de": "Licht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سقف",
+            "de": "Decke"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "household-045",
+      "text": {
+        "ar": "مفتاح كهرباء",
+        "de": "Lichtschalter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ظلام",
+            "de": "Dunkelheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حائط",
+            "de": "Wand"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-046",
+      "text": {
+        "ar": "ألبوم صور",
+        "de": "Fotoalbum"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ذكريات",
+            "de": "Erinnerungen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عائلة",
+            "de": "Familie"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-047",
+      "text": {
+        "ar": "كرسي هزاز",
+        "de": "Schaukelstuhl"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جدة",
+            "de": "Oma"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خشب",
+            "de": "Holz"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "household-048",
+      "text": {
+        "ar": "أرجوحة شبكية",
+        "de": "Hängematte"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حديقة",
+            "de": "Garten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نوم",
+            "de": "Schlaf"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "household-049",
+      "text": {
+        "ar": "مدفأة حطب",
+        "de": "Kamin"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دخان",
+            "de": "Rauch"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-050",
+      "text": {
+        "ar": "صندوق بريد",
+        "de": "Briefkasten"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ظرف",
+            "de": "Umschlag"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "household-051",
+      "text": {
+        "ar": "سلم",
+        "de": "Leiter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ارتفاع",
+            "de": "Höhe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "درجات",
+            "de": "Sprossen"
+          }
+        }
+      ],
+      "difficulty": 2
+    }
+  ]
+}

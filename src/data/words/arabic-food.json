@@ -1,0 +1,1236 @@
+{
+  "category": {
+    "id": "arabic-food",
+    "name": {
+      "ar": "أكلات عربية",
+      "de": "Arabisches Essen"
+    },
+    "icon": "🥙"
+  },
+  "words": [
+    {
+      "id": "arabic-food-001",
+      "text": {
+        "ar": "منسف",
+        "de": "Mansaf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضيوف",
+            "de": "Gäste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لبن",
+            "de": "Joghurt"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-002",
+      "text": {
+        "ar": "حمص",
+        "de": "Hummus"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طحينة",
+            "de": "Tahini"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-003",
+      "text": {
+        "ar": "فلافل",
+        "de": "Falafel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شارع",
+            "de": "Straße"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قلي",
+            "de": "Frittieren"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-004",
+      "text": {
+        "ar": "تبولة",
+        "de": "Taboulé"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بقدونس",
+            "de": "Petersilie"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-005",
+      "text": {
+        "ar": "فتوش",
+        "de": "Fattoush"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خفيف",
+            "de": "leicht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خبز محمص",
+            "de": "Röstbrot"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-006",
+      "text": {
+        "ar": "شاورما",
+        "de": "Schawarma"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليل",
+            "de": "Nacht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سيخ",
+            "de": "Spieß"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-007",
+      "text": {
+        "ar": "كبة",
+        "de": "Kibbeh"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عزيمة",
+            "de": "Einladung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "برغل",
+            "de": "Bulgur"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-008",
+      "text": {
+        "ar": "مقلوبة",
+        "de": "Maqluba"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عائلة",
+            "de": "Familie"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قدر",
+            "de": "Topf"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-009",
+      "text": {
+        "ar": "مسخن",
+        "de": "Musakhan"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بصل",
+            "de": "Zwiebeln"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-010",
+      "text": {
+        "ar": "ورق عنب",
+        "de": "Gefüllte Weinblätter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صبر",
+            "de": "Geduld"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لف",
+            "de": "Rollen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-011",
+      "text": {
+        "ar": "محشي كوسا",
+        "de": "Gefüllte Zucchini"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طبخ",
+            "de": "Kochen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرز",
+            "de": "Reis"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-012",
+      "text": {
+        "ar": "ملوخية",
+        "de": "Molokhia"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خضراء",
+            "de": "grün"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ثوم",
+            "de": "Knoblauch"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-013",
+      "text": {
+        "ar": "مجدرة",
+        "de": "Mujaddara"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بساطة",
+            "de": "Einfachheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عدس",
+            "de": "Linsen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-014",
+      "text": {
+        "ar": "فول مدمس",
+        "de": "Ful Medames"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زيت",
+            "de": "Öl"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-015",
+      "text": {
+        "ar": "شوربة عدس",
+        "de": "Linsensuppe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ليمون",
+            "de": "Zitrone"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-016",
+      "text": {
+        "ar": "كبسة",
+        "de": "Kabsa"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضيافة",
+            "de": "Gastfreundschaft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بهارات",
+            "de": "Gewürze"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-017",
+      "text": {
+        "ar": "مندي",
+        "de": "Mandi"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دخان",
+            "de": "Rauch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لحم",
+            "de": "Fleisch"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-018",
+      "text": {
+        "ar": "كفتة",
+        "de": "Kofta"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوي",
+            "de": "Grillen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لحم مفروم",
+            "de": "Hackfleisch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-019",
+      "text": {
+        "ar": "شيش طاووق",
+        "de": "Schisch Taouk"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حفلة",
+            "de": "Party"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دجاج",
+            "de": "Hähnchen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-020",
+      "text": {
+        "ar": "مشاوي",
+        "de": "Grillplatte"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رحلة",
+            "de": "Ausflug"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فحم",
+            "de": "Kohle"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-021",
+      "text": {
+        "ar": "مناقيش",
+        "de": "Manakish"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زعتر",
+            "de": "Za'atar"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-022",
+      "text": {
+        "ar": "فطاير",
+        "de": "Teigtaschen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سبانخ",
+            "de": "Spinat"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-023",
+      "text": {
+        "ar": "صفيحة",
+        "de": "Sfiha"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عجين",
+            "de": "Teig"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لحم",
+            "de": "Fleisch"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-024",
+      "text": {
+        "ar": "سمبوسة",
+        "de": "Sambousek"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مقرمش",
+            "de": "knusprig"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قلي",
+            "de": "Frittieren"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-025",
+      "text": {
+        "ar": "بابا غنوج",
+        "de": "Baba Ghanoush"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مقبلات",
+            "de": "Vorspeise"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "باذنجان",
+            "de": "Aubergine"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-026",
+      "text": {
+        "ar": "متبل",
+        "de": "Mutabbal"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مقبلات",
+            "de": "Vorspeise"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طحينة",
+            "de": "Tahini"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-027",
+      "text": {
+        "ar": "لبنة",
+        "de": "Labneh"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زيت زيتون",
+            "de": "Olivenöl"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-028",
+      "text": {
+        "ar": "حلومي",
+        "de": "Halloumi"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوي",
+            "de": "Grillen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبنة",
+            "de": "Käse"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-029",
+      "text": {
+        "ar": "فتة",
+        "de": "Fatteh"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عزيمة",
+            "de": "Einladung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خبز",
+            "de": "Brot"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-030",
+      "text": {
+        "ar": "شكشوكة",
+        "de": "Shakshuka"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بيض",
+            "de": "Eier"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-031",
+      "text": {
+        "ar": "كشري",
+        "de": "Koshari"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مصر",
+            "de": "Ägypten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "معكرونة",
+            "de": "Nudeln"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-032",
+      "text": {
+        "ar": "محمرة",
+        "de": "Muhammara"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حار",
+            "de": "scharf"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جوز",
+            "de": "Walnüsse"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-033",
+      "text": {
+        "ar": "مسقعة",
+        "de": "Musaqa'a"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صينية",
+            "de": "Blech"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "باذنجان",
+            "de": "Aubergine"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-034",
+      "text": {
+        "ar": "شيخ المحشي",
+        "de": "Scheich al-Mahschi"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "لحم",
+            "de": "Fleisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "باذنجان",
+            "de": "Aubergine"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-035",
+      "text": {
+        "ar": "ملفوف محشي",
+        "de": "Gefüllter Kohl"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرز",
+            "de": "Reis"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-036",
+      "text": {
+        "ar": "بامية",
+        "de": "Okra-Eintopf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مرق",
+            "de": "Brühe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بندورة",
+            "de": "Tomaten"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-037",
+      "text": {
+        "ar": "فاصوليا",
+        "de": "Bohneneintopf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مرق",
+            "de": "Brühe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرز",
+            "de": "Reis"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-038",
+      "text": {
+        "ar": "قدرة",
+        "de": "Qidra"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عزيمة",
+            "de": "Einladung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرز",
+            "de": "Reis"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-039",
+      "text": {
+        "ar": "زرب",
+        "de": "Zarb"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رمل",
+            "de": "Sand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بدو",
+            "de": "Beduinen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-040",
+      "text": {
+        "ar": "مرقوق",
+        "de": "Marquq"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عجين",
+            "de": "Teig"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-041",
+      "text": {
+        "ar": "جريش",
+        "de": "Jarish"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طبخ طويل",
+            "de": "langes Kochen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قمح",
+            "de": "Weizen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-042",
+      "text": {
+        "ar": "هريس",
+        "de": "Harees"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عزيمة",
+            "de": "Einladung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قمح",
+            "de": "Weizen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-043",
+      "text": {
+        "ar": "مطبق",
+        "de": "Mutabbaq"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شارع",
+            "de": "Straße"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بيض",
+            "de": "Eier"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-044",
+      "text": {
+        "ar": "كباب",
+        "de": "Kebab"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوي",
+            "de": "Grillen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سيخ",
+            "de": "Spieß"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-045",
+      "text": {
+        "ar": "عرايس",
+        "de": "Arayes"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خبز",
+            "de": "Brot"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لحم مفروم",
+            "de": "Hackfleisch"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-046",
+      "text": {
+        "ar": "سلطة عربية",
+        "de": "Arabischer Salat"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طازة",
+            "de": "frisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خيار",
+            "de": "Gurke"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "arabic-food-047",
+      "text": {
+        "ar": "مسبحة",
+        "de": "Msabbaha"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طحينة",
+            "de": "Tahini"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-048",
+      "text": {
+        "ar": "بطاطا حرة",
+        "de": "Batata Harra"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حار",
+            "de": "scharf"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كزبرة",
+            "de": "Koriander"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-049",
+      "text": {
+        "ar": "أرز بالشعيرية",
+        "de": "Reis mit Fadennudeln"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طبق جانبي",
+            "de": "Beilage"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زبدة",
+            "de": "Butter"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "arabic-food-050",
+      "text": {
+        "ar": "مفتول",
+        "de": "Maftoul"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حبات",
+            "de": "Körner"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دجاج",
+            "de": "Hähnchen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "arabic-food-051",
+      "text": {
+        "ar": "شوربة فريكة",
+        "de": "Freekeh-Suppe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قمح",
+            "de": "Weizen"
+          }
+        }
+      ],
+      "difficulty": 3
+    }
+  ]
+}

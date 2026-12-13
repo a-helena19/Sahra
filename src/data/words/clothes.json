@@ -1,0 +1,1260 @@
+{
+  "category": {
+    "id": "clothes",
+    "name": {
+      "ar": "ملابس وإكسسوارات",
+      "de": "Kleidung & Accessoires"
+    },
+    "icon": "👗"
+  },
+  "words": [
+    {
+      "id": "clothes-001",
+      "text": {
+        "ar": "قميص",
+        "de": "Hemd"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عمل",
+            "de": "Büro"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أزرار",
+            "de": "Knöpfe"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-002",
+      "text": {
+        "ar": "تي شيرت",
+        "de": "T-Shirt"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قطن",
+            "de": "Baumwolle"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-003",
+      "text": {
+        "ar": "بنطلون",
+        "de": "Hose"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جيب",
+            "de": "Tasche"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حزام",
+            "de": "Gürtel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-004",
+      "text": {
+        "ar": "جينز",
+        "de": "Jeans"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أزرق",
+            "de": "Blau"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جيوب",
+            "de": "Taschen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-005",
+      "text": {
+        "ar": "فستان",
+        "de": "Kleid"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حفلة",
+            "de": "Party"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طويل",
+            "de": "lang"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-006",
+      "text": {
+        "ar": "تنورة",
+        "de": "Rock"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بنات",
+            "de": "Mädchen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قصير",
+            "de": "kurz"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-007",
+      "text": {
+        "ar": "جاكيت",
+        "de": "Jacke"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خريف",
+            "de": "Herbst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سحاب",
+            "de": "Reißverschluss"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-008",
+      "text": {
+        "ar": "معطف",
+        "de": "Mantel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صوف",
+            "de": "Wolle"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-009",
+      "text": {
+        "ar": "كنزة",
+        "de": "Pullover"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برد",
+            "de": "Kälte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صوف",
+            "de": "Wolle"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-010",
+      "text": {
+        "ar": "بيجامة",
+        "de": "Schlafanzug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليل",
+            "de": "Nacht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سرير",
+            "de": "Bett"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-011",
+      "text": {
+        "ar": "بدلة",
+        "de": "Anzug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عرس",
+            "de": "Hochzeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقابلة عمل",
+            "de": "Vorstellungsgespräch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-012",
+      "text": {
+        "ar": "ربطة عنق",
+        "de": "Krawatte"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رسمي",
+            "de": "formell"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رقبة",
+            "de": "Hals"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-013",
+      "text": {
+        "ar": "حذاء",
+        "de": "Schuhe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مشي",
+            "de": "Gehen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كعب",
+            "de": "Absatz"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-014",
+      "text": {
+        "ar": "حذاء رياضي",
+        "de": "Turnschuhe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نادي",
+            "de": "Fitnessstudio"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رباط",
+            "de": "Schnürsenkel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-015",
+      "text": {
+        "ar": "صندل",
+        "de": "Sandalen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شاطئ",
+            "de": "Strand"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-016",
+      "text": {
+        "ar": "شبشب",
+        "de": "Hausschuhe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بيت",
+            "de": "Zuhause"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "راحة",
+            "de": "Bequemlichkeit"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-017",
+      "text": {
+        "ar": "جزمة",
+        "de": "Stiefel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مطر",
+            "de": "Regen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-018",
+      "text": {
+        "ar": "جوارب",
+        "de": "Socken"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قدم",
+            "de": "Fuß"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غسيل",
+            "de": "Wäsche"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-019",
+      "text": {
+        "ar": "قبعة",
+        "de": "Hut"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شمس",
+            "de": "Sonne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رأس",
+            "de": "Kopf"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-020",
+      "text": {
+        "ar": "طاقية صوف",
+        "de": "Mütze"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أذنين",
+            "de": "Ohren"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-021",
+      "text": {
+        "ar": "كاب",
+        "de": "Baseballkappe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شمس",
+            "de": "Sonne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رياضة",
+            "de": "Sport"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-022",
+      "text": {
+        "ar": "شال",
+        "de": "Schal"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رقبة",
+            "de": "Hals"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-023",
+      "text": {
+        "ar": "قفازات",
+        "de": "Handschuhe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برد",
+            "de": "Kälte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أصابع",
+            "de": "Finger"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-024",
+      "text": {
+        "ar": "حزام",
+        "de": "Gürtel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خصر",
+            "de": "Taille"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إبزيم",
+            "de": "Schnalle"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-025",
+      "text": {
+        "ar": "نظارة",
+        "de": "Brille"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عيون",
+            "de": "Augen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قراءة",
+            "de": "Lesen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-026",
+      "text": {
+        "ar": "نظارة شمسية",
+        "de": "Sonnenbrille"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شاطئ",
+            "de": "Strand"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-027",
+      "text": {
+        "ar": "ساعة يد",
+        "de": "Armbanduhr"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وقت",
+            "de": "Zeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "معصم",
+            "de": "Handgelenk"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-028",
+      "text": {
+        "ar": "خاتم",
+        "de": "Ring"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خطوبة",
+            "de": "Verlobung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إصبع",
+            "de": "Finger"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-029",
+      "text": {
+        "ar": "عقد",
+        "de": "Halskette"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ذهب",
+            "de": "Gold"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لؤلؤ",
+            "de": "Perlen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-030",
+      "text": {
+        "ar": "أقراط",
+        "de": "Ohrringe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ذهب",
+            "de": "Gold"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زينة",
+            "de": "Schmuck"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-031",
+      "text": {
+        "ar": "إسوارة",
+        "de": "Armband"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "هدية",
+            "de": "Geschenk"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "معصم",
+            "de": "Handgelenk"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-032",
+      "text": {
+        "ar": "حقيبة يد",
+        "de": "Handtasche"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سوق",
+            "de": "Einkaufen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أحمر شفاه",
+            "de": "Lippenstift"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-033",
+      "text": {
+        "ar": "محفظة",
+        "de": "Geldbörse"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بطاقات",
+            "de": "Karten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جيب",
+            "de": "Hosentasche"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-034",
+      "text": {
+        "ar": "حقيبة ظهر",
+        "de": "Rucksack"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مدرسة",
+            "de": "Schule"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كتفين",
+            "de": "Schultern"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-035",
+      "text": {
+        "ar": "مظلة",
+        "de": "Regenschirm"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غيوم",
+            "de": "Wolken"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قطرات",
+            "de": "Tropfen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-036",
+      "text": {
+        "ar": "مايوه",
+        "de": "Badeanzug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سباحة",
+            "de": "Schwimmen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-037",
+      "text": {
+        "ar": "عباية",
+        "de": "Abaya"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سواد",
+            "de": "Schwarz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طويلة",
+            "de": "lang"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-038",
+      "text": {
+        "ar": "جلابية",
+        "de": "Dschallabija"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "واسعة",
+            "de": "weit"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-039",
+      "text": {
+        "ar": "كوفية",
+        "de": "Kufiya"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رأس",
+            "de": "Kopf"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-040",
+      "text": {
+        "ar": "طربوش",
+        "de": "Fes"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أحمر",
+            "de": "Rot"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تاريخ",
+            "de": "Geschichte"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "clothes-041",
+      "text": {
+        "ar": "مريول",
+        "de": "Kittel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مختبر",
+            "de": "Labor"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أبيض",
+            "de": "Weiß"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "clothes-042",
+      "text": {
+        "ar": "سترة",
+        "de": "Weste"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بدلة",
+            "de": "Anzug"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أزرار",
+            "de": "Knöpfe"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-043",
+      "text": {
+        "ar": "شورت",
+        "de": "Shorts"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ركبة",
+            "de": "Knie"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "clothes-044",
+      "text": {
+        "ar": "لباس رياضي",
+        "de": "Trainingsanzug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نادي",
+            "de": "Fitnessstudio"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جري",
+            "de": "Joggen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-045",
+      "text": {
+        "ar": "فستان عرس",
+        "de": "Brautkleid"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حفلة",
+            "de": "Feier"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طرحة",
+            "de": "Schleier"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-046",
+      "text": {
+        "ar": "مشبك شعر",
+        "de": "Haarspange"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بنات",
+            "de": "Mädchen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تسريحة",
+            "de": "Frisur"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-047",
+      "text": {
+        "ar": "بروش",
+        "de": "Brosche"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "معطف",
+            "de": "Mantel"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زينة",
+            "de": "Schmuck"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "clothes-048",
+      "text": {
+        "ar": "أزرار أكمام",
+        "de": "Manschettenknöpfe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قميص",
+            "de": "Hemd"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فضة",
+            "de": "Silber"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "clothes-049",
+      "text": {
+        "ar": "حمالات",
+        "de": "Hosenträger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كتفين",
+            "de": "Schultern"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قديم",
+            "de": "altmodisch"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "clothes-050",
+      "text": {
+        "ar": "بلوزة",
+        "de": "Bluse"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عمل",
+            "de": "Büro"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حرير",
+            "de": "Seide"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-051",
+      "text": {
+        "ar": "ربطة رأس",
+        "de": "Stirnband"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رياضة",
+            "de": "Sport"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عرق",
+            "de": "Schweiß"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "clothes-052",
+      "text": {
+        "ar": "معطف مطر",
+        "de": "Regenmantel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غيوم",
+            "de": "Wolken"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بلاستيك",
+            "de": "Plastik"
+          }
+        }
+      ],
+      "difficulty": 2
+    }
+  ]
+}

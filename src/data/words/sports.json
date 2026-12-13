@@ -1,0 +1,1212 @@
+{
+  "category": {
+    "id": "sports",
+    "name": {
+      "ar": "رياضة",
+      "de": "Sport"
+    },
+    "icon": "⚽"
+  },
+  "words": [
+    {
+      "id": "sports-001",
+      "text": {
+        "ar": "كرة القدم",
+        "de": "Fußball"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ملعب",
+            "de": "Stadion"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "هدف",
+            "de": "Tor"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-002",
+      "text": {
+        "ar": "كرة السلة",
+        "de": "Basketball"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طول",
+            "de": "Größe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قفز",
+            "de": "Springen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-003",
+      "text": {
+        "ar": "كرة الطائرة",
+        "de": "Volleyball"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شاطئ",
+            "de": "Strand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شبكة",
+            "de": "Netz"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-004",
+      "text": {
+        "ar": "تنس",
+        "de": "Tennis"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نقاط",
+            "de": "Punkte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مضرب",
+            "de": "Schläger"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-005",
+      "text": {
+        "ar": "تنس طاولة",
+        "de": "Tischtennis"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سرعة",
+            "de": "Tempo"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مضرب",
+            "de": "Schläger"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-006",
+      "text": {
+        "ar": "بادمنتون",
+        "de": "Badminton"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حديقة",
+            "de": "Garten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شبكة",
+            "de": "Netz"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-007",
+      "text": {
+        "ar": "سباحة",
+        "de": "Schwimmen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مسبح",
+            "de": "Becken"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-008",
+      "text": {
+        "ar": "جري",
+        "de": "Laufen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نفس",
+            "de": "Atem"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حذاء رياضي",
+            "de": "Turnschuhe"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-009",
+      "text": {
+        "ar": "ماراثون",
+        "de": "Marathon"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تعب",
+            "de": "Erschöpfung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مسافة",
+            "de": "Strecke"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-010",
+      "text": {
+        "ar": "دراجات",
+        "de": "Radfahren"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خوذة",
+            "de": "Helm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طريق",
+            "de": "Straße"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-011",
+      "text": {
+        "ar": "ملاكمة",
+        "de": "Boxen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قوة",
+            "de": "Kraft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قفازات",
+            "de": "Handschuhe"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-012",
+      "text": {
+        "ar": "كاراتيه",
+        "de": "Karate"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اليابان",
+            "de": "Japan"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حزام",
+            "de": "Gürtel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-013",
+      "text": {
+        "ar": "جودو",
+        "de": "Judo"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رمي",
+            "de": "Werfen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حزام",
+            "de": "Gürtel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-014",
+      "text": {
+        "ar": "تايكوندو",
+        "de": "Taekwondo"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كوريا",
+            "de": "Korea"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ركلة",
+            "de": "Tritt"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-015",
+      "text": {
+        "ar": "مصارعة",
+        "de": "Ringen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قوة",
+            "de": "Kraft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حلبة",
+            "de": "Matte"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-016",
+      "text": {
+        "ar": "جمباز",
+        "de": "Turnen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مرونة",
+            "de": "Beweglichkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عارضة",
+            "de": "Balken"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-017",
+      "text": {
+        "ar": "تزلج على الجليد",
+        "de": "Eislaufen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زلاجات",
+            "de": "Schlittschuhe"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-018",
+      "text": {
+        "ar": "تزلج على الثلج",
+        "de": "Skifahren"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبل",
+            "de": "Berg"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عصي",
+            "de": "Stöcke"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-019",
+      "text": {
+        "ar": "تزلج على الماء",
+        "de": "Wasserski"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قارب",
+            "de": "Boot"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-020",
+      "text": {
+        "ar": "ركوب الأمواج",
+        "de": "Surfen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لوح",
+            "de": "Brett"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-021",
+      "text": {
+        "ar": "غوص",
+        "de": "Tauchen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أكسجين",
+            "de": "Sauerstoff"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-022",
+      "text": {
+        "ar": "تجديف",
+        "de": "Rudern"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نهر",
+            "de": "Fluss"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قارب",
+            "de": "Boot"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-023",
+      "text": {
+        "ar": "إبحار",
+        "de": "Segeln"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ريح",
+            "de": "Wind"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قارب",
+            "de": "Boot"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-024",
+      "text": {
+        "ar": "غولف",
+        "de": "Golf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عشب",
+            "de": "Rasen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حفرة",
+            "de": "Loch"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-025",
+      "text": {
+        "ar": "بيسبول",
+        "de": "Baseball"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أمريكا",
+            "de": "Amerika"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مضرب",
+            "de": "Schläger"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-026",
+      "text": {
+        "ar": "كريكيت",
+        "de": "Cricket"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بريطانيا",
+            "de": "Großbritannien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مضرب",
+            "de": "Schläger"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-027",
+      "text": {
+        "ar": "هوكي الجليد",
+        "de": "Eishockey"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قرص",
+            "de": "Puck"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-028",
+      "text": {
+        "ar": "رمي السهام",
+        "de": "Darts"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "هدف",
+            "de": "Ziel"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لوحة",
+            "de": "Scheibe"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-029",
+      "text": {
+        "ar": "رماية",
+        "de": "Bogenschießen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تركيز",
+            "de": "Konzentration"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سهم",
+            "de": "Pfeil"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-030",
+      "text": {
+        "ar": "بولينغ",
+        "de": "Bowling"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صالة",
+            "de": "Halle"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كرة ثقيلة",
+            "de": "schwere Kugel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-031",
+      "text": {
+        "ar": "بلياردو",
+        "de": "Billard"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طاولة",
+            "de": "Tisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عصا",
+            "de": "Queue"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-032",
+      "text": {
+        "ar": "يوغا",
+        "de": "Yoga"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "هدوء",
+            "de": "Ruhe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بساط",
+            "de": "Matte"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-033",
+      "text": {
+        "ar": "رفع أثقال",
+        "de": "Gewichtheben"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قوة",
+            "de": "Kraft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حديد",
+            "de": "Eisen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-034",
+      "text": {
+        "ar": "فروسية",
+        "de": "Reiten"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حصان",
+            "de": "Pferd"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سرج",
+            "de": "Sattel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-035",
+      "text": {
+        "ar": "تسلق",
+        "de": "Klettern"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبل",
+            "de": "Berg"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حبال",
+            "de": "Seile"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-036",
+      "text": {
+        "ar": "مشي جبلي",
+        "de": "Wandern"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طبيعة",
+            "de": "Natur"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حقيبة ظهر",
+            "de": "Rucksack"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sports-037",
+      "text": {
+        "ar": "كرة اليد",
+        "de": "Handball"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فريق",
+            "de": "Mannschaft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مرمى",
+            "de": "Tor"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-038",
+      "text": {
+        "ar": "رجبي",
+        "de": "Rugby"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خشونة",
+            "de": "Härte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كرة بيضاوية",
+            "de": "ovaler Ball"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-039",
+      "text": {
+        "ar": "كرة الماء",
+        "de": "Wasserball"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مسبح",
+            "de": "Becken"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فريق",
+            "de": "Mannschaft"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-040",
+      "text": {
+        "ar": "مبارزة",
+        "de": "Fechten"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سيف",
+            "de": "Degen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قناع",
+            "de": "Maske"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-041",
+      "text": {
+        "ar": "قفز بالمظلة",
+        "de": "Fallschirmspringen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سماء",
+            "de": "Himmel"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طائرة",
+            "de": "Flugzeug"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-042",
+      "text": {
+        "ar": "قفز طويل",
+        "de": "Weitsprung"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رمل",
+            "de": "Sand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ركض",
+            "de": "Anlauf"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-043",
+      "text": {
+        "ar": "قفز بالزانة",
+        "de": "Stabhochsprung"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ارتفاع",
+            "de": "Höhe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عارضة",
+            "de": "Latte"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-044",
+      "text": {
+        "ar": "رمي الرمح",
+        "de": "Speerwurf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قوة",
+            "de": "Kraft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مسافة",
+            "de": "Weite"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-045",
+      "text": {
+        "ar": "سباق سيارات",
+        "de": "Autorennen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سرعة",
+            "de": "Geschwindigkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حلبة",
+            "de": "Rennstrecke"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-046",
+      "text": {
+        "ar": "سكيت بورد",
+        "de": "Skateboard"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شارع",
+            "de": "Straße"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عجلات",
+            "de": "Rollen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-047",
+      "text": {
+        "ar": "تزلج بالعجلات",
+        "de": "Inlineskaten"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حديقة",
+            "de": "Park"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خوذة",
+            "de": "Helm"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sports-048",
+      "text": {
+        "ar": "اسكواش",
+        "de": "Squash"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جدار",
+            "de": "Wand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مضرب",
+            "de": "Schläger"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-049",
+      "text": {
+        "ar": "كرة قدم أمريكية",
+        "de": "American Football"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خوذة",
+            "de": "Helm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أمريكا",
+            "de": "Amerika"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sports-050",
+      "text": {
+        "ar": "ترامبولين",
+        "de": "Trampolin"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قفز",
+            "de": "Springen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أطفال",
+            "de": "Kinder"
+          }
+        }
+      ],
+      "difficulty": 2
+    }
+  ]
+}

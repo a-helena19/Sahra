@@ -1,0 +1,1261 @@
+{
+  "category": {
+    "id": "sweets-drinks",
+    "name": {
+      "ar": "حلويات ومشروبات",
+      "de": "Süßes & Getränke"
+    },
+    "icon": "🍰"
+  },
+  "words": [
+    {
+      "id": "sweets-drinks-001",
+      "text": {
+        "ar": "قهوة",
+        "de": "Kaffee"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فنجان",
+            "de": "Tasse"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-002",
+      "text": {
+        "ar": "شاي",
+        "de": "Tee"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مساء",
+            "de": "Abend"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إبريق",
+            "de": "Kanne"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-003",
+      "text": {
+        "ar": "عصير برتقال",
+        "de": "Orangensaft"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كأس",
+            "de": "Glas"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-004",
+      "text": {
+        "ar": "ليموناضة",
+        "de": "Limonade"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مكعبات ثلج",
+            "de": "Eiswürfel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-005",
+      "text": {
+        "ar": "حليب",
+        "de": "Milch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أطفال",
+            "de": "Kinder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أبيض",
+            "de": "Weiß"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-006",
+      "text": {
+        "ar": "كاكاو",
+        "de": "Kakao"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كوب",
+            "de": "Becher"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-007",
+      "text": {
+        "ar": "عصير تفاح",
+        "de": "Apfelsaft"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أطفال",
+            "de": "Kinder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كأس",
+            "de": "Glas"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-008",
+      "text": {
+        "ar": "ماء",
+        "de": "Wasser"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عطش",
+            "de": "Durst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زجاجة",
+            "de": "Flasche"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-009",
+      "text": {
+        "ar": "كولا",
+        "de": "Cola"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حفلة",
+            "de": "Party"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فقاعات",
+            "de": "Blasen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-010",
+      "text": {
+        "ar": "ماء غازي",
+        "de": "Sprudelwasser"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مطعم",
+            "de": "Restaurant"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فقاعات",
+            "de": "Blasen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-011",
+      "text": {
+        "ar": "ليمون ونعناع",
+        "de": "Limonana"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أخضر",
+            "de": "Grün"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-012",
+      "text": {
+        "ar": "عيران",
+        "de": "Ayran"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوي",
+            "de": "Grillen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لبن",
+            "de": "Joghurt"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-013",
+      "text": {
+        "ar": "سحلب",
+        "de": "Sahlab"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قرفة",
+            "de": "Zimt"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-014",
+      "text": {
+        "ar": "جلاب",
+        "de": "Jallab"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صنوبر",
+            "de": "Pinienkerne"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sweets-drinks-015",
+      "text": {
+        "ar": "قمر الدين",
+        "de": "Qamardin"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مشمش",
+            "de": "Aprikose"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sweets-drinks-016",
+      "text": {
+        "ar": "تمر هندي",
+        "de": "Tamarindensaft"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حامض",
+            "de": "sauer"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sweets-drinks-017",
+      "text": {
+        "ar": "عصير قصب",
+        "de": "Zuckerrohrsaft"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شارع",
+            "de": "Straße"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حلاوة",
+            "de": "Süße"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sweets-drinks-018",
+      "text": {
+        "ar": "ميلك شيك",
+        "de": "Milchshake"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قشة",
+            "de": "Strohhalm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فانيلا",
+            "de": "Vanille"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-019",
+      "text": {
+        "ar": "سموذي",
+        "de": "Smoothie"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحي",
+            "de": "gesund"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خلاط",
+            "de": "Mixer"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-020",
+      "text": {
+        "ar": "كابتشينو",
+        "de": "Cappuccino"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مقهى",
+            "de": "Café"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رغوة",
+            "de": "Schaum"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-021",
+      "text": {
+        "ar": "إسبريسو",
+        "de": "Espresso"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إيطاليا",
+            "de": "Italien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فنجان صغير",
+            "de": "kleine Tasse"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-022",
+      "text": {
+        "ar": "شاي مثلج",
+        "de": "Eistee"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ليمون",
+            "de": "Zitrone"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-023",
+      "text": {
+        "ar": "شوكولاتة",
+        "de": "Schokolade"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حب",
+            "de": "Liebe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لوح",
+            "de": "Tafel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-024",
+      "text": {
+        "ar": "بوظة",
+        "de": "Eis",
+        "arAlt": "آيس كريم"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قمع",
+            "de": "Hörnchen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-025",
+      "text": {
+        "ar": "كيك",
+        "de": "Kuchen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عيد ميلاد",
+            "de": "Geburtstag"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-026",
+      "text": {
+        "ar": "كنافة",
+        "de": "Kanafeh"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نابلس",
+            "de": "Nablus"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبنة",
+            "de": "Käse"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-027",
+      "text": {
+        "ar": "بقلاوة",
+        "de": "Baklava"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مكسرات",
+            "de": "Nüsse"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طبقات",
+            "de": "Schichten"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-028",
+      "text": {
+        "ar": "معمول",
+        "de": "Maamoul"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضيافة",
+            "de": "Gastfreundschaft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قالب",
+            "de": "Form"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-029",
+      "text": {
+        "ar": "هريسة",
+        "de": "Basbousa"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سميد",
+            "de": "Grieß"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شيرة",
+            "de": "Zuckersirup"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-030",
+      "text": {
+        "ar": "قطايف",
+        "de": "Qatayef"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قلي",
+            "de": "Frittieren"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جوز",
+            "de": "Walnüsse"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-031",
+      "text": {
+        "ar": "عوامة",
+        "de": "Luqaimat"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قلي",
+            "de": "Frittieren"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كرات",
+            "de": "Kugeln"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-032",
+      "text": {
+        "ar": "مهلبية",
+        "de": "Muhallabia"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بارد",
+            "de": "kalt"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ماء الورد",
+            "de": "Rosenwasser"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-033",
+      "text": {
+        "ar": "أرز بالحليب",
+        "de": "Milchreis"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قرفة",
+            "de": "Zimt"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بارد",
+            "de": "kalt"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-034",
+      "text": {
+        "ar": "حلاوة",
+        "de": "Halva"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طحينة",
+            "de": "Tahini"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فستق",
+            "de": "Pistazien"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-035",
+      "text": {
+        "ar": "راحة الحلقوم",
+        "de": "Lokum"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تركيا",
+            "de": "Türkei"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سكر بودرة",
+            "de": "Puderzucker"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sweets-drinks-036",
+      "text": {
+        "ar": "غريبة",
+        "de": "Ghraybeh"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "زبدة",
+            "de": "Butter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فستق",
+            "de": "Pistazien"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "sweets-drinks-037",
+      "text": {
+        "ar": "تشيز كيك",
+        "de": "Käsekuchen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كريمي",
+            "de": "cremig"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قاعدة مقرمشة",
+            "de": "Knusperboden"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-038",
+      "text": {
+        "ar": "بسكويت",
+        "de": "Keks"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شاي",
+            "de": "Tee"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقرمش",
+            "de": "knusprig"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-039",
+      "text": {
+        "ar": "دونات",
+        "de": "Donut"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سكر",
+            "de": "Zucker"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حلقة",
+            "de": "Ring"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-040",
+      "text": {
+        "ar": "كب كيك",
+        "de": "Cupcake"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حفلة",
+            "de": "Party"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كريمة",
+            "de": "Sahne"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-041",
+      "text": {
+        "ar": "تيراميسو",
+        "de": "Tiramisu"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إيطاليا",
+            "de": "Italien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ماسكاربوني",
+            "de": "Mascarpone"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-042",
+      "text": {
+        "ar": "براونيز",
+        "de": "Brownie"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مربعات",
+            "de": "Quadrate"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-043",
+      "text": {
+        "ar": "مافن",
+        "de": "Muffin"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قوالب ورق",
+            "de": "Papierförmchen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-044",
+      "text": {
+        "ar": "ماكرون",
+        "de": "Macaron"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرنسا",
+            "de": "Frankreich"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ألوان",
+            "de": "Farben"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-045",
+      "text": {
+        "ar": "حلوى قطنية",
+        "de": "Zuckerwatte"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ملاهي",
+            "de": "Jahrmarkt"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "وردي",
+            "de": "Rosa"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-046",
+      "text": {
+        "ar": "مصاصة",
+        "de": "Lutscher"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أطفال",
+            "de": "Kinder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عصا",
+            "de": "Stiel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-047",
+      "text": {
+        "ar": "علكة",
+        "de": "Kaugummi"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نفخ",
+            "de": "Pusten"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نعناع",
+            "de": "Minze"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-048",
+      "text": {
+        "ar": "جيلي",
+        "de": "Wackelpudding"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أطفال",
+            "de": "Kinder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ألوان",
+            "de": "Farben"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-049",
+      "text": {
+        "ar": "حلوى الدببة",
+        "de": "Gummibärchen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أطفال",
+            "de": "Kinder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ألوان",
+            "de": "Farben"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-050",
+      "text": {
+        "ar": "بودينغ",
+        "de": "Pudding"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بارد",
+            "de": "kalt"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ملعقة",
+            "de": "Löffel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "sweets-drinks-051",
+      "text": {
+        "ar": "مربى",
+        "de": "Marmelade"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "برطمان",
+            "de": "Glas"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sweets-drinks-052",
+      "text": {
+        "ar": "عسل",
+        "de": "Honig"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نحلة",
+            "de": "Biene"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ملعقة",
+            "de": "Löffel"
+          }
+        }
+      ],
+      "difficulty": 1
+    }
+  ]
+}

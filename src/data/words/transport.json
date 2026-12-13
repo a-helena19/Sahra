@@ -1,0 +1,1260 @@
+{
+  "category": {
+    "id": "transport",
+    "name": {
+      "ar": "مواصلات",
+      "de": "Verkehrsmittel"
+    },
+    "icon": "🚗"
+  },
+  "words": [
+    {
+      "id": "transport-001",
+      "text": {
+        "ar": "سيارة",
+        "de": "Auto"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طريق",
+            "de": "Straße"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقود",
+            "de": "Lenkrad"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-002",
+      "text": {
+        "ar": "باص",
+        "de": "Bus"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مدرسة",
+            "de": "Schule"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "موقف",
+            "de": "Haltestelle"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-003",
+      "text": {
+        "ar": "قطار",
+        "de": "Zug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سفر",
+            "de": "Reise"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سكة",
+            "de": "Gleis"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-004",
+      "text": {
+        "ar": "مترو",
+        "de": "U-Bahn"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تحت الأرض",
+            "de": "Untergrund"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "محطة",
+            "de": "Station"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-005",
+      "text": {
+        "ar": "ترام",
+        "de": "Straßenbahn"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مدينة",
+            "de": "Stadt"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سكة",
+            "de": "Schienen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-006",
+      "text": {
+        "ar": "طيارة",
+        "de": "Flugzeug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غيوم",
+            "de": "Wolken"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حقيبة",
+            "de": "Koffer"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-007",
+      "text": {
+        "ar": "هليكوبتر",
+        "de": "Hubschrauber"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إنقاذ",
+            "de": "Rettung"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مروحة",
+            "de": "Rotor"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-008",
+      "text": {
+        "ar": "دراجة هوائية",
+        "de": "Fahrrad"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رياضة",
+            "de": "Sport"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بدالات",
+            "de": "Pedale"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-009",
+      "text": {
+        "ar": "دراجة نارية",
+        "de": "Motorrad"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سرعة",
+            "de": "Tempo"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خوذة",
+            "de": "Helm"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-010",
+      "text": {
+        "ar": "سكوتر",
+        "de": "Roller"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أطفال",
+            "de": "Kinder"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عجلتين",
+            "de": "zwei Räder"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-011",
+      "text": {
+        "ar": "تاكسي",
+        "de": "Taxi"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أصفر",
+            "de": "Gelb"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عداد",
+            "de": "Taxameter"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-012",
+      "text": {
+        "ar": "شاحنة",
+        "de": "Lastwagen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بضائع",
+            "de": "Waren"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طريق سريع",
+            "de": "Autobahn"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-013",
+      "text": {
+        "ar": "سفينة",
+        "de": "Schiff"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قبطان",
+            "de": "Kapitän"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-014",
+      "text": {
+        "ar": "قارب",
+        "de": "Boot"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحيرة",
+            "de": "See"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مجداف",
+            "de": "Paddel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-015",
+      "text": {
+        "ar": "يخت",
+        "de": "Jacht"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أغنياء",
+            "de": "Reiche"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ميناء",
+            "de": "Hafen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-016",
+      "text": {
+        "ar": "عبارة",
+        "de": "Fähre"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سيارات",
+            "de": "Autos"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ميناء",
+            "de": "Hafen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-017",
+      "text": {
+        "ar": "غواصة",
+        "de": "U-Boot"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عمق",
+            "de": "Tiefe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-018",
+      "text": {
+        "ar": "سيارة إسعاف",
+        "de": "Krankenwagen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طوارئ",
+            "de": "Notfall"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صفارة إنذار",
+            "de": "Sirene"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-019",
+      "text": {
+        "ar": "سيارة إطفاء",
+        "de": "Feuerwehrauto"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حريق",
+            "de": "Brand"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سلم",
+            "de": "Leiter"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-020",
+      "text": {
+        "ar": "سيارة شرطة",
+        "de": "Polizeiauto"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قانون",
+            "de": "Gesetz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صفارة إنذار",
+            "de": "Sirene"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-021",
+      "text": {
+        "ar": "جرار",
+        "de": "Traktor"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مزرعة",
+            "de": "Bauernhof"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حقل",
+            "de": "Feld"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-022",
+      "text": {
+        "ar": "حافلة مدرسية",
+        "de": "Schulbus"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طلاب",
+            "de": "Schüler"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-023",
+      "text": {
+        "ar": "جرافة",
+        "de": "Bagger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بناء",
+            "de": "Baustelle"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تراب",
+            "de": "Erde"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-024",
+      "text": {
+        "ar": "رافعة",
+        "de": "Kran"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بناء",
+            "de": "Baustelle"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ارتفاع",
+            "de": "Höhe"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-025",
+      "text": {
+        "ar": "منطاد",
+        "de": "Heißluftballon"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سماء",
+            "de": "Himmel"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نار",
+            "de": "Feuer"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-026",
+      "text": {
+        "ar": "صاروخ",
+        "de": "Rakete"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فضاء",
+            "de": "Weltraum"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "إطلاق",
+            "de": "Start"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-027",
+      "text": {
+        "ar": "تلفريك",
+        "de": "Seilbahn"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبل",
+            "de": "Berg"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كابينة",
+            "de": "Kabine"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-028",
+      "text": {
+        "ar": "عربة خيل",
+        "de": "Kutsche"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حصان",
+            "de": "Pferd"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تاريخ",
+            "de": "Geschichte"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-029",
+      "text": {
+        "ar": "زلاجة",
+        "de": "Schlitten"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ثلج",
+            "de": "Schnee"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كلاب",
+            "de": "Hunde"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-030",
+      "text": {
+        "ar": "كرفان",
+        "de": "Wohnmobil"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رحلة",
+            "de": "Ausflug"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تخييم",
+            "de": "Camping"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-031",
+      "text": {
+        "ar": "سيارة سباق",
+        "de": "Rennauto"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سرعة",
+            "de": "Geschwindigkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حلبة",
+            "de": "Rennstrecke"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-032",
+      "text": {
+        "ar": "ليموزين",
+        "de": "Limousine"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عرس",
+            "de": "Hochzeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فخامة",
+            "de": "Luxus"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-033",
+      "text": {
+        "ar": "جيب",
+        "de": "Geländewagen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طين",
+            "de": "Schlamm"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-034",
+      "text": {
+        "ar": "قطار سريع",
+        "de": "Schnellzug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "توقيت",
+            "de": "Pünktlichkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "محطة",
+            "de": "Bahnhof"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-035",
+      "text": {
+        "ar": "طائرة شراعية",
+        "de": "Segelflugzeug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ريح",
+            "de": "Wind"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صمت",
+            "de": "Stille"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "transport-036",
+      "text": {
+        "ar": "توك توك",
+        "de": "Tuk-Tuk"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "زحمة",
+            "de": "Stau"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ثلاث عجلات",
+            "de": "drei Räder"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-037",
+      "text": {
+        "ar": "قارب كاياك",
+        "de": "Kajak"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نهر",
+            "de": "Fluss"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مجداف",
+            "de": "Paddel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-038",
+      "text": {
+        "ar": "قارب شراعي",
+        "de": "Segelboot"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ريح",
+            "de": "Wind"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بحيرة",
+            "de": "See"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-039",
+      "text": {
+        "ar": "جت سكي",
+        "de": "Jetski"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أمواج",
+            "de": "Wellen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "transport-040",
+      "text": {
+        "ar": "حوامة",
+        "de": "Luftkissenboot"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رمل",
+            "de": "Sand"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "transport-041",
+      "text": {
+        "ar": "مونوريل",
+        "de": "Einschienenbahn"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مدينة ملاهي",
+            "de": "Freizeitpark"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ارتفاع",
+            "de": "Höhe"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "transport-042",
+      "text": {
+        "ar": "سيارة كهربائية",
+        "de": "Elektroauto"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شحن",
+            "de": "Laden"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بطارية",
+            "de": "Batterie"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-043",
+      "text": {
+        "ar": "عربة أطفال",
+        "de": "Kinderwagen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نزهة",
+            "de": "Spaziergang"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حديقة",
+            "de": "Park"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "transport-044",
+      "text": {
+        "ar": "كرسي متحرك",
+        "de": "Rollstuhl"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مساعدة",
+            "de": "Hilfe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عجلات",
+            "de": "Räder"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-045",
+      "text": {
+        "ar": "مصعد",
+        "de": "Aufzug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طوابق",
+            "de": "Stockwerke"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زر",
+            "de": "Knopf"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-046",
+      "text": {
+        "ar": "درج كهربائي",
+        "de": "Rolltreppe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مول",
+            "de": "Einkaufszentrum"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طوابق",
+            "de": "Etagen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-047",
+      "text": {
+        "ar": "قطار شحن",
+        "de": "Güterzug"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بضائع",
+            "de": "Waren"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حاويات",
+            "de": "Container"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "transport-048",
+      "text": {
+        "ar": "سفينة سياحية",
+        "de": "Kreuzfahrtschiff"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عطلة",
+            "de": "Urlaub"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مسبح",
+            "de": "Pool"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "transport-049",
+      "text": {
+        "ar": "زورق مطاطي",
+        "de": "Schlauchboot"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بحر",
+            "de": "Meer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نفخ",
+            "de": "Aufpumpen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "transport-050",
+      "text": {
+        "ar": "باص بطابقين",
+        "de": "Doppeldeckerbus"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سياح",
+            "de": "Touristen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لندن",
+            "de": "London"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "transport-051",
+      "text": {
+        "ar": "ونش",
+        "de": "Abschleppwagen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عطل",
+            "de": "Panne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حبل",
+            "de": "Seil"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "transport-052",
+      "text": {
+        "ar": "قارب نجاة",
+        "de": "Rettungsboot"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سفينة",
+            "de": "Schiff"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طوارئ",
+            "de": "Notfall"
+          }
+        }
+      ],
+      "difficulty": 3
+    }
+  ]
+}

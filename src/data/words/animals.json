@@ -1,0 +1,1212 @@
+{
+  "category": {
+    "id": "animals",
+    "name": {
+      "ar": "حيوانات",
+      "de": "Tiere"
+    },
+    "icon": "🐘"
+  },
+  "words": [
+    {
+      "id": "animals-001",
+      "text": {
+        "ar": "أسد",
+        "de": "Löwe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شجاعة",
+            "de": "Mut"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زئير",
+            "de": "Brüllen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-002",
+      "text": {
+        "ar": "نمر",
+        "de": "Tiger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيد",
+            "de": "Jagd"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خطوط",
+            "de": "Streifen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-003",
+      "text": {
+        "ar": "فيل",
+        "de": "Elefant"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ثقيل",
+            "de": "schwer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سيرك",
+            "de": "Zirkus"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-004",
+      "text": {
+        "ar": "زرافة",
+        "de": "Giraffe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طول",
+            "de": "Höhe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سافانا",
+            "de": "Savanne"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-005",
+      "text": {
+        "ar": "قرد",
+        "de": "Affe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شقاوة",
+            "de": "Unfug"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شجرة",
+            "de": "Baum"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-006",
+      "text": {
+        "ar": "حصان",
+        "de": "Pferd"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سرعة",
+            "de": "Tempo"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سرج",
+            "de": "Sattel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-007",
+      "text": {
+        "ar": "بقرة",
+        "de": "Kuh"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مزرعة",
+            "de": "Bauernhof"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حليب",
+            "de": "Milch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-008",
+      "text": {
+        "ar": "خروف",
+        "de": "Schaf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مرعى",
+            "de": "Weide"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صوف",
+            "de": "Wolle"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-009",
+      "text": {
+        "ar": "ماعز",
+        "de": "Ziege"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبل",
+            "de": "Berg"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قرون",
+            "de": "Hörner"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-010",
+      "text": {
+        "ar": "جمل",
+        "de": "Kamel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صبر",
+            "de": "Geduld"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صحراء",
+            "de": "Wüste"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-011",
+      "text": {
+        "ar": "حمار",
+        "de": "Esel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عناد",
+            "de": "Sturheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حمل",
+            "de": "Last"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-012",
+      "text": {
+        "ar": "كلب",
+        "de": "Hund"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وفاء",
+            "de": "Treue"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حارس",
+            "de": "Wächter"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-013",
+      "text": {
+        "ar": "قطة",
+        "de": "Katze"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بيت",
+            "de": "Zuhause"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خرخرة",
+            "de": "Schnurren"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-014",
+      "text": {
+        "ar": "فأر",
+        "de": "Maus"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبن",
+            "de": "Käse"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جحر",
+            "de": "Loch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-015",
+      "text": {
+        "ar": "أرنب",
+        "de": "Hase"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قفز",
+            "de": "Springen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جزر",
+            "de": "Karotte"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-016",
+      "text": {
+        "ar": "دب",
+        "de": "Bär"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عسل",
+            "de": "Honig"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-017",
+      "text": {
+        "ar": "ذئب",
+        "de": "Wolf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قمر",
+            "de": "Mond"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قطيع",
+            "de": "Rudel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-018",
+      "text": {
+        "ar": "ثعلب",
+        "de": "Fuchs"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مكر",
+            "de": "List"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ذيل",
+            "de": "Schwanz"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-019",
+      "text": {
+        "ar": "غزال",
+        "de": "Gazelle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رشاقة",
+            "de": "Anmut"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عيون",
+            "de": "Augen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-020",
+      "text": {
+        "ar": "حمار وحشي",
+        "de": "Zebra"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أبيض وأسود",
+            "de": "Schwarz-Weiß"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سافانا",
+            "de": "Savanne"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-021",
+      "text": {
+        "ar": "وحيد القرن",
+        "de": "Nashorn"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "درع",
+            "de": "Panzer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أفريقيا",
+            "de": "Afrika"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-022",
+      "text": {
+        "ar": "فرس النهر",
+        "de": "Nilpferd"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طين",
+            "de": "Schlamm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سباحة",
+            "de": "Schwimmen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-023",
+      "text": {
+        "ar": "تمساح",
+        "de": "Krokodil"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خطر",
+            "de": "Gefahr"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أسنان",
+            "de": "Zähne"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-024",
+      "text": {
+        "ar": "سلحفاة",
+        "de": "Schildkröte"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بطء",
+            "de": "Langsamkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "درع",
+            "de": "Panzer"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-025",
+      "text": {
+        "ar": "ثعبان",
+        "de": "Schlange"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خوف",
+            "de": "Angst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سم",
+            "de": "Gift"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-026",
+      "text": {
+        "ar": "سحلية",
+        "de": "Eidechse"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شمس",
+            "de": "Sonne"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ذيل",
+            "de": "Schwanz"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-027",
+      "text": {
+        "ar": "ضفدع",
+        "de": "Frosch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مطر",
+            "de": "Regen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بركة",
+            "de": "Teich"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-028",
+      "text": {
+        "ar": "كنغر",
+        "de": "Känguru"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "أستراليا",
+            "de": "Australien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جيب",
+            "de": "Beutel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-029",
+      "text": {
+        "ar": "كوالا",
+        "de": "Koala"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نوم",
+            "de": "Schlaf"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شجرة",
+            "de": "Baum"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-030",
+      "text": {
+        "ar": "باندا",
+        "de": "Panda"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصين",
+            "de": "China"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خيزران",
+            "de": "Bambus"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "animals-031",
+      "text": {
+        "ar": "غوريلا",
+        "de": "Gorilla"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قوة",
+            "de": "Kraft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غابة",
+            "de": "Dschungel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-032",
+      "text": {
+        "ar": "شمبانزي",
+        "de": "Schimpanse"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ذكاء",
+            "de": "Klugheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "موز",
+            "de": "Banane"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-033",
+      "text": {
+        "ar": "فهد",
+        "de": "Gepard"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سرعة",
+            "de": "Geschwindigkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بقع",
+            "de": "Flecken"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-034",
+      "text": {
+        "ar": "نمر مرقط",
+        "de": "Leopard"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ليل",
+            "de": "Nacht"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بقع",
+            "de": "Flecken"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "animals-035",
+      "text": {
+        "ar": "ضبع",
+        "de": "Hyäne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضحك",
+            "de": "Lachen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جيفة",
+            "de": "Aas"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "animals-036",
+      "text": {
+        "ar": "قنفذ",
+        "de": "Igel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خريف",
+            "de": "Herbst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شوك",
+            "de": "Stacheln"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-037",
+      "text": {
+        "ar": "سنجاب",
+        "de": "Eichhörnchen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حديقة",
+            "de": "Park"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بندق",
+            "de": "Nuss"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-038",
+      "text": {
+        "ar": "خفاش",
+        "de": "Fledermaus"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ظلام",
+            "de": "Dunkelheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كهف",
+            "de": "Höhle"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-039",
+      "text": {
+        "ar": "ثور",
+        "de": "Stier"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غضب",
+            "de": "Wut"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أحمر",
+            "de": "Rot"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-040",
+      "text": {
+        "ar": "جاموس",
+        "de": "Büffel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طين",
+            "de": "Schlamm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قرون",
+            "de": "Hörner"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "animals-041",
+      "text": {
+        "ar": "لاما",
+        "de": "Lama"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبال",
+            "de": "Gebirge"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صوف",
+            "de": "Wolle"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-042",
+      "text": {
+        "ar": "بغل",
+        "de": "Maultier"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "تعب",
+            "de": "Müdigkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حمل",
+            "de": "Last"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "animals-043",
+      "text": {
+        "ar": "غرير",
+        "de": "Dachs"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غابة",
+            "de": "Wald"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حفر",
+            "de": "Graben"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "animals-044",
+      "text": {
+        "ar": "ثعلب الماء",
+        "de": "Otter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نهر",
+            "de": "Fluss"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سباحة",
+            "de": "Schwimmen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "animals-045",
+      "text": {
+        "ar": "كسلان",
+        "de": "Faultier"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بطء",
+            "de": "Trägheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غصن",
+            "de": "Ast"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "animals-046",
+      "text": {
+        "ar": "قندس",
+        "de": "Biber"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سد",
+            "de": "Damm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خشب",
+            "de": "Holz"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "animals-047",
+      "text": {
+        "ar": "ظربان",
+        "de": "Stinktier"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رائحة",
+            "de": "Geruch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ليل",
+            "de": "Nacht"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "animals-048",
+      "text": {
+        "ar": "أيل",
+        "de": "Hirsch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "غابة",
+            "de": "Wald"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قرون",
+            "de": "Geweih"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-049",
+      "text": {
+        "ar": "حرباء",
+        "de": "Chamäleon"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ألوان",
+            "de": "Farben"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تخفي",
+            "de": "Tarnung"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "animals-050",
+      "text": {
+        "ar": "نمس",
+        "de": "Mungo"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خفة",
+            "de": "Flinkheit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جحر",
+            "de": "Bau"
+          }
+        }
+      ],
+      "difficulty": 3
+    }
+  ]
+}

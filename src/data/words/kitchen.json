@@ -1,0 +1,1260 @@
+{
+  "category": {
+    "id": "kitchen",
+    "name": {
+      "ar": "المطبخ",
+      "de": "Küche"
+    },
+    "icon": "🍳"
+  },
+  "words": [
+    {
+      "id": "kitchen-001",
+      "text": {
+        "ar": "ثلاجة",
+        "de": "Kühlschrank"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برد",
+            "de": "Kälte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "باب",
+            "de": "Tür"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-002",
+      "text": {
+        "ar": "فرن",
+        "de": "Backofen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حرارة",
+            "de": "Hitze"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صينية",
+            "de": "Blech"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-003",
+      "text": {
+        "ar": "ميكروويف",
+        "de": "Mikrowelle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سرعة",
+            "de": "Schnelligkeit"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تسخين",
+            "de": "Aufwärmen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-004",
+      "text": {
+        "ar": "غسالة صحون",
+        "de": "Spülmaschine"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مساء",
+            "de": "Abend"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تنظيف",
+            "de": "Sauberkeit"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-005",
+      "text": {
+        "ar": "غلاية",
+        "de": "Wasserkocher"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شاي",
+            "de": "Tee"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-006",
+      "text": {
+        "ar": "خلاط",
+        "de": "Mixer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضجيج",
+            "de": "Lärm"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عصير",
+            "de": "Saft"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-007",
+      "text": {
+        "ar": "محمصة",
+        "de": "Toaster"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خبز",
+            "de": "Brot"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-008",
+      "text": {
+        "ar": "ماكينة قهوة",
+        "de": "Kaffeemaschine"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صباح",
+            "de": "Morgen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فنجان",
+            "de": "Tasse"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-009",
+      "text": {
+        "ar": "مقلاة",
+        "de": "Pfanne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "زيت",
+            "de": "Öl"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بيض",
+            "de": "Eier"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-010",
+      "text": {
+        "ar": "طنجرة",
+        "de": "Kochtopf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوربة",
+            "de": "Suppe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غطاء",
+            "de": "Deckel"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-011",
+      "text": {
+        "ar": "طنجرة ضغط",
+        "de": "Schnellkochtopf"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صفير",
+            "de": "Pfeifen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بخار",
+            "de": "Dampf"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-012",
+      "text": {
+        "ar": "سكين",
+        "de": "Messer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حدة",
+            "de": "Schärfe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تقطيع",
+            "de": "Schneiden"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-013",
+      "text": {
+        "ar": "شوكة",
+        "de": "Gabel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طاولة",
+            "de": "Tisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "معكرونة",
+            "de": "Nudeln"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-014",
+      "text": {
+        "ar": "ملعقة",
+        "de": "Löffel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوربة",
+            "de": "Suppe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طاولة",
+            "de": "Tisch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-015",
+      "text": {
+        "ar": "صحن",
+        "de": "Teller"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طاولة",
+            "de": "Tisch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طعام",
+            "de": "Essen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-016",
+      "text": {
+        "ar": "كاسة",
+        "de": "Glas"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عطش",
+            "de": "Durst"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-017",
+      "text": {
+        "ar": "فنجان",
+        "de": "Tasse"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ضيافة",
+            "de": "Gastfreundschaft"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قهوة",
+            "de": "Kaffee"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-018",
+      "text": {
+        "ar": "إبريق",
+        "de": "Kanne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شاي",
+            "de": "Tee"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صب",
+            "de": "Gießen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-019",
+      "text": {
+        "ar": "لوح تقطيع",
+        "de": "Schneidebrett"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "خشب",
+            "de": "Holz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خضار",
+            "de": "Gemüse"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-020",
+      "text": {
+        "ar": "مبشرة",
+        "de": "Reibe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "جبنة",
+            "de": "Käse"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جزر",
+            "de": "Karotte"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-021",
+      "text": {
+        "ar": "مصفاة",
+        "de": "Sieb"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "معكرونة",
+            "de": "Nudeln"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-022",
+      "text": {
+        "ar": "مغرفة",
+        "de": "Schöpflöffel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوربة",
+            "de": "Suppe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طنجرة",
+            "de": "Topf"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-023",
+      "text": {
+        "ar": "فتاحة علب",
+        "de": "Dosenöffner"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "معلبات",
+            "de": "Konserven"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حديد",
+            "de": "Metall"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-024",
+      "text": {
+        "ar": "فتاحة زجاجات",
+        "de": "Flaschenöffner"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حفلة",
+            "de": "Party"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غطاء",
+            "de": "Deckel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-025",
+      "text": {
+        "ar": "مقشرة",
+        "de": "Sparschäler"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بطاطا",
+            "de": "Kartoffel"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جزر",
+            "de": "Karotte"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-026",
+      "text": {
+        "ar": "عصارة",
+        "de": "Saftpresse"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ليمون",
+            "de": "Zitrone"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-027",
+      "text": {
+        "ar": "ميزان مطبخ",
+        "de": "Küchenwaage"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وصفة",
+            "de": "Rezept"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غرامات",
+            "de": "Gramm"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-028",
+      "text": {
+        "ar": "شوبك",
+        "de": "Nudelholz"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عجين",
+            "de": "Teig"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دقيق",
+            "de": "Mehl"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-029",
+      "text": {
+        "ar": "قفازات فرن",
+        "de": "Ofenhandschuhe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "حرارة",
+            "de": "Hitze"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صينية",
+            "de": "Blech"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-030",
+      "text": {
+        "ar": "صينية",
+        "de": "Backblech"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كيك",
+            "de": "Kuchen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-031",
+      "text": {
+        "ar": "مريلة",
+        "de": "Schürze"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "طبخ",
+            "de": "Kochen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بقع",
+            "de": "Flecken"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-032",
+      "text": {
+        "ar": "منشفة مطبخ",
+        "de": "Geschirrtuch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بلل",
+            "de": "Nässe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قطن",
+            "de": "Baumwolle"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-033",
+      "text": {
+        "ar": "إسفنجة",
+        "de": "Schwamm"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صابون",
+            "de": "Seife"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جلي",
+            "de": "Abwasch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-034",
+      "text": {
+        "ar": "مجلى",
+        "de": "Spüle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ماء",
+            "de": "Wasser"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صنبور",
+            "de": "Wasserhahn"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-035",
+      "text": {
+        "ar": "ورق ألمنيوم",
+        "de": "Alufolie"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لمعة",
+            "de": "Glanz"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-036",
+      "text": {
+        "ar": "نايلون تغليف",
+        "de": "Frischhaltefolie"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ثلاجة",
+            "de": "Kühlschrank"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بقايا",
+            "de": "Reste"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "kitchen-037",
+      "text": {
+        "ar": "علبة حفظ",
+        "de": "Frischhaltedose"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بقايا",
+            "de": "Reste"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غطاء",
+            "de": "Deckel"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-038",
+      "text": {
+        "ar": "مطحنة",
+        "de": "Mühle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "قهوة",
+            "de": "Kaffee"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بهارات",
+            "de": "Gewürze"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-039",
+      "text": {
+        "ar": "هاون",
+        "de": "Mörser"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دق",
+            "de": "Stampfen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ثوم",
+            "de": "Knoblauch"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "kitchen-040",
+      "text": {
+        "ar": "مخفقة",
+        "de": "Schneebesen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بيض",
+            "de": "Eier"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كريمة",
+            "de": "Sahne"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-041",
+      "text": {
+        "ar": "ملقط",
+        "de": "Zange"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوي",
+            "de": "Grillen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لحم",
+            "de": "Fleisch"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-042",
+      "text": {
+        "ar": "مقص مطبخ",
+        "de": "Küchenschere"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دجاج",
+            "de": "Hähnchen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عظم",
+            "de": "Knochen"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "kitchen-043",
+      "text": {
+        "ar": "قمع",
+        "de": "Trichter"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صب",
+            "de": "Gießen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زجاجة",
+            "de": "Flasche"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "kitchen-044",
+      "text": {
+        "ar": "كسارة جوز",
+        "de": "Nussknacker"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مكسرات",
+            "de": "Nüsse"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ضغط",
+            "de": "Druck"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "kitchen-045",
+      "text": {
+        "ar": "موقد",
+        "de": "Herd"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "نار",
+            "de": "Feuer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طنجرة",
+            "de": "Topf"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-046",
+      "text": {
+        "ar": "شفاط",
+        "de": "Dunstabzugshaube"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "دخان",
+            "de": "Rauch"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "رائحة",
+            "de": "Geruch"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "kitchen-047",
+      "text": {
+        "ar": "فريزر",
+        "de": "Gefrierschrank"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برد",
+            "de": "Kälte"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ثلج",
+            "de": "Eis"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-048",
+      "text": {
+        "ar": "ترمس",
+        "de": "Thermoskanne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "رحلة",
+            "de": "Ausflug"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ساخن",
+            "de": "heiß"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "kitchen-049",
+      "text": {
+        "ar": "زبدية",
+        "de": "Schüssel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوربة",
+            "de": "Suppe"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سلطة",
+            "de": "Salat"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "kitchen-050",
+      "text": {
+        "ar": "كوب قياس",
+        "de": "Messbecher"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "وصفة",
+            "de": "Rezept"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "دقيق",
+            "de": "Mehl"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "kitchen-051",
+      "text": {
+        "ar": "مسن سكاكين",
+        "de": "Messerschärfer"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شحذ",
+            "de": "Schleifen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حجر",
+            "de": "Stein"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "kitchen-052",
+      "text": {
+        "ar": "مرطبان",
+        "de": "Einmachglas"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مخلل",
+            "de": "Eingelegtes"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "غطاء",
+            "de": "Deckel"
+          }
+        }
+      ],
+      "difficulty": 3
+    }
+  ]
+}

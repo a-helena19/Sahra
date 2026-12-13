@@ -1,0 +1,1284 @@
+{
+  "category": {
+    "id": "world-food",
+    "name": {
+      "ar": "أكلات عالمية",
+      "de": "Internationales Essen"
+    },
+    "icon": "🍕"
+  },
+  "words": [
+    {
+      "id": "world-food-001",
+      "text": {
+        "ar": "بيتزا",
+        "de": "Pizza"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إيطاليا",
+            "de": "Italien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبنة",
+            "de": "Käse"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-002",
+      "text": {
+        "ar": "معكرونة",
+        "de": "Pasta"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إيطاليا",
+            "de": "Italien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صلصة",
+            "de": "Soße"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-003",
+      "text": {
+        "ar": "سوشي",
+        "de": "Sushi"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اليابان",
+            "de": "Japan"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سمك نيء",
+            "de": "roher Fisch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-004",
+      "text": {
+        "ar": "برغر",
+        "de": "Burger"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سريع",
+            "de": "schnell"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خبز",
+            "de": "Brötchen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-005",
+      "text": {
+        "ar": "بطاطا مقلية",
+        "de": "Pommes"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ملح",
+            "de": "Salz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كاتشب",
+            "de": "Ketchup"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-006",
+      "text": {
+        "ar": "هوت دوغ",
+        "de": "Hotdog"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "ملعب",
+            "de": "Stadion"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "نقانق",
+            "de": "Würstchen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-007",
+      "text": {
+        "ar": "تاكو",
+        "de": "Taco"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المكسيك",
+            "de": "Mexiko"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "حار",
+            "de": "scharf"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-008",
+      "text": {
+        "ar": "بوريتو",
+        "de": "Burrito"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المكسيك",
+            "de": "Mexiko"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فاصوليا",
+            "de": "Bohnen"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-009",
+      "text": {
+        "ar": "لازانيا",
+        "de": "Lasagne"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "طبقات",
+            "de": "Schichten"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-010",
+      "text": {
+        "ar": "ريزوتو",
+        "de": "Risotto"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كريمي",
+            "de": "cremig"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرز",
+            "de": "Reis"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-011",
+      "text": {
+        "ar": "باييلا",
+        "de": "Paella"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "إسبانيا",
+            "de": "Spanien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرز",
+            "de": "Reis"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-012",
+      "text": {
+        "ar": "كاري",
+        "de": "Curry"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الهند",
+            "de": "Indien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بهارات",
+            "de": "Gewürze"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-013",
+      "text": {
+        "ar": "برياني",
+        "de": "Biryani"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الهند",
+            "de": "Indien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرز",
+            "de": "Reis"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-014",
+      "text": {
+        "ar": "رامن",
+        "de": "Ramen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اليابان",
+            "de": "Japan"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مرق",
+            "de": "Brühe"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-015",
+      "text": {
+        "ar": "نودلز صينية",
+        "de": "Gebratene Nudeln"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصين",
+            "de": "China"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقلاة",
+            "de": "Wok"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-016",
+      "text": {
+        "ar": "دمبلنغ",
+        "de": "Dumplings"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الصين",
+            "de": "China"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بخار",
+            "de": "Dampf"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-017",
+      "text": {
+        "ar": "سبرينغ رول",
+        "de": "Frühlingsrolle"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مقرمش",
+            "de": "knusprig"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خضار",
+            "de": "Gemüse"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-018",
+      "text": {
+        "ar": "شنيتزل",
+        "de": "Schnitzel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "النمسا",
+            "de": "Österreich"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فتات خبز",
+            "de": "Paniermehl"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-019",
+      "text": {
+        "ar": "نقانق ألمانية",
+        "de": "Bratwurst"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سوق",
+            "de": "Markt"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خردل",
+            "de": "Senf"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-020",
+      "text": {
+        "ar": "كاري فورست",
+        "de": "Currywurst"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برلين",
+            "de": "Berlin"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "كاتشب",
+            "de": "Ketchup"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-021",
+      "text": {
+        "ar": "كرواسون",
+        "de": "Croissant"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرنسا",
+            "de": "Frankreich"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زبدة",
+            "de": "Butter"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-022",
+      "text": {
+        "ar": "كريب",
+        "de": "Crêpe"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فرنسا",
+            "de": "Frankreich"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مقلاة",
+            "de": "Pfanne"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-023",
+      "text": {
+        "ar": "وافل",
+        "de": "Waffel"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بلجيكا",
+            "de": "Belgien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شوكولاتة",
+            "de": "Schokolade"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-024",
+      "text": {
+        "ar": "بانكيك",
+        "de": "Pfannkuchen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عسل",
+            "de": "Sirup"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-025",
+      "text": {
+        "ar": "فوندو",
+        "de": "Fondue"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سويسرا",
+            "de": "Schweiz"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبنة ذائبة",
+            "de": "geschmolzener Käse"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-026",
+      "text": {
+        "ar": "راكليت",
+        "de": "Raclette"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شتاء",
+            "de": "Winter"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبنة",
+            "de": "Käse"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-027",
+      "text": {
+        "ar": "ستيك",
+        "de": "Steak"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "شوي",
+            "de": "Grillen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "لحم",
+            "de": "Fleisch"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-028",
+      "text": {
+        "ar": "دجاج مشوي",
+        "de": "Brathähnchen"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "عائلة",
+            "de": "Familie"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فرن",
+            "de": "Ofen"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-029",
+      "text": {
+        "ar": "فيش أند تشيبس",
+        "de": "Fish and Chips"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بريطانيا",
+            "de": "Großbritannien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قلي",
+            "de": "Frittieren"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-030",
+      "text": {
+        "ar": "غولاش",
+        "de": "Gulasch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المجر",
+            "de": "Ungarn"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فلفل أحمر",
+            "de": "Paprika"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-031",
+      "text": {
+        "ar": "بورش",
+        "de": "Borschtsch"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "روسيا",
+            "de": "Russland"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "شمندر",
+            "de": "Rote Bete"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-032",
+      "text": {
+        "ar": "موساكا",
+        "de": "Moussaka"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اليونان",
+            "de": "Griechenland"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "باذنجان",
+            "de": "Aubergine"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-033",
+      "text": {
+        "ar": "جيروس",
+        "de": "Gyros"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اليونان",
+            "de": "Griechenland"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سيخ",
+            "de": "Spieß"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-034",
+      "text": {
+        "ar": "سوفلاكي",
+        "de": "Souvlaki"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اليونان",
+            "de": "Griechenland"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سيخ",
+            "de": "Spieß"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-035",
+      "text": {
+        "ar": "كسكس",
+        "de": "Couscous"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المغرب",
+            "de": "Marokko"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "سميد",
+            "de": "Grieß"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-036",
+      "text": {
+        "ar": "طاجين",
+        "de": "Tajine"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المغرب",
+            "de": "Marokko"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "فخار",
+            "de": "Ton"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-037",
+      "text": {
+        "ar": "دونر كباب",
+        "de": "Döner"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "برلين",
+            "de": "Berlin"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صلصة",
+            "de": "Soße"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-038",
+      "text": {
+        "ar": "بيلميني",
+        "de": "Pelmeni"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "روسيا",
+            "de": "Russland"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عجين",
+            "de": "Teig"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-039",
+      "text": {
+        "ar": "بيروجي",
+        "de": "Pierogi"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "بولندا",
+            "de": "Polen"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عجين",
+            "de": "Teig"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-040",
+      "text": {
+        "ar": "ناتشوز",
+        "de": "Nachos"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "سينما",
+            "de": "Kino"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبنة ذائبة",
+            "de": "geschmolzener Käse"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-041",
+      "text": {
+        "ar": "كيساديا",
+        "de": "Quesadilla"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المكسيك",
+            "de": "Mexiko"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "تورتيلا",
+            "de": "Tortilla"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-042",
+      "text": {
+        "ar": "غواكامولي",
+        "de": "Guacamole"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "المكسيك",
+            "de": "Mexiko"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أفوكادو",
+            "de": "Avocado"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-043",
+      "text": {
+        "ar": "سلطة سيزر",
+        "de": "Caesar Salad"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مطعم",
+            "de": "Restaurant"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خبز محمص",
+            "de": "Croutons"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-044",
+      "text": {
+        "ar": "سلطة يونانية",
+        "de": "Griechischer Salat"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "صيف",
+            "de": "Sommer"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "جبنة فيتا",
+            "de": "Feta"
+          }
+        }
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "world-food-045",
+      "text": {
+        "ar": "توست",
+        "de": "Toast"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "زبدة",
+            "de": "Butter"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-046",
+      "text": {
+        "ar": "ساندويش",
+        "de": "Sandwich"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "مدرسة",
+            "de": "Schule"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "خبز",
+            "de": "Brot"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-047",
+      "text": {
+        "ar": "أومليت",
+        "de": "Omelett"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فطور",
+            "de": "Frühstück"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "بيض",
+            "de": "Eier"
+          }
+        }
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "world-food-048",
+      "text": {
+        "ar": "تيرياكي",
+        "de": "Teriyaki"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اليابان",
+            "de": "Japan"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "صلصة حلوة",
+            "de": "süße Soße"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-049",
+      "text": {
+        "ar": "تمبورا",
+        "de": "Tempura"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "اليابان",
+            "de": "Japan"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "قلي",
+            "de": "Frittieren"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-050",
+      "text": {
+        "ar": "بيبيمباب",
+        "de": "Bibimbap"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كوريا",
+            "de": "Korea"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "أرز",
+            "de": "Reis"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-051",
+      "text": {
+        "ar": "كيمتشي",
+        "de": "Kimchi"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "كوريا",
+            "de": "Korea"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "ملفوف",
+            "de": "Kohl"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-052",
+      "text": {
+        "ar": "فو",
+        "de": "Pho"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "فيتنام",
+            "de": "Vietnam"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "مرق",
+            "de": "Brühe"
+          }
+        }
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "world-food-053",
+      "text": {
+        "ar": "دال",
+        "de": "Dal"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "text": {
+            "ar": "الهند",
+            "de": "Indien"
+          }
+        },
+        {
+          "level": 2,
+          "text": {
+            "ar": "عدس",
+            "de": "Linsen"
+          }
+        }
+      ],
+      "difficulty": 3
+    }
+  ]
+}
