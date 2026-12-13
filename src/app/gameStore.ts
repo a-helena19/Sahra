@@ -1,11 +1,14 @@
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import type { DemoGame } from '../features/demo/types';
+import type { ImpostorGame } from '../features/impostor/types';
 import { onResume } from '../features/reveal/engine';
 import { onResumeVote } from '../features/vote/engine';
 
 /** The game in progress. Persisted after every change so iOS killing the app loses nothing. */
-export type ActiveGame = { kind: 'demo'; route: '/demo'; data: DemoGame };
+export type ActiveGame =
+  | { kind: 'demo'; route: '/demo'; data: DemoGame }
+  | { kind: 'impostor'; route: '/impostor'; data: ImpostorGame };
 
 interface GameStore {
   active: ActiveGame | null;
@@ -17,11 +20,9 @@ interface GameStore {
 /** Never resume straight into a secret screen (card, ballot). */
 export function sanitizeOnResume(g: ActiveGame | null): ActiveGame | null {
   if (!g) return g;
-  if (g.kind === 'demo') {
-    const d = g.data;
-    return { ...g, data: { ...d, reveal: onResume(d.reveal), vote: d.vote ? onResumeVote(d.vote) : null } };
-  }
-  return g;
+  const d = g.data;
+  const data = { ...d, reveal: onResume(d.reveal), vote: d.vote ? onResumeVote(d.vote) : null };
+  return { ...g, data } as ActiveGame;
 }
 
 export const useGameStore = create<GameStore>()(

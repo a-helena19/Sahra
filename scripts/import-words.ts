@@ -17,7 +17,10 @@ let current: CategoryFile | null = null;
 for (const [i, raw] of readFileSync(src, 'utf8').split(/\r?\n/).entries()) {
   const line = raw.trim();
   if (!line || line.startsWith('//')) continue;
-  const f = line.replace(/^#/, '').split('|').map((s) => s.trim());
+  const f = line
+    .replace(/^#/, '')
+    .split('|')
+    .map((s) => s.trim());
   if (line.startsWith('#')) {
     const [id, icon, ar, de] = f;
     current = { category: { id: id!, icon: icon!, name: { ar: ar!, de: de! } }, words: [] };

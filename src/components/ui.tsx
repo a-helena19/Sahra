@@ -73,3 +73,83 @@ export function Toggle({
     </button>
   );
 }
+
+/** Pill-style single choice. */
+export function Segmented<T extends string | number>({
+  value,
+  options,
+  onChange,
+  label,
+}: {
+  value: T;
+  options: { value: T; label: string }[];
+  onChange: (v: T) => void;
+  label: string;
+}) {
+  return (
+    <div role="radiogroup" aria-label={label} className="flex flex-wrap gap-1 rounded-2xl bg-surface-2 p-1">
+      {options.map((o) => (
+        <button
+          key={String(o.value)}
+          type="button"
+          role="radio"
+          aria-checked={value === o.value}
+          onClick={() => onChange(o.value)}
+          className={`min-h-10 flex-1 rounded-xl px-3 ${value === o.value ? 'bg-accent font-bold text-black' : ''}`}
+        >
+          {o.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export function Stepper({
+  value,
+  min,
+  max,
+  onChange,
+  label,
+}: {
+  value: number;
+  min: number;
+  max: number;
+  onChange: (v: number) => void;
+  label: string;
+}) {
+  return (
+    <div className="flex items-center gap-3" role="group" aria-label={label}>
+      <button
+        type="button"
+        aria-label={`${label} ناقص`}
+        disabled={value <= min}
+        onClick={() => onChange(value - 1)}
+        className="size-11 rounded-full bg-surface-2 text-2xl disabled:opacity-30"
+      >
+        −
+      </button>
+      <span className="w-8 text-center text-2xl font-bold tabular-nums" data-testid={`stepper-${label}`}>
+        {value}
+      </span>
+      <button
+        type="button"
+        aria-label={`${label} زائد`}
+        disabled={value >= max}
+        onClick={() => onChange(value + 1)}
+        className="size-11 rounded-full bg-surface-2 text-2xl disabled:opacity-30"
+      >
+        +
+      </button>
+    </div>
+  );
+}
+
+export function Field({ label, children, hint }: { label: string; children: ReactNode; hint?: string }) {
+  return (
+    <div className="flex flex-col gap-2 rounded-2xl bg-surface p-4">
+      <span className="text-lg font-bold">{label}</span>
+      {children}
+      {hint && <span className="text-sm text-muted">{hint}</span>}
+    </div>
+  );
+}

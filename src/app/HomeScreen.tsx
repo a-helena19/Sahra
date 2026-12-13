@@ -4,7 +4,17 @@ import { Button, Screen } from '../components/ui';
 import { useGameStore } from './gameStore';
 import { useRoster } from '../db/players';
 
-const GAMES = [
+interface GameTile {
+  id: string;
+  ar: string;
+  de: string;
+  line: string;
+  players: string;
+  color: string;
+  to?: string;
+}
+
+const GAMES: GameTile[] = [
   {
     id: 'impostor',
     ar: 'امبوستر',
@@ -12,6 +22,7 @@ const GAMES = [
     line: 'الكل يعرف الكلمة… إلا واحد',
     players: '3+',
     color: 'var(--color-impostor)',
+    to: '/impostor',
   },
   {
     id: 'mafia',
@@ -45,7 +56,7 @@ const GAMES = [
     players: '3+',
     color: 'var(--color-wyr)',
   },
-] as const;
+];
 
 export function HomeScreen() {
   const active = useGameStore((s) => s.active);
@@ -90,26 +101,40 @@ export function HomeScreen() {
       </div>
 
       <ul className="flex flex-col gap-3">
-        {GAMES.map((g) => (
-          <li
-            key={g.id}
-            className="flex items-center gap-4 rounded-2xl bg-surface p-4 opacity-60"
-            style={{ borderInlineStart: `6px solid ${g.color}` }}
-          >
-            <div className="flex-1">
-              <p className="text-xl font-bold">
-                {g.ar}{' '}
-                <span lang="de" dir="ltr" className="font-de text-base font-normal text-muted">
-                  · {g.de}
-                </span>
-              </p>
-              <p className="text-muted">{g.line}</p>
-            </div>
-            <span className="text-sm text-muted">
-              <span dir="ltr">{g.players}</span> · قريباً
-            </span>
-          </li>
-        ))}
+        {GAMES.map((g) => {
+          const body = (
+            <>
+              <div className="flex-1">
+                <p className="text-xl font-bold">
+                  {g.ar}{' '}
+                  <span lang="de" dir="ltr" className="font-de text-base font-normal text-muted">
+                    · {g.de}
+                  </span>
+                </p>
+                <p className="text-muted">{g.line}</p>
+              </div>
+              <span className="text-sm text-muted">
+                <span dir="ltr">{g.players}</span>
+                {g.to ? '' : ' · قريباً'}
+              </span>
+            </>
+          );
+          const cls = 'flex items-center gap-4 rounded-2xl bg-surface p-4';
+          const style = { borderInlineStart: `6px solid ${g.color}` };
+          return (
+            <li key={g.id}>
+              {g.to ? (
+                <Link to={g.to} className={cls} style={style} data-testid={`game-${g.id}`}>
+                  {body}
+                </Link>
+              ) : (
+                <div className={`${cls} opacity-60`} style={style}>
+                  {body}
+                </div>
+              )}
+            </li>
+          );
+        })}
       </ul>
 
       <Link

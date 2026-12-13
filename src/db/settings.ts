@@ -1,5 +1,6 @@
 import { useDbQuery } from './live';
 import { db } from './dexie';
+import type { ImpostorConfig } from '../features/impostor/types';
 
 export interface AppSettings {
   soundOn: boolean;
@@ -10,6 +11,9 @@ export interface AppSettings {
   voteMode: 'secret' | 'open';
   currentGroupId: string | null;
   currentSessionId: string | null;
+  /** Last Impostor setup (spec: remember last choices). */
+  impostorConfig: ImpostorConfig | null;
+  impostorLastCategory: string | null;
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
@@ -19,6 +23,8 @@ export const DEFAULT_SETTINGS: AppSettings = {
   voteMode: 'secret',
   currentGroupId: null,
   currentSessionId: null,
+  impostorConfig: null,
+  impostorLastCategory: null,
 };
 
 export async function getSetting<K extends keyof AppSettings>(key: K): Promise<AppSettings[K]> {
@@ -32,8 +38,14 @@ export async function setSetting<K extends keyof AppSettings>(key: K, value: App
 
 /** All settings, defaults filled in. Returns defaults until IndexedDB has answered. */
 export function useSettings(): AppSettings {
+  return useLoadedSettings() ?? DEFAULT_SETTINGS;
+}
+
+/** Like useSettings, but undefined until the stored values are loaded. */
+export function useLoadedSettings(): AppSettings | undefined {
   const rows = useDbQuery(() => db.settings.toArray(), []);
+  if (!rows) return undefined;
   const out = { ...DEFAULT_SETTINGS } as Record<string, unknown>;
-  for (const r of rows ?? []) if (r.key in DEFAULT_SETTINGS) out[r.key] = r.value;
+  for (const r of rows) if (r.key in DEFAULT_SETTINGS) out[r.key] = r.value;
   return out as unknown as AppSettings;
 }
