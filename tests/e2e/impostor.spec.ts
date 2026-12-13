@@ -153,3 +153,16 @@ test('Impostor resume: reload mid-vote keeps the game', async ({ page }) => {
   await page.goto('./'); // relaunch at start URL
   await expect(page).toHaveURL(/#\/impostor$/);
 });
+
+test('Impostor setup: the start button never covers the last option', async ({ page }) => {
+  await addPlayers(page, names(3));
+  await page.goto('./#/impostor');
+  const last = page.getByRole('radiogroup', { name: 'التصويت' });
+  await last.scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  const opt = (await last.boundingBox())!;
+  const btn = (await page.getByRole('button', { name: 'ابدأ الجولة' }).boundingBox())!;
+  expect(opt.y + opt.height).toBeLessThanOrEqual(btn.y);
+  await last.getByRole('radio').last().click(); // clickable, not intercepted
+  await expect(last.getByRole('radio').last()).toHaveAttribute('aria-checked', 'true');
+});

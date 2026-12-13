@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { BiText } from './BiText';
-import { Button, Screen } from './ui';
+import { Button, Screen, StickyFooter } from './ui';
 import { PassPhoneScreen } from './PassPhoneScreen';
 import { PlayerChip } from './PlayerChip';
 import { textOn } from '../features/players/colors';
@@ -96,7 +96,7 @@ function Ballot({
     >
       <p className="text-center text-muted">{voter.name}</p>
       <BiText ar={prompt.ar} de={prompt.de} size="lg" />
-      <ul className="flex flex-col gap-2 pb-28">
+      <ul className="flex flex-col gap-2">
         {targets.map((t) => (
           <li key={t.id}>
             <button
@@ -115,7 +115,7 @@ function Ballot({
           </li>
         ))}
       </ul>
-      <div className="safe-page fixed inset-x-0 bottom-0 bg-bg/95">
+      <StickyFooter>
         <Button className="w-full" disabled={!chosen} onClick={() => chosen && onCast(chosen.id)}>
           <BiText
             ar={chosen ? `تأكيد: ${bidi(chosen.name)}` : 'اختر اسماً'}
@@ -123,7 +123,7 @@ function Ballot({
             size="sm"
           />
         </Button>
-      </div>
+      </StickyFooter>
     </section>
   );
 }
@@ -182,11 +182,11 @@ function OpenVote({
           );
         })}
       </ul>
-      <div className="safe-page fixed inset-x-0 bottom-0 bg-bg/95">
+      <StickyFooter>
         <Button className="w-full" onClick={() => dispatch({ type: 'finishOpen' })}>
           <BiText ar="النتيجة" de="Ergebnis" size="sm" />
         </Button>
-      </div>
+      </StickyFooter>
     </Screen>
   );
 }

@@ -9,6 +9,20 @@ export function Screen({ children, className = '' }: { children: ReactNode; clas
   );
 }
 
+/**
+ * Bottom action bar that stays visible while scrolling but takes up space in the page flow,
+ * so it can never cover the last item (a fixed bar did, see DECISIONS #42).
+ */
+export function StickyFooter({ children, className = '' }: { children: ReactNode; className?: string }) {
+  return (
+    <div
+      className={`sticky bottom-0 z-10 -mx-4 mt-auto flex flex-col gap-1 bg-bg/95 px-4 pt-2 pb-[max(env(safe-area-inset-bottom),1rem)] -mb-[max(env(safe-area-inset-bottom),1rem)] backdrop-blur ${className}`}
+    >
+      {children}
+    </div>
+  );
+}
+
 export function TopBar({ title, back = '/', end }: { title: string; back?: string | null; end?: ReactNode }) {
   return (
     <header className="flex min-h-14 items-center gap-3">

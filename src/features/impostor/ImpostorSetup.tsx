@@ -4,7 +4,7 @@ import { useGameStore } from '../../app/gameStore';
 import { useRoster } from '../../db/players';
 import { setSetting, useLoadedSettings } from '../../db/settings';
 import { CATEGORIES } from '../../data/words';
-import { Button, Field, Screen, Segmented, Stepper, Toggle, TopBar } from '../../components/ui';
+import { Button, Field, Screen, Segmented, Stepper, Toggle, TopBar, StickyFooter } from '../../components/ui';
 import { maxImpostors, validateConfig } from './engine';
 import { startImpostorRound } from './start';
 import { DEFAULT_IMPOSTOR_CONFIG, type ImpostorConfig } from './types';
@@ -38,7 +38,7 @@ export function ImpostorSetup() {
   }
 
   return (
-    <Screen className="pb-28">
+    <Screen>
       <TopBar title="امبوستر" />
       <Rules />
 
@@ -191,7 +191,7 @@ export function ImpostorSetup() {
         />
       </Field>
 
-      <div className="safe-page fixed inset-x-0 bottom-0 z-10 mx-auto flex max-w-md flex-col gap-1 bg-bg/95">
+      <StickyFooter>
         {error && (
           <p role="alert" className="text-center text-amber-400">
             {error}
@@ -200,7 +200,7 @@ export function ImpostorSetup() {
         <Button disabled={!!error || busy} onClick={() => void begin()}>
           ابدأ الجولة
         </Button>
-      </div>
+      </StickyFooter>
     </Screen>
   );
 }
