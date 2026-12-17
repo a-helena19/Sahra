@@ -33,8 +33,15 @@ export const CategoryFileSchema = z.object({
 /** src/data/words/categories.json: ordered list of category ids (one file per id). */
 export const CategoryIndexSchema = z.array(z.string().regex(/^[a-z0-9-]+$/));
 
-export const WhoAmongSchema = z.array(z.object({ id: z.string().min(1), text: BiSchema }));
-export const WouldYouRatherSchema = z.array(z.object({ id: z.string().min(1), a: BiSchema, b: BiSchema }));
+/** «تحدّي الاستطلاع»: a question and its most common answers, most popular first. */
+export const SurveyAnswerSchema = z.object({ text: BiSchema, points: z.number().int().min(2).max(90) });
+export const SurveyQuestionSchema = z.object({
+  id: z.string().regex(/^feud-[0-9]{3}$/),
+  q: BiSchema,
+  answers: z.array(SurveyAnswerSchema).min(4).max(8),
+});
+export const SurveyFileSchema = z.array(SurveyQuestionSchema);
+export type SurveyQuestion = z.infer<typeof SurveyQuestionSchema>;
 
 export type CategoryFile = z.infer<typeof CategoryFileSchema>;
 export type WordEntry = z.infer<typeof WordSchema>;

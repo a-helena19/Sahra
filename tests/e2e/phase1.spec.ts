@@ -139,10 +139,18 @@ test('scoreboard: manual edit and new evening', async ({ page }) => {
   await addPlayers(page, ['Anna', 'سارة', 'Omar']);
   await page.goto('./#/scores');
   await page.getByRole('button', { name: 'تعديل' }).click();
+  const rows = page.getByTestId('scoreboard').locator('li');
+  const before = await rows.allTextContents();
   await page.getByRole('button', { name: 'زيد نقطة لـ سارة' }).click();
   await page.getByRole('button', { name: 'زيد نقطة لـ سارة' }).click();
   await expect(page.getByTestId('score-سارة')).toHaveText('2');
-  await expect(page.getByTestId('scoreboard').locator('li').first()).toContainText('سارة');
+  // rows stay in place while editing (a fast second tap must not hit another player)…
+  expect((await rows.allTextContents()).map((t) => t.replace(/[\d+−-]/g, ''))).toEqual(
+    before.map((t) => t.replace(/[\d+−-]/g, '')),
+  );
+  // …and are ranked again when editing is done
+  await page.getByRole('button', { name: 'تم' }).click();
+  await expect(rows.first()).toContainText('سارة');
   page.once('dialog', (d) => void d.accept());
   await page.getByRole('button', { name: 'سهرة جديدة' }).click();
   await expect(page.getByTestId('score-سارة')).toHaveText('0');

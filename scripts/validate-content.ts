@@ -5,14 +5,13 @@ import type { ZodType } from 'zod';
 import {
   CategoryFileSchema,
   CategoryIndexSchema,
-  WhoAmongSchema,
-  WouldYouRatherSchema,
+  SurveyFileSchema,
   type CategoryFile,
 } from '../src/data/schema';
-import { blockedTerm, checkCategories, checkUniqueIds, type Issue } from './content-rules';
+import { checkCategories, checkSurvey, type Issue } from './content-rules';
 
 const WORDS_DIR = 'src/data/words';
-const PROMPTS_DIR = 'src/data/prompts';
+const SURVEY_FILE = 'src/data/survey/questions.json';
 const issues: Issue[] = [];
 
 function load<T>(file: string, schema: ZodType<T>): T | null {
@@ -58,38 +57,20 @@ for (const f of onDisk) {
 }
 issues.push(...checkCategories(categories));
 
-// --- prompts ---
-let whoCount = 0;
-let wyrCount = 0;
-const whoFile = join(PROMPTS_DIR, 'who-among.json');
-if (existsSync(whoFile)) {
-  const who = load(whoFile, WhoAmongSchema);
-  if (who) {
-    whoCount = who.length;
-    issues.push(...checkUniqueIds(whoFile, who));
-    for (const p of who) {
-      const b = blockedTerm(p.text);
-      if (b) issues.push({ file: whoFile, message: `${p.id}: blocked term "${b}"` });
-    }
-  }
-}
-const wyrFile = join(PROMPTS_DIR, 'would-you-rather.json');
-if (existsSync(wyrFile)) {
-  const wyr = load(wyrFile, WouldYouRatherSchema);
-  if (wyr) {
-    wyrCount = wyr.length;
-    issues.push(...checkUniqueIds(wyrFile, wyr));
-    for (const p of wyr) {
-      const b = blockedTerm(p.a) ?? blockedTerm(p.b);
-      if (b) issues.push({ file: wyrFile, message: `${p.id}: blocked term "${b}"` });
-    }
+// --- survey questions («تحدّي الاستطلاع») ---
+const surveyFile = SURVEY_FILE;
+let surveyCount = 0;
+if (!existsSync(surveyFile)) issues.push({ file: surveyFile, message: 'missing' });
+else {
+  const qs = load(surveyFile, SurveyFileSchema);
+  if (qs) {
+    surveyCount = qs.length;
+    issues.push(...checkSurvey(surveyFile, qs));
   }
 }
 
 const words = categories.reduce((n, c) => n + c.data.words.length, 0);
-console.log(
-  `content: ${categories.length} categories, ${words} words, ${whoCount} who-among, ${wyrCount} would-you-rather`,
-);
+console.log(`content: ${categories.length} categories, ${words} words, ${surveyCount} survey questions`);
 if (issues.length) {
   for (const i of issues) console.error(`✗ ${i.file}: ${i.message}`);
   console.error(`\n${issues.length} content issue(s) — build stopped.`);

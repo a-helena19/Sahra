@@ -39,3 +39,9 @@ export function categoryById(id: string): Category {
   if (!c) throw new Error(`unknown category ${id}`);
   return c;
 }
+
+/** Saved category ids that still exist; all categories the first time. */
+export function initialCategories(saved: string[] | undefined): string[] {
+  if (!saved) return CATEGORIES.map((c) => c.id);
+  return saved.filter((id) => catById.has(id));
+}

@@ -16,7 +16,7 @@ export interface Group {
   updatedAt: number;
 }
 
-export type GameId = 'mafia' | 'impostor' | 'headsup' | 'whoAmong' | 'wouldYouRather';
+export type GameId = 'mafia' | 'impostor' | 'headsup' | 'feud';
 
 export interface RoundLog {
   id: string;

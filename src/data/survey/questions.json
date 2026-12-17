@@ -1,0 +1,6882 @@
+[
+  {
+    "id": "feud-001",
+    "q": {
+      "ar": "شي بتلاقيه بمطبخ كل بيت عربي",
+      "de": "Etwas, das man in jeder arabischen Küche findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "إبريق شاي",
+          "de": "Teekanne"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "بهارات",
+          "de": "Gewürze"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "زيت زيتون",
+          "de": "Olivenöl"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "رز",
+          "de": "Reis"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "دلّة قهوة",
+          "de": "Kaffeekanne"
+        },
+        "points": 9
+      },
+      {
+        "text": {
+          "ar": "طنجرة كبيرة",
+          "de": "großer Topf"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-002",
+    "q": {
+      "ar": "أكلة بتنعمل لما يجي ضيوف",
+      "de": "Ein Essen, das man für Gäste kocht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "منسف",
+          "de": "Mansaf"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "مقلوبة",
+          "de": "Maqluba"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "كبسة",
+          "de": "Kabsa"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "محاشي",
+          "de": "gefülltes Gemüse"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "مشاوي",
+          "de": "Gegrilltes"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-003",
+    "q": {
+      "ar": "شي بتعمله أول ما تصحى الصبح",
+      "de": "Etwas, das man direkt nach dem Aufwachen macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تشوف الجوال",
+          "de": "aufs Handy schauen"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تغسل وجهك",
+          "de": "Gesicht waschen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "تشرب قهوة",
+          "de": "Kaffee trinken"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تطفي المنبّه",
+          "de": "Wecker ausmachen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تفرك سنانك",
+          "de": "Zähne putzen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-004",
+    "q": {
+      "ar": "شي بتاخذه معك عالبحر",
+      "de": "Etwas, das man an den Strand mitnimmt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "منشفة",
+          "de": "Handtuch"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "كريم شمس",
+          "de": "Sonnencreme"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "نظارة شمس",
+          "de": "Sonnenbrille"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "مايّ",
+          "de": "Wasser"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "شمسية",
+          "de": "Sonnenschirm"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "كرة",
+          "de": "Ball"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-005",
+    "q": {
+      "ar": "سبب بيخلّي الواحد يتأخر عالشغل",
+      "de": "Ein Grund, zu spät zur Arbeit zu kommen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "زحمة سير",
+          "de": "Stau"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "ما سمع المنبّه",
+          "de": "Wecker überhört"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "نام متأخر",
+          "de": "spät eingeschlafen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "الباص تأخر",
+          "de": "Bus verspätet"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "ما لقى المفاتيح",
+          "de": "Schlüssel nicht gefunden"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-006",
+    "q": {
+      "ar": "حيوان بتشوفه بحديقة الحيوانات",
+      "de": "Ein Tier, das man im Zoo sieht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "أسد",
+          "de": "Löwe"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "فيل",
+          "de": "Elefant"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "زرافة",
+          "de": "Giraffe"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "قرد",
+          "de": "Affe"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "نمر",
+          "de": "Tiger"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "دب",
+          "de": "Bär"
+        },
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "feud-007",
+    "q": {
+      "ar": "شي بتلاقيه بشنطة الأم",
+      "de": "Etwas, das man in Mamas Handtasche findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "محارم",
+          "de": "Taschentücher"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "مفاتيح",
+          "de": "Schlüssel"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "محفظة",
+          "de": "Geldbörse"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "أحمر شفاه",
+          "de": "Lippenstift"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "علكة",
+          "de": "Kaugummi"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "أدوية",
+          "de": "Medikamente"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-008",
+    "q": {
+      "ar": "شي الأولاد بيطلبوه من السوبرماركت",
+      "de": "Etwas, das Kinder im Supermarkt haben wollen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "شوكولا",
+          "de": "Schokolade"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "شيبس",
+          "de": "Chips"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "بوظة",
+          "de": "Eis"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "حلو",
+          "de": "Süßigkeiten"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "ألعاب",
+          "de": "Spielzeug"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-009",
+    "q": {
+      "ar": "مكان بتروح عليه بالعطلة",
+      "de": "Ein Ort, an den man im Urlaub fährt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "البحر",
+          "de": "Meer"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "الجبل",
+          "de": "Berge"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "عند الأهل",
+          "de": "zur Familie"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "مدينة كبيرة",
+          "de": "Großstadt"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "المسبح",
+          "de": "Schwimmbad"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "مخيم",
+          "de": "Campingplatz"
+        },
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "feud-010",
+    "q": {
+      "ar": "شي بيضيع دايماً بالبيت",
+      "de": "Etwas, das zu Hause ständig verschwindet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ريموت التلفزيون",
+          "de": "Fernbedienung"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "المفاتيح",
+          "de": "Schlüssel"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "شاحن الجوال",
+          "de": "Handyladegerät"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "الجوال",
+          "de": "Handy"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "فردة جراب",
+          "de": "einzelne Socke"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-011",
+    "q": {
+      "ar": "فاكهة بتاكلها بالصيف",
+      "de": "Obst, das man im Sommer isst"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "بطيخ",
+          "de": "Wassermelone"
+        },
+        "points": 42
+      },
+      {
+        "text": {
+          "ar": "مشمش",
+          "de": "Aprikose"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "عنب",
+          "de": "Trauben"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "خوخ",
+          "de": "Pfirsich"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "شمّام",
+          "de": "Honigmelone"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "كرز",
+          "de": "Kirschen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-012",
+    "q": {
+      "ar": "شي بتعمله لما تكون زهقان",
+      "de": "Etwas, das man macht, wenn einem langweilig ist"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تلعب بالجوال",
+          "de": "am Handy spielen"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تتفرج تلفزيون",
+          "de": "fernsehen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "تنام",
+          "de": "schlafen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تاكل",
+          "de": "essen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تطلع مشوار",
+          "de": "spazieren gehen"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "تحكي مع صاحبك",
+          "de": "Freunde anrufen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-013",
+    "q": {
+      "ar": "شي بتلاقيه بغرفة النوم",
+      "de": "Etwas, das man im Schlafzimmer findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تخت",
+          "de": "Bett"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "خزانة",
+          "de": "Kleiderschrank"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "مخدّة",
+          "de": "Kissen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "مراية",
+          "de": "Spiegel"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "لمبة صغيرة",
+          "de": "Nachttischlampe"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-014",
+    "q": {
+      "ar": "مهنة بتحتاج تلبس فيها زي خاص",
+      "de": "Ein Beruf mit besonderer Kleidung"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "دكتور",
+          "de": "Arzt"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "شرطي",
+          "de": "Polizist"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "إطفائي",
+          "de": "Feuerwehrmann"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "طيار",
+          "de": "Pilot"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "طبّاخ",
+          "de": "Koch"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "ممرض",
+          "de": "Pfleger"
+        },
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "feud-015",
+    "q": {
+      "ar": "شي بيعمله الناس بالعرس",
+      "de": "Etwas, das Leute auf einer Hochzeit machen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يرقصوا",
+          "de": "tanzen"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "ياكلوا",
+          "de": "essen"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "يصوّروا",
+          "de": "fotografieren"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يزغردوا",
+          "de": "trillern"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يباركوا للعرسان",
+          "de": "dem Brautpaar gratulieren"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-016",
+    "q": {
+      "ar": "شي بتحطه بالشاي",
+      "de": "Etwas, das man in den Tee tut"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "سكر",
+          "de": "Zucker"
+        },
+        "points": 48
+      },
+      {
+        "text": {
+          "ar": "نعنع",
+          "de": "Minze"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "ميرمية",
+          "de": "Salbei"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "حليب",
+          "de": "Milch"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "ليمون",
+          "de": "Zitrone"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-017",
+    "q": {
+      "ar": "شي بتشتريه من الفرن",
+      "de": "Etwas, das man in der Bäckerei kauft"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "خبز",
+          "de": "Brot"
+        },
+        "points": 44
+      },
+      {
+        "text": {
+          "ar": "كعك",
+          "de": "Ka'ak"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "مناقيش",
+          "de": "Manakish"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "كرواسون",
+          "de": "Croissant"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "معجنات",
+          "de": "Gebäck"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-018",
+    "q": {
+      "ar": "رياضة بتنلعب بطابة",
+      "de": "Ein Sport mit Ball"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "كرة قدم",
+          "de": "Fußball"
+        },
+        "points": 46
+      },
+      {
+        "text": {
+          "ar": "كرة سلة",
+          "de": "Basketball"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "كرة طائرة",
+          "de": "Volleyball"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تنس",
+          "de": "Tennis"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "كرة يد",
+          "de": "Handball"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-019",
+    "q": {
+      "ar": "شي بتعمله قبل ما تنام",
+      "de": "Etwas, das man vor dem Schlafen macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تشوف الجوال",
+          "de": "aufs Handy schauen"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "تفرك سنانك",
+          "de": "Zähne putzen"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "تطفي الضو",
+          "de": "Licht ausmachen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "تقرا",
+          "de": "lesen"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "تشرب مي",
+          "de": "Wasser trinken"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "تحط منبّه",
+          "de": "Wecker stellen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-020",
+    "q": {
+      "ar": "شي ما بتطلع من البيت بدونه",
+      "de": "Etwas, ohne das man nicht aus dem Haus geht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "الجوال",
+          "de": "Handy"
+        },
+        "points": 46
+      },
+      {
+        "text": {
+          "ar": "المفاتيح",
+          "de": "Schlüssel"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "المحفظة",
+          "de": "Geldbörse"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "نظارة",
+          "de": "Brille"
+        },
+        "points": 6
+      },
+      {
+        "text": {
+          "ar": "ساعة",
+          "de": "Uhr"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-021",
+    "q": {
+      "ar": "شي لونه أصفر",
+      "de": "Etwas Gelbes"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "موز",
+          "de": "Banane"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "شمس",
+          "de": "Sonne"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "ليمون",
+          "de": "Zitrone"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تاكسي",
+          "de": "Taxi"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "صوص",
+          "de": "Küken"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-022",
+    "q": {
+      "ar": "شي بتلاقيه بالحمّام",
+      "de": "Etwas, das man im Badezimmer findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "صابون",
+          "de": "Seife"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "فرشاة سنان",
+          "de": "Zahnbürste"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "منشفة",
+          "de": "Handtuch"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "شامبو",
+          "de": "Shampoo"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "مراية",
+          "de": "Spiegel"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "ورق تواليت",
+          "de": "Toilettenpapier"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-023",
+    "q": {
+      "ar": "شي بتعمله بعطلة نهاية الأسبوع",
+      "de": "Etwas, das man am Wochenende macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تنام لوقت متأخر",
+          "de": "ausschlafen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "تزور الأهل",
+          "de": "Familie besuchen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "تطلع مع أصحابك",
+          "de": "Freunde treffen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تنظّف البيت",
+          "de": "putzen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تتسوّق",
+          "de": "einkaufen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-024",
+    "q": {
+      "ar": "حيوان بيعيش بالبحر",
+      "de": "Ein Tier, das im Meer lebt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "سمكة",
+          "de": "Fisch"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "حوت",
+          "de": "Wal"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "دلفين",
+          "de": "Delfin"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "قرش",
+          "de": "Hai"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "أخطبوط",
+          "de": "Krake"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "سلحفاة",
+          "de": "Schildkröte"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-025",
+    "q": {
+      "ar": "شي بيخاف منه الأطفال",
+      "de": "Etwas, wovor Kinder Angst haben"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "العتمة",
+          "de": "Dunkelheit"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "الإبرة",
+          "de": "Spritze"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "الوحوش",
+          "de": "Monster"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "الكلاب",
+          "de": "Hunde"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "الرعد",
+          "de": "Donner"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-026",
+    "q": {
+      "ar": "شي بتلبسه بالشتا",
+      "de": "Etwas, das man im Winter trägt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "جاكيت",
+          "de": "Jacke"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "كوفية",
+          "de": "Schal"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "كفوف",
+          "de": "Handschuhe"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "طاقية",
+          "de": "Mütze"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "جزمة",
+          "de": "Stiefel"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-027",
+    "q": {
+      "ar": "شي بتعمله بالسيارة وإنت مستني",
+      "de": "Etwas, das man im Auto beim Warten macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تسمع أغاني",
+          "de": "Musik hören"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "تلعب بالجوال",
+          "de": "am Handy spielen"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "تحكي بالتلفون",
+          "de": "telefonieren"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تاكل شي",
+          "de": "etwas essen"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "تنام",
+          "de": "schlafen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-028",
+    "q": {
+      "ar": "أكلة بتنعمل بالفرن",
+      "de": "Ein Gericht aus dem Ofen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "بيتزا",
+          "de": "Pizza"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "دجاج",
+          "de": "Hähnchen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "صينية بطاطا",
+          "de": "Kartoffelauflauf"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "معجنات",
+          "de": "Teigtaschen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "كيك",
+          "de": "Kuchen"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-029",
+    "q": {
+      "ar": "شي بتلاقيه بالمدرسة",
+      "de": "Etwas, das man in der Schule findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "لوح",
+          "de": "Tafel"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "أستاذ",
+          "de": "Lehrer"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "طاولات",
+          "de": "Tische"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "كتب",
+          "de": "Bücher"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "جرس",
+          "de": "Klingel"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "ساحة",
+          "de": "Schulhof"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-030",
+    "q": {
+      "ar": "شي بيتعطل بالبيت",
+      "de": "Etwas, das im Haus kaputtgeht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "حنفية",
+          "de": "Wasserhahn"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "لمبة",
+          "de": "Glühbirne"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "غسالة",
+          "de": "Waschmaschine"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "إنترنت",
+          "de": "Internet"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "براد",
+          "de": "Kühlschrank"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-031",
+    "q": {
+      "ar": "شي بتحطه عالسلطة",
+      "de": "Etwas, das man auf den Salat tut"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "زيت زيتون",
+          "de": "Olivenöl"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "ليمون",
+          "de": "Zitrone"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "ملح",
+          "de": "Salz"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "خل",
+          "de": "Essig"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "سماق",
+          "de": "Sumach"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-032",
+    "q": {
+      "ar": "هدية بتجيبها لحدا بعيد ميلاده",
+      "de": "Ein Geburtstagsgeschenk"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ورد",
+          "de": "Blumen"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "عطر",
+          "de": "Parfüm"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "ساعة",
+          "de": "Uhr"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "كيك",
+          "de": "Kuchen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "ملابس",
+          "de": "Kleidung"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "ألعاب",
+          "de": "Spielzeug"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-033",
+    "q": {
+      "ar": "شي بيعمل صوت عالي",
+      "de": "Etwas, das sehr laut ist"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "طيارة",
+          "de": "Flugzeug"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "رعد",
+          "de": "Donner"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "زمور السيارة",
+          "de": "Autohupe"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "بيبي بيبكي",
+          "de": "schreiendes Baby"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "مكنسة كهربا",
+          "de": "Staubsauger"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "ألعاب نارية",
+          "de": "Feuerwerk"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-034",
+    "q": {
+      "ar": "شي بتعمله لما يكون الطقس شوب كتير",
+      "de": "Etwas, das man bei großer Hitze macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تشغّل المكيّف",
+          "de": "Klimaanlage an"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تشرب مي باردة",
+          "de": "kaltes Wasser trinken"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تسبح",
+          "de": "schwimmen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تاكل بوظة",
+          "de": "Eis essen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تتحمّم",
+          "de": "duschen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-035",
+    "q": {
+      "ar": "شي بتلاقيه بالحديقة",
+      "de": "Etwas, das man im Park findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "شجر",
+          "de": "Bäume"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "مراجيح",
+          "de": "Schaukeln"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "ورد",
+          "de": "Blumen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "كراسي",
+          "de": "Bänke"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "عصافير",
+          "de": "Vögel"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "نافورة",
+          "de": "Brunnen"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-036",
+    "q": {
+      "ar": "شي بيعمله الطالب بالامتحان",
+      "de": "Etwas, das Schüler in der Prüfung machen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يكتب",
+          "de": "schreiben"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "يفكّر",
+          "de": "nachdenken"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يتوتّر",
+          "de": "nervös sein"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يشوف الساعة",
+          "de": "auf die Uhr schauen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يغش",
+          "de": "abschreiben"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-037",
+    "q": {
+      "ar": "شي بتعمله لما تكون مريض",
+      "de": "Etwas, das man macht, wenn man krank ist"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تنام",
+          "de": "schlafen"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تاخذ دوا",
+          "de": "Medizin nehmen"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "تشرب شوربة",
+          "de": "Suppe trinken"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "تروح عالدكتور",
+          "de": "zum Arzt gehen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تشرب شاي",
+          "de": "Tee trinken"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-038",
+    "q": {
+      "ar": "شي بيكون عنده عجلات",
+      "de": "Etwas mit Rädern"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "سيارة",
+          "de": "Auto"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "بسكليت",
+          "de": "Fahrrad"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "باص",
+          "de": "Bus"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "عربية أطفال",
+          "de": "Kinderwagen"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "شنطة سفر",
+          "de": "Koffer"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-039",
+    "q": {
+      "ar": "شي بتعمله بالعيد",
+      "de": "Etwas, das man am Festtag macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تزور الأهل",
+          "de": "Familie besuchen"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تلبس جديد",
+          "de": "Neues anziehen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "تاخذ عيدية",
+          "de": "Festgeld bekommen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تاكل حلو",
+          "de": "Süßes essen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تطلع مشوار",
+          "de": "Ausflug machen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-040",
+    "q": {
+      "ar": "شي بتلاقيه بالمطار",
+      "de": "Etwas, das man am Flughafen findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "طيارات",
+          "de": "Flugzeuge"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "شنط",
+          "de": "Koffer"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "جوازات سفر",
+          "de": "Reisepässe"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "كافيه",
+          "de": "Café"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "سوق حرة",
+          "de": "Duty-free"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "شاشات",
+          "de": "Anzeigetafeln"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-041",
+    "q": {
+      "ar": "شي بتلاقيه بالبراد",
+      "de": "Etwas, das man im Kühlschrank findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "حليب",
+          "de": "Milch"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "بيض",
+          "de": "Eier"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "جبنة",
+          "de": "Käse"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "خضرة",
+          "de": "Gemüse"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "مي",
+          "de": "Wasser"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "لبنة",
+          "de": "Labneh"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-042",
+    "q": {
+      "ar": "شي بتعمله وإنت عم تحكي بالتلفون",
+      "de": "Etwas, das man beim Telefonieren nebenbei macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تمشي",
+          "de": "herumlaufen"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تاكل",
+          "de": "essen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "ترتّب",
+          "de": "aufräumen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تطبخ",
+          "de": "kochen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تخربش عالورق",
+          "de": "kritzeln"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "تتفرج تلفزيون",
+          "de": "fernsehen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-043",
+    "q": {
+      "ar": "شي بتعمله العيلة مع بعض بالسهرة",
+      "de": "Etwas, das die Familie abends zusammen macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تتفرج تلفزيون",
+          "de": "fernsehen"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تشرب شاي",
+          "de": "Tee trinken"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "تلعب ورق",
+          "de": "Karten spielen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "تاكل بزر",
+          "de": "Kerne knabbern"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تحكي قصص",
+          "de": "Geschichten erzählen"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-044",
+    "q": {
+      "ar": "شي بتحطه بالشنطة لما تسافر",
+      "de": "Etwas, das man in den Reisekoffer packt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ملابس",
+          "de": "Kleidung"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "شاحن",
+          "de": "Ladegerät"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "فرشاة سنان",
+          "de": "Zahnbürste"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "جواز سفر",
+          "de": "Reisepass"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "أدوية",
+          "de": "Medikamente"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "هدايا",
+          "de": "Geschenke"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-045",
+    "q": {
+      "ar": "شي بيعمله البيبي",
+      "de": "Etwas, das ein Baby macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يبكي",
+          "de": "weinen"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "ينام",
+          "de": "schlafen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "يضحك",
+          "de": "lachen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "ياكل",
+          "de": "essen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يزحف",
+          "de": "krabbeln"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-046",
+    "q": {
+      "ar": "شي بتقوله لما ترد عالتلفون",
+      "de": "Etwas, das man beim Abnehmen sagt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ألو",
+          "de": "Hallo"
+        },
+        "points": 56
+      },
+      {
+        "text": {
+          "ar": "مرحبا",
+          "de": "Hi"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "مين معي؟",
+          "de": "Wer ist da?"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "أهلين",
+          "de": "Grüß dich"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "نعم",
+          "de": "Ja bitte"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-047",
+    "q": {
+      "ar": "شي بتلاقيه بالمستشفى",
+      "de": "Etwas, das man im Krankenhaus findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "دكاترة",
+          "de": "Ärzte"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "ممرضين",
+          "de": "Pflegekräfte"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "تخوت",
+          "de": "Betten"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "إبر",
+          "de": "Spritzen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "كراسي متحركة",
+          "de": "Rollstühle"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "أدوية",
+          "de": "Medikamente"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-048",
+    "q": {
+      "ar": "شي بيطير",
+      "de": "Etwas, das fliegt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "طيارة",
+          "de": "Flugzeug"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "عصفور",
+          "de": "Vogel"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "طيارة ورق",
+          "de": "Drachen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "فراشة",
+          "de": "Schmetterling"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "هليكوبتر",
+          "de": "Hubschrauber"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "بالون",
+          "de": "Luftballon"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-049",
+    "q": {
+      "ar": "شي بتعمله لما تكون معصّب",
+      "de": "Etwas, das man macht, wenn man wütend ist"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تصرّخ",
+          "de": "schreien"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "تسكت",
+          "de": "schweigen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "تطلع من الغرفة",
+          "de": "Raum verlassen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تسكّر الباب بقوة",
+          "de": "Tür knallen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تاخذ نفس عميق",
+          "de": "tief durchatmen"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-050",
+    "q": {
+      "ar": "شي بيعمله الناس بالبحر",
+      "de": "Etwas, das Leute am Meer machen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يسبحوا",
+          "de": "schwimmen"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "يتشمّسوا",
+          "de": "sonnenbaden"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يعمّروا قصور رمل",
+          "de": "Sandburgen bauen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يلعبوا كرة",
+          "de": "Ball spielen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يصيدوا سمك",
+          "de": "angeln"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-051",
+    "q": {
+      "ar": "شي بتعمله لما يقطع الكهربا",
+      "de": "Etwas, das man bei Stromausfall macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تضوّي شمعة",
+          "de": "Kerze anzünden"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تشغّل ضو الجوال",
+          "de": "Handylampe an"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "تنام",
+          "de": "schlafen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تحكي مع العيلة",
+          "de": "mit der Familie reden"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تتصل بالكهربا",
+          "de": "Stromwerk anrufen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-052",
+    "q": {
+      "ar": "شي بيكون لونه أحمر",
+      "de": "Etwas Rotes"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "فراولة",
+          "de": "Erdbeere"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "بندورة",
+          "de": "Tomate"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تفاح",
+          "de": "Apfel"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "وردة",
+          "de": "Rose"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "إشارة المرور",
+          "de": "Ampel"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "دم",
+          "de": "Blut"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-053",
+    "q": {
+      "ar": "شي بتعمله بالسيارة قبل ما تمشي",
+      "de": "Etwas, das man im Auto vor dem Losfahren macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تحط الحزام",
+          "de": "sich anschnallen"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "تظبط المراية",
+          "de": "Spiegel einstellen"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "تشغّل أغاني",
+          "de": "Musik anmachen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تشوف البنزين",
+          "de": "Tank prüfen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تحط العنوان بالخريطة",
+          "de": "Ziel ins Navi"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-054",
+    "q": {
+      "ar": "شي بيخلّيك تضحك",
+      "de": "Etwas, das einen zum Lachen bringt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "نكتة",
+          "de": "Witz"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "فيديو مضحك",
+          "de": "lustiges Video"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "الأطفال",
+          "de": "Kinder"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "صاحبك",
+          "de": "ein Freund"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "فيلم كوميدي",
+          "de": "Komödie"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-055",
+    "q": {
+      "ar": "شي بتلاقيه عالشاطئ",
+      "de": "Etwas, das man am Strand findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "رمل",
+          "de": "Sand"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "صدف",
+          "de": "Muscheln"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "أمواج",
+          "de": "Wellen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "شماسي",
+          "de": "Sonnenschirme"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "ناس",
+          "de": "Leute"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-056",
+    "q": {
+      "ar": "أكلة بتنعمل بالمقلاية",
+      "de": "Etwas, das man in der Pfanne macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "بيض",
+          "de": "Eier"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "بطاطا مقلية",
+          "de": "Pommes"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "فلافل",
+          "de": "Falafel"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "كبة",
+          "de": "Kibbeh"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "سمك",
+          "de": "Fisch"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "لحمة",
+          "de": "Fleisch"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-057",
+    "q": {
+      "ar": "شي بيعمله القط",
+      "de": "Etwas, das eine Katze macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ينام",
+          "de": "schlafen"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "يموّء",
+          "de": "miauen"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "يلعب",
+          "de": "spielen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يخرمش",
+          "de": "kratzen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "ياكل",
+          "de": "fressen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-058",
+    "q": {
+      "ar": "شي بيستعمل بطارية",
+      "de": "Etwas mit Batterie"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ريموت",
+          "de": "Fernbedienung"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "جوال",
+          "de": "Handy"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "ساعة",
+          "de": "Uhr"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "ألعاب",
+          "de": "Spielzeug"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "كاميرا",
+          "de": "Kamera"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "بيل ضو",
+          "de": "Taschenlampe"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-059",
+    "q": {
+      "ar": "شي بتشوفه بالسما",
+      "de": "Etwas, das man am Himmel sieht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "شمس",
+          "de": "Sonne"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "غيوم",
+          "de": "Wolken"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "قمر",
+          "de": "Mond"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "نجوم",
+          "de": "Sterne"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "طيارة",
+          "de": "Flugzeug"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "عصافير",
+          "de": "Vögel"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-060",
+    "q": {
+      "ar": "شي بيزعّل الأم",
+      "de": "Etwas, das Mama ärgert"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "غرفة مكركبة",
+          "de": "unordentliches Zimmer"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "ما حدا يساعد",
+          "de": "keiner hilft"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "الأولاد يتخانقوا",
+          "de": "Kinder streiten"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "التأخير",
+          "de": "Zuspätkommen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "الجوال عالسفرة",
+          "de": "Handy beim Essen"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-061",
+    "q": {
+      "ar": "شي بتعمله لما تزور بيت جديد",
+      "de": "Etwas, das man beim Besuch in einer neuen Wohnung macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تجيب هدية",
+          "de": "Geschenk mitbringen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "تبارك",
+          "de": "gratulieren"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "تتفرّج عالبيت",
+          "de": "Wohnung anschauen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تشرب قهوة",
+          "de": "Kaffee trinken"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تشلح صرمايتك",
+          "de": "Schuhe ausziehen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-062",
+    "q": {
+      "ar": "شي ممكن تلاقيه بجيبتك",
+      "de": "Etwas, das man in der Hosentasche findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "جوال",
+          "de": "Handy"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "مفاتيح",
+          "de": "Schlüssel"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "مصاري",
+          "de": "Geld"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "محارم",
+          "de": "Taschentuch"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "علكة",
+          "de": "Kaugummi"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-063",
+    "q": {
+      "ar": "شي بتلبسه بالصيف",
+      "de": "Etwas, das man im Sommer trägt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تيشيرت",
+          "de": "T-Shirt"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "شورت",
+          "de": "Shorts"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "شبشب",
+          "de": "Flip-Flops"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "نظارة شمس",
+          "de": "Sonnenbrille"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "برنيطة",
+          "de": "Sonnenhut"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-064",
+    "q": {
+      "ar": "مشروب بارد",
+      "de": "Ein kaltes Getränk"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "عصير",
+          "de": "Saft"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "ليموناضة",
+          "de": "Limonade"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "مي",
+          "de": "Wasser"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "كولا",
+          "de": "Cola"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "عيران",
+          "de": "Ayran"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "آيس كوفي",
+          "de": "Eiskaffee"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-065",
+    "q": {
+      "ar": "شي بيعمل ريحة حلوة",
+      "de": "Etwas, das gut riecht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "عطر",
+          "de": "Parfüm"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "ورد",
+          "de": "Blumen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "خبز سخن",
+          "de": "frisches Brot"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "قهوة",
+          "de": "Kaffee"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "بخور",
+          "de": "Räucherwerk"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-066",
+    "q": {
+      "ar": "شي بتعمله لما تشتري جوال جديد",
+      "de": "Etwas, das man mit einem neuen Handy macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تحط كفر",
+          "de": "Hülle drauf"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "تنقل الصور",
+          "de": "Fotos übertragen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "تنزّل تطبيقات",
+          "de": "Apps installieren"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تحط لاصق شاشة",
+          "de": "Schutzfolie"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تصوّره",
+          "de": "es fotografieren"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-067",
+    "q": {
+      "ar": "شي بيعمله الناس بالمطعم",
+      "de": "Etwas, das man im Restaurant macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ياكلوا",
+          "de": "essen"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "يطلبوا من المنيو",
+          "de": "bestellen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يحكوا",
+          "de": "reden"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يصوّروا الأكل",
+          "de": "Essen fotografieren"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يدفعوا",
+          "de": "bezahlen"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-068",
+    "q": {
+      "ar": "شي بيكون فيه أرقام",
+      "de": "Etwas mit Zahlen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ساعة",
+          "de": "Uhr"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "جوال",
+          "de": "Handy"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "آلة حاسبة",
+          "de": "Taschenrechner"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "روزنامة",
+          "de": "Kalender"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "مصاري",
+          "de": "Geldscheine"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "ريموت",
+          "de": "Fernbedienung"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-069",
+    "q": {
+      "ar": "خضرة بتنحط بالشوربة",
+      "de": "Gemüse für die Suppe"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "جزر",
+          "de": "Karotten"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "بطاطا",
+          "de": "Kartoffeln"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "بصل",
+          "de": "Zwiebeln"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "كوسا",
+          "de": "Zucchini"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "عدس",
+          "de": "Linsen"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "كرفس",
+          "de": "Sellerie"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-070",
+    "q": {
+      "ar": "شي بتعمله بالجيم",
+      "de": "Etwas, das man im Fitnessstudio macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ترفع أوزان",
+          "de": "Gewichte heben"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "تركض",
+          "de": "laufen"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "تعرق",
+          "de": "schwitzen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تعمل تمارين بطن",
+          "de": "Bauchübungen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تتصوّر",
+          "de": "Selfies machen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-071",
+    "q": {
+      "ar": "شي بتلاقيه بالصالون",
+      "de": "Etwas, das man im Wohnzimmer findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "كنباية",
+          "de": "Sofa"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "تلفزيون",
+          "de": "Fernseher"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "سجادة",
+          "de": "Teppich"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "طاولة",
+          "de": "Tisch"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "لوحات",
+          "de": "Bilder"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-072",
+    "q": {
+      "ar": "شي بيصير بالشتا",
+      "de": "Etwas, das im Winter passiert"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "مطر",
+          "de": "Regen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "تلج",
+          "de": "Schnee"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "برد",
+          "de": "Kälte"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "الرشح",
+          "de": "Erkältung"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "الليل طويل",
+          "de": "lange Nächte"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-073",
+    "q": {
+      "ar": "شي بتشتريه من الصيدلية",
+      "de": "Etwas aus der Apotheke"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "دوا للراس",
+          "de": "Kopfschmerztabletten"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "شراب للكحة",
+          "de": "Hustensaft"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "لصقات",
+          "de": "Pflaster"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "فيتامينات",
+          "de": "Vitamine"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "كريم",
+          "de": "Creme"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-074",
+    "q": {
+      "ar": "شي بيعمله الكلب",
+      "de": "Etwas, das ein Hund macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ينبح",
+          "de": "bellen"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "يهز ذيله",
+          "de": "mit dem Schwanz wedeln"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يلعب بالطابة",
+          "de": "Ball spielen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "ينام",
+          "de": "schlafen"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "يركض",
+          "de": "rennen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-075",
+    "q": {
+      "ar": "شي بيسوقه الناس",
+      "de": "Etwas, das man fährt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "سيارة",
+          "de": "Auto"
+        },
+        "points": 46
+      },
+      {
+        "text": {
+          "ar": "بسكليت",
+          "de": "Fahrrad"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "موتور",
+          "de": "Motorrad"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "باص",
+          "de": "Bus"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "تراكتور",
+          "de": "Traktor"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-076",
+    "q": {
+      "ar": "شي بيعمله الأب بالبيت",
+      "de": "Etwas, das Papa zu Hause macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يتفرّج أخبار",
+          "de": "Nachrichten schauen"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "يصلّح أشيا",
+          "de": "Sachen reparieren"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "ينام عالكنباية",
+          "de": "auf dem Sofa schlafen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يشرب قهوة",
+          "de": "Kaffee trinken"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يشوي",
+          "de": "grillen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-077",
+    "q": {
+      "ar": "شي لازم يكون بالرحلة",
+      "de": "Etwas, das bei einem Ausflug dabei sein muss"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "أكل",
+          "de": "Essen"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "مي",
+          "de": "Wasser"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "حرام للقعدة",
+          "de": "Picknickdecke"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "أغاني",
+          "de": "Musik"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "ترمس شاي",
+          "de": "Thermoskanne"
+        },
+        "points": 6
+      },
+      {
+        "text": {
+          "ar": "كرة",
+          "de": "Ball"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-078",
+    "q": {
+      "ar": "شي بيطلع من الأرض",
+      "de": "Etwas, das aus der Erde wächst"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "شجر",
+          "de": "Bäume"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "ورد",
+          "de": "Blumen"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "خضرة",
+          "de": "Gemüse"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "عشب",
+          "de": "Gras"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "بطاطا",
+          "de": "Kartoffeln"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-079",
+    "q": {
+      "ar": "شي بتحطه عالحيط",
+      "de": "Etwas, das man an die Wand hängt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "صور",
+          "de": "Fotos"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "ساعة",
+          "de": "Uhr"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "لوحة",
+          "de": "Gemälde"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "مراية",
+          "de": "Spiegel"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تلفزيون",
+          "de": "Fernseher"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-080",
+    "q": {
+      "ar": "شي بيعمله الناس لما يشوفوا بيبي",
+      "de": "Etwas, das Leute bei einem Baby machen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يبتسموا",
+          "de": "lächeln"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "يحملوه",
+          "de": "es halten"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "يعملوا أصوات مضحكة",
+          "de": "lustige Geräusche machen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يبوسوه",
+          "de": "es küssen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يصوّروه",
+          "de": "es fotografieren"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-081",
+    "q": {
+      "ar": "شي بيذوب",
+      "de": "Etwas, das schmilzt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "بوظة",
+          "de": "Eis"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "تلج",
+          "de": "Schnee"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "شوكولا",
+          "de": "Schokolade"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "شمعة",
+          "de": "Kerze"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "زبدة",
+          "de": "Butter"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-082",
+    "q": {
+      "ar": "شي بتلاقيه بالمكتب",
+      "de": "Etwas, das man im Büro findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "كمبيوتر",
+          "de": "Computer"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "أوراق",
+          "de": "Papiere"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "أقلام",
+          "de": "Stifte"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "طابعة",
+          "de": "Drucker"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "كرسي",
+          "de": "Stuhl"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-083",
+    "q": {
+      "ar": "شي بيعمله الولد بأول يوم مدرسة",
+      "de": "Etwas, das ein Kind am ersten Schultag macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يبكي",
+          "de": "weinen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "يتعرّف على أصحاب",
+          "de": "Freunde finden"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يتصوّر",
+          "de": "fotografiert werden"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يلبس شنطة جديدة",
+          "de": "neuen Ranzen tragen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يخاف",
+          "de": "Angst haben"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-084",
+    "q": {
+      "ar": "شي بتعمله بالكافيه",
+      "de": "Etwas, das man im Café macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تشرب قهوة",
+          "de": "Kaffee trinken"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "تحكي مع أصحابك",
+          "de": "mit Freunden reden"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "تشتغل عاللابتوب",
+          "de": "am Laptop arbeiten"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تاكل كيك",
+          "de": "Kuchen essen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تقرا",
+          "de": "lesen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-085",
+    "q": {
+      "ar": "شي بيصير بالعرس العربي",
+      "de": "Etwas, das auf einer arabischen Hochzeit passiert"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "دبكة",
+          "de": "Dabke"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "زفّة",
+          "de": "Hochzeitszug"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "زغاريد",
+          "de": "Trillern"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "أكل كتير",
+          "de": "viel Essen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "سيارات بتزمّر",
+          "de": "hupende Autos"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-086",
+    "q": {
+      "ar": "شي بيكون حامض",
+      "de": "Etwas Saures"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ليمون",
+          "de": "Zitrone"
+        },
+        "points": 52
+      },
+      {
+        "text": {
+          "ar": "مخلل",
+          "de": "eingelegtes Gemüse"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "لبن",
+          "de": "Joghurt"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "خل",
+          "de": "Essig"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "جانرك",
+          "de": "grüne Pflaumen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-087",
+    "q": {
+      "ar": "شي بيعمله الواحد بالمطر",
+      "de": "Etwas, das man im Regen macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يفتح شمسية",
+          "de": "Schirm aufspannen"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "يركض",
+          "de": "rennen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يبقى بالبيت",
+          "de": "zu Hause bleiben"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يلبس جاكيت",
+          "de": "Jacke anziehen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يلعب بالمي",
+          "de": "in Pfützen springen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-088",
+    "q": {
+      "ar": "شي بتعمله لما تلاقي عنكبوت",
+      "de": "Etwas, das man bei einer Spinne macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تصرّخ",
+          "de": "schreien"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تقتله",
+          "de": "töten"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تهرب",
+          "de": "weglaufen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تنادي حدا",
+          "de": "jemanden rufen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تطلّعه برا",
+          "de": "rausbringen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-089",
+    "q": {
+      "ar": "شي بتحطه بالسندويشة",
+      "de": "Etwas aufs Sandwich"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "جبنة",
+          "de": "Käse"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "خس",
+          "de": "Salat"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "بندورة",
+          "de": "Tomate"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "دجاج",
+          "de": "Hähnchen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "مايونيز",
+          "de": "Mayonnaise"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "خيار",
+          "de": "Gurke"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-090",
+    "q": {
+      "ar": "شي بيكون عنده مفتاح",
+      "de": "Etwas mit Schlüssel"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "باب",
+          "de": "Tür"
+        },
+        "points": 42
+      },
+      {
+        "text": {
+          "ar": "سيارة",
+          "de": "Auto"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "خزنة",
+          "de": "Tresor"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "قفل",
+          "de": "Schloss"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "درج",
+          "de": "Schublade"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-091",
+    "q": {
+      "ar": "شي بتعمله لما تنسى شي بالبيت",
+      "de": "Etwas, wenn man etwas zu Hause vergessen hat"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ترجع تجيبه",
+          "de": "zurückgehen"
+        },
+        "points": 42
+      },
+      {
+        "text": {
+          "ar": "تتصل بحدا",
+          "de": "jemanden anrufen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تتضايق",
+          "de": "sich ärgern"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "تكمّل بدونه",
+          "de": "ohne weitermachen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تشتري غيره",
+          "de": "neu kaufen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-092",
+    "q": {
+      "ar": "شي بيعمله الناس بالحفلة",
+      "de": "Etwas, das man auf einer Party macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يرقصوا",
+          "de": "tanzen"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "ياكلوا",
+          "de": "essen"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "يغنّوا",
+          "de": "singen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يصوّروا",
+          "de": "fotografieren"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يلعبوا ألعاب",
+          "de": "Spiele spielen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-093",
+    "q": {
+      "ar": "شي بيحتاج كهربا",
+      "de": "Etwas, das Strom braucht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تلفزيون",
+          "de": "Fernseher"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "براد",
+          "de": "Kühlschrank"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "غسالة",
+          "de": "Waschmaschine"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "لمبة",
+          "de": "Lampe"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "كمبيوتر",
+          "de": "Computer"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "مكيّف",
+          "de": "Klimaanlage"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-094",
+    "q": {
+      "ar": "حلو عربي مشهور",
+      "de": "Eine bekannte arabische Süßigkeit"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "كنافة",
+          "de": "Knafeh"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "بقلاوة",
+          "de": "Baklava"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "معمول",
+          "de": "Ma'moul"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "هريسة",
+          "de": "Basbousa"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "قطايف",
+          "de": "Qatayef"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-095",
+    "q": {
+      "ar": "شي بيعمله الطالب بالفرصة",
+      "de": "Etwas, das Schüler in der Pause machen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ياكل",
+          "de": "essen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "يلعب",
+          "de": "spielen"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "يحكي مع أصحابه",
+          "de": "mit Freunden reden"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يركض",
+          "de": "rennen"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "يشتري من الدكان",
+          "de": "am Kiosk kaufen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-096",
+    "q": {
+      "ar": "شي بتعمله لما تسمع خبر حلو",
+      "de": "Etwas, wenn man eine gute Nachricht hört"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تضحك",
+          "de": "lachen"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "تصرّخ من الفرحة",
+          "de": "vor Freude schreien"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تخبّر العيلة",
+          "de": "der Familie erzählen"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "تعانق حدا",
+          "de": "jemanden umarmen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "ترقص",
+          "de": "tanzen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-097",
+    "q": {
+      "ar": "شي بيكون مدوّر",
+      "de": "Etwas Rundes"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "طابة",
+          "de": "Ball"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "شمس",
+          "de": "Sonne"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "ساعة",
+          "de": "Uhr"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "صحن",
+          "de": "Teller"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "دولاب",
+          "de": "Rad"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "بيتزا",
+          "de": "Pizza"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-098",
+    "q": {
+      "ar": "شي بتعمله العروس قبل العرس",
+      "de": "Etwas, das die Braut vor der Hochzeit macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تلبس الفستان",
+          "de": "Kleid anziehen"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "تعمل شعرها",
+          "de": "Haare machen lassen"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "تعمل مكياج",
+          "de": "sich schminken"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "تتوتّر",
+          "de": "nervös sein"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تعمل حنّة",
+          "de": "Henna machen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-099",
+    "q": {
+      "ar": "شي بتلاقيه بالسوق",
+      "de": "Etwas, das man auf dem Markt findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "خضرة",
+          "de": "Gemüse"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "فواكه",
+          "de": "Obst"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "ناس",
+          "de": "Leute"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "بيّاعين",
+          "de": "Verkäufer"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "ملابس",
+          "de": "Kleidung"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-100",
+    "q": {
+      "ar": "شي بيعمله الناس عالتلفون الصبح",
+      "de": "Etwas, das Leute morgens am Handy machen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يقروا الرسائل",
+          "de": "Nachrichten lesen"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "يشوفوا الطقس",
+          "de": "Wetter checken"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يتفرّجوا عالسوشال",
+          "de": "Social Media"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يطفّوا المنبّه",
+          "de": "Wecker aus"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يشوفوا الأخبار",
+          "de": "Nachrichten schauen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-101",
+    "q": {
+      "ar": "شي بتعمله لما تكون جوعان كتير",
+      "de": "Etwas, das man bei großem Hunger macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تفتح البراد",
+          "de": "Kühlschrank öffnen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "تطلب أكل",
+          "de": "Essen bestellen"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "تطبخ",
+          "de": "kochen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تاكل سناك",
+          "de": "Snack essen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تعصّب",
+          "de": "schlecht gelaunt werden"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-102",
+    "q": {
+      "ar": "شي بيكون لونه أخضر",
+      "de": "Etwas Grünes"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "شجر",
+          "de": "Bäume"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "عشب",
+          "de": "Gras"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "خيار",
+          "de": "Gurke"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "ضفدع",
+          "de": "Frosch"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "إشارة خضرا",
+          "de": "grüne Ampel"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "نعنع",
+          "de": "Minze"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-103",
+    "q": {
+      "ar": "شي بيعمله الناس بالطيارة",
+      "de": "Etwas, das man im Flugzeug macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يناموا",
+          "de": "schlafen"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "يتفرّجوا أفلام",
+          "de": "Filme schauen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "ياكلوا",
+          "de": "essen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يطلّعوا من الشبّاك",
+          "de": "aus dem Fenster schauen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يقروا",
+          "de": "lesen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-104",
+    "q": {
+      "ar": "شي بتشتريه للبيت الجديد",
+      "de": "Etwas für die neue Wohnung"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "كنباية",
+          "de": "Sofa"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "تخت",
+          "de": "Bett"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "براد",
+          "de": "Kühlschrank"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "ستاير",
+          "de": "Vorhänge"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "صحون",
+          "de": "Geschirr"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "نباتات",
+          "de": "Pflanzen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-105",
+    "q": {
+      "ar": "شي بيعمل وجع راس",
+      "de": "Etwas, das Kopfschmerzen macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "صوت عالي",
+          "de": "Lärm"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "قلّة نوم",
+          "de": "Schlafmangel"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "الشغل",
+          "de": "Arbeit"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "الأولاد",
+          "de": "die Kinder"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "الشمس",
+          "de": "Sonne"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-106",
+    "q": {
+      "ar": "شي بتلاقيه بالخزانة",
+      "de": "Etwas, das man im Kleiderschrank findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ملابس",
+          "de": "Kleidung"
+        },
+        "points": 44
+      },
+      {
+        "text": {
+          "ar": "تعاليق",
+          "de": "Kleiderbügel"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "أحذية",
+          "de": "Schuhe"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "شراشف",
+          "de": "Bettwäsche"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "شنط",
+          "de": "Taschen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-107",
+    "q": {
+      "ar": "شي بيعمله الولد لما يرجع من المدرسة",
+      "de": "Etwas, das ein Kind nach der Schule macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ياكل",
+          "de": "essen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "يرمي الشنطة",
+          "de": "Schultasche hinwerfen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يلعب",
+          "de": "spielen"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "يعمل الوظيفة",
+          "de": "Hausaufgaben machen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "ينام",
+          "de": "schlafen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-108",
+    "q": {
+      "ar": "شي بيعمله الجد والجدة",
+      "de": "Etwas, das Oma und Opa machen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يحكوا قصص",
+          "de": "Geschichten erzählen"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "يعطوا حلو للأحفاد",
+          "de": "Enkeln Süßes geben"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "يشربوا شاي",
+          "de": "Tee trinken"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يتفرّجوا أخبار",
+          "de": "Nachrichten schauen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يزرعوا",
+          "de": "gärtnern"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-109",
+    "q": {
+      "ar": "شي بتعمله لما يرن الجرس",
+      "de": "Etwas, wenn es an der Tür klingelt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تفتح الباب",
+          "de": "Tür öffnen"
+        },
+        "points": 46
+      },
+      {
+        "text": {
+          "ar": "تسأل مين",
+          "de": "fragen wer da ist"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تشوف من العين السحرية",
+          "de": "durch den Spion schauen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "ترتّب بسرعة",
+          "de": "schnell aufräumen"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "تتخبّى",
+          "de": "sich verstecken"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-110",
+    "q": {
+      "ar": "شي بيكون تقيل",
+      "de": "Etwas Schweres"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "فيل",
+          "de": "Elefant"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "براد",
+          "de": "Kühlschrank"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "سيارة",
+          "de": "Auto"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "شنطة سفر",
+          "de": "Koffer"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "حجر",
+          "de": "Stein"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-111",
+    "q": {
+      "ar": "مكان فيه ناس كتير",
+      "de": "Ein Ort mit vielen Menschen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "السوق",
+          "de": "Markt"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "ملعب",
+          "de": "Stadion"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "مول",
+          "de": "Einkaufszentrum"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "مطار",
+          "de": "Flughafen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "عرس",
+          "de": "Hochzeit"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-112",
+    "q": {
+      "ar": "شي بتعمله لما تصحى متأخر",
+      "de": "Etwas, wenn man verschlafen hat"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تركض",
+          "de": "sich beeilen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "تفطر بالطريق",
+          "de": "unterwegs frühstücken"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "تتصل وتعتذر",
+          "de": "anrufen und entschuldigen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "تلبس بسرعة",
+          "de": "schnell anziehen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "ترجع تنام",
+          "de": "weiterschlafen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-113",
+    "q": {
+      "ar": "شي بيعمله الناس بالمول",
+      "de": "Etwas, das man im Einkaufszentrum macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يتسوّقوا",
+          "de": "einkaufen"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "ياكلوا",
+          "de": "essen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يتمشّوا",
+          "de": "bummeln"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يحضروا فيلم",
+          "de": "ins Kino gehen"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "يشربوا قهوة",
+          "de": "Kaffee trinken"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-114",
+    "q": {
+      "ar": "شي بتعمله قبل الامتحان",
+      "de": "Etwas vor einer Prüfung"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تدرس",
+          "de": "lernen"
+        },
+        "points": 46
+      },
+      {
+        "text": {
+          "ar": "تتوتّر",
+          "de": "nervös sein"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "ما تنام",
+          "de": "nicht schlafen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تشرب قهوة",
+          "de": "Kaffee trinken"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "تراجع مع صاحبك",
+          "de": "mit Freund wiederholen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-115",
+    "q": {
+      "ar": "شي بيخلّي الأطفال يبكوا",
+      "de": "Etwas, das Kinder zum Weinen bringt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "الجوع",
+          "de": "Hunger"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "يوقعوا",
+          "de": "hinfallen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "ما ياخدوا شي بدهم",
+          "de": "nicht bekommen, was sie wollen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "النعس",
+          "de": "Müdigkeit"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "الإبرة",
+          "de": "Spritze"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-116",
+    "q": {
+      "ar": "شي بتعمله بأول يوم بالشغل",
+      "de": "Etwas am ersten Arbeitstag"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تتعرّف عالزملا",
+          "de": "Kollegen kennenlernen"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "تلبس منيح",
+          "de": "sich schick machen"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "تتوتّر",
+          "de": "nervös sein"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "توصل بكير",
+          "de": "früh ankommen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تتعلّم",
+          "de": "lernen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-117",
+    "q": {
+      "ar": "أكلة فيها رز",
+      "de": "Ein Gericht mit Reis"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "كبسة",
+          "de": "Kabsa"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "مقلوبة",
+          "de": "Maqluba"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "منسف",
+          "de": "Mansaf"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "محشي",
+          "de": "gefülltes Gemüse"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "برياني",
+          "de": "Biryani"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-118",
+    "q": {
+      "ar": "شي بيعمله الناس عالبلكون",
+      "de": "Etwas, das man auf dem Balkon macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يشربوا قهوة",
+          "de": "Kaffee trinken"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "ينشروا الغسيل",
+          "de": "Wäsche aufhängen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "يقعدوا بالهوا",
+          "de": "frische Luft schnappen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يزرعوا",
+          "de": "Pflanzen gießen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يحكوا بالتلفون",
+          "de": "telefonieren"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-119",
+    "q": {
+      "ar": "شي ممكن تخسره بسهولة",
+      "de": "Etwas, das man leicht verliert"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "مفاتيح",
+          "de": "Schlüssel"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "جوال",
+          "de": "Handy"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "قلم",
+          "de": "Stift"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "نظارة",
+          "de": "Brille"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "مصاري",
+          "de": "Geld"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "مظلة",
+          "de": "Regenschirm"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-120",
+    "q": {
+      "ar": "شي بتشوفه بالشارع",
+      "de": "Etwas, das man auf der Straße sieht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "سيارات",
+          "de": "Autos"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "ناس",
+          "de": "Leute"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "إشارات",
+          "de": "Ampeln"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "محلات",
+          "de": "Geschäfte"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "قطط",
+          "de": "Katzen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-121",
+    "q": {
+      "ar": "شي بتحطه بالقهوة",
+      "de": "Etwas in den Kaffee"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "سكر",
+          "de": "Zucker"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "حليب",
+          "de": "Milch"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "هيل",
+          "de": "Kardamom"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "قرفة",
+          "de": "Zimt"
+        },
+        "points": 6
+      },
+      {
+        "text": {
+          "ar": "كريمة",
+          "de": "Sahne"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-122",
+    "q": {
+      "ar": "شي بيعمله الناس بالعطلة الصيفية",
+      "de": "Etwas in den Sommerferien"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يسافروا",
+          "de": "reisen"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "يسبحوا",
+          "de": "schwimmen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "يناموا كتير",
+          "de": "viel schlafen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يزوروا الأهل",
+          "de": "Familie besuchen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يشتغلوا",
+          "de": "jobben"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-123",
+    "q": {
+      "ar": "شي بيكون ناعم",
+      "de": "Etwas Weiches"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "مخدّة",
+          "de": "Kissen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "قطن",
+          "de": "Watte"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "بطانية",
+          "de": "Decke"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "قطة",
+          "de": "Katze"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "دبدوب",
+          "de": "Teddybär"
+        },
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "feud-124",
+    "q": {
+      "ar": "شي بتعمله لما تستنى الدكتور",
+      "de": "Etwas im Wartezimmer"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تلعب بالجوال",
+          "de": "am Handy spielen"
+        },
+        "points": 44
+      },
+      {
+        "text": {
+          "ar": "تقرا مجلة",
+          "de": "Zeitschrift lesen"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "تتأفف",
+          "de": "seufzen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "تحكي مع اللي جنبك",
+          "de": "mit dem Nachbarn reden"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "تنام",
+          "de": "dösen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-125",
+    "q": {
+      "ar": "شي بيعمل فوضى بالبيت",
+      "de": "Etwas, das Chaos zu Hause macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "الأولاد",
+          "de": "Kinder"
+        },
+        "points": 46
+      },
+      {
+        "text": {
+          "ar": "القطة",
+          "de": "Katze"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "الضيوف",
+          "de": "Gäste"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "الطبخ",
+          "de": "Kochen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "الحفلة",
+          "de": "Party"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-126",
+    "q": {
+      "ar": "شي بتعمله بالشتا بالبيت",
+      "de": "Etwas, das man im Winter zu Hause macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تشعل الصوبا",
+          "de": "Ofen anmachen"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "تتغطّى ببطانية",
+          "de": "Decke nehmen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تشرب شي سخن",
+          "de": "Heißes trinken"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "تتفرّج أفلام",
+          "de": "Filme schauen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تاكل كستنا",
+          "de": "Maronen essen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-127",
+    "q": {
+      "ar": "شي بيعمله الحارس بالمرمى",
+      "de": "Etwas, das der Torwart macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يمسك الطابة",
+          "de": "Ball fangen"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "ينطّ",
+          "de": "springen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يصرّخ عالدفاع",
+          "de": "Abwehr anschreien"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يشوط",
+          "de": "abschlagen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يوقع",
+          "de": "sich werfen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-128",
+    "q": {
+      "ar": "شي بيكون فيه سكر كتير",
+      "de": "Etwas mit viel Zucker"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "حلو",
+          "de": "Süßigkeiten"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "كولا",
+          "de": "Cola"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "كيك",
+          "de": "Kuchen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "عصير",
+          "de": "Saft"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "كنافة",
+          "de": "Knafeh"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "شاي عربي",
+          "de": "arabischer Tee"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-129",
+    "q": {
+      "ar": "شي بتشتريه بآخر لحظة",
+      "de": "Etwas, das man in letzter Minute kauft"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "هدية",
+          "de": "Geschenk"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "خبز",
+          "de": "Brot"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "حليب",
+          "de": "Milch"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "بطاقة",
+          "de": "Karte"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "ورد",
+          "de": "Blumen"
+        },
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "feud-130",
+    "q": {
+      "ar": "شي بيعمله الشيف بالمطبخ",
+      "de": "Etwas, das ein Koch macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يقطّع",
+          "de": "schneiden"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "يدوق",
+          "de": "abschmecken"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "يطبخ",
+          "de": "kochen"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "يصرّخ",
+          "de": "schreien"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يزيّن الصحن",
+          "de": "Teller anrichten"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-131",
+    "q": {
+      "ar": "شي بتحتاجه لتعمل كيك",
+      "de": "Etwas für einen Kuchen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "طحين",
+          "de": "Mehl"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "بيض",
+          "de": "Eier"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "سكر",
+          "de": "Zucker"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "حليب",
+          "de": "Milch"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "زبدة",
+          "de": "Butter"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-132",
+    "q": {
+      "ar": "شي بيعمله الناس بالمستشفى وهم زوار",
+      "de": "Etwas, das Besucher im Krankenhaus machen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يجيبوا ورد",
+          "de": "Blumen bringen"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "يجيبوا أكل",
+          "de": "Essen bringen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "يسلّموا",
+          "de": "grüßen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "يقعدوا ويحكوا",
+          "de": "sitzen und reden"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يتمنّوا الشفا",
+          "de": "gute Besserung wünschen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-133",
+    "q": {
+      "ar": "شي بيكون عنده أجنحة",
+      "de": "Etwas mit Flügeln"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "عصفور",
+          "de": "Vogel"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "طيارة",
+          "de": "Flugzeug"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "فراشة",
+          "de": "Schmetterling"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "نحلة",
+          "de": "Biene"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "دجاجة",
+          "de": "Huhn"
+        },
+        "points": 6
+      },
+      {
+        "text": {
+          "ar": "بطّة",
+          "de": "Ente"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-134",
+    "q": {
+      "ar": "شي بيعمله الواحد لما يتعب",
+      "de": "Etwas, das man macht, wenn man müde ist"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ينام",
+          "de": "schlafen"
+        },
+        "points": 46
+      },
+      {
+        "text": {
+          "ar": "يتثاوب",
+          "de": "gähnen"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يشرب قهوة",
+          "de": "Kaffee trinken"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يقعد",
+          "de": "sich hinsetzen"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "يتمطّط",
+          "de": "sich strecken"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-135",
+    "q": {
+      "ar": "شي بتلاقيه بالبحر",
+      "de": "Etwas, das man im Meer findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "سمك",
+          "de": "Fische"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "مي مالحة",
+          "de": "Salzwasser"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "صدف",
+          "de": "Muscheln"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "قناديل",
+          "de": "Quallen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "سفن",
+          "de": "Schiffe"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "مرجان",
+          "de": "Korallen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-136",
+    "q": {
+      "ar": "شي بتعمله بعيد ميلادك",
+      "de": "Etwas an deinem Geburtstag"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تطفي الشمع",
+          "de": "Kerzen auspusten"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "تفتح الهدايا",
+          "de": "Geschenke öffnen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تاكل كيك",
+          "de": "Kuchen essen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تحتفل مع أصحابك",
+          "de": "mit Freunden feiern"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تتمنّى أمنية",
+          "de": "sich etwas wünschen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-137",
+    "q": {
+      "ar": "شي بتخبّيه عن الأولاد",
+      "de": "Etwas, das man vor Kindern versteckt"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "الحلو",
+          "de": "Süßigkeiten"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "الهدايا",
+          "de": "Geschenke"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "الأدوية",
+          "de": "Medikamente"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "الجوال",
+          "de": "Handy"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "المقص",
+          "de": "Schere"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-138",
+    "q": {
+      "ar": "شي بيعمله الناس بالحديقة يوم الجمعة",
+      "de": "Etwas, das man am Wochenende im Park macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "شوي",
+          "de": "grillen"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "يلعبوا كرة",
+          "de": "Ball spielen"
+        },
+        "points": 20
+      },
+      {
+        "text": {
+          "ar": "يقعدوا عالعشب",
+          "de": "auf dem Rasen sitzen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يتمشّوا",
+          "de": "spazieren"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يركبوا بسكليت",
+          "de": "Rad fahren"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-139",
+    "q": {
+      "ar": "شي بيكون عنده أربع رجلين",
+      "de": "Etwas mit vier Beinen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "طاولة",
+          "de": "Tisch"
+        },
+        "points": 30
+      },
+      {
+        "text": {
+          "ar": "كرسي",
+          "de": "Stuhl"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "كلب",
+          "de": "Hund"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "قطة",
+          "de": "Katze"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "حصان",
+          "de": "Pferd"
+        },
+        "points": 8
+      },
+      {
+        "text": {
+          "ar": "تخت",
+          "de": "Bett"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-140",
+    "q": {
+      "ar": "شي بتعمله لما تشوف صاحب قديم",
+      "de": "Etwas, wenn man einen alten Freund trifft"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تعانقه",
+          "de": "umarmen"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "تسلّم عليه",
+          "de": "begrüßen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تعزمه على قهوة",
+          "de": "auf einen Kaffee einladen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "تتصوّر معه",
+          "de": "Foto machen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تاخد رقمه",
+          "de": "Nummer austauschen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-141",
+    "q": {
+      "ar": "شي بتعمله لما تلاقي مصاري بالأرض",
+      "de": "Etwas, wenn man Geld auf dem Boden findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تاخدهم",
+          "de": "nehmen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "تسأل لمين",
+          "de": "fragen, wem es gehört"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "تفرح",
+          "de": "sich freuen"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "تعطيهم لحدا محتاج",
+          "de": "jemandem geben, der es braucht"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تتركهم",
+          "de": "liegen lassen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-142",
+    "q": {
+      "ar": "شي بيعمله الناس برمضان",
+      "de": "Etwas, das man im Ramadan macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يصوموا",
+          "de": "fasten"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "يجتمعوا عالفطور",
+          "de": "zum Fastenbrechen treffen"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "ياكلوا حلو",
+          "de": "Süßes essen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يسهروا",
+          "de": "lange aufbleiben"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يتفرجوا مسلسلات",
+          "de": "Serien schauen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-143",
+    "q": {
+      "ar": "شي بيعمله السوّاق لما يعصّب",
+      "de": "Etwas, das ein wütender Autofahrer macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يزمّر",
+          "de": "hupen"
+        },
+        "points": 46
+      },
+      {
+        "text": {
+          "ar": "يصرّخ",
+          "de": "schreien"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "يسرع",
+          "de": "rasen"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يأشّر بإيده",
+          "de": "gestikulieren"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "يتأفف",
+          "de": "seufzen"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-144",
+    "q": {
+      "ar": "شي بيكون فيه جبنة",
+      "de": "Etwas mit Käse"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "بيتزا",
+          "de": "Pizza"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "سندويشة",
+          "de": "Sandwich"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "كنافة",
+          "de": "Knafeh"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "مناقيش",
+          "de": "Manakish"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "برغر",
+          "de": "Burger"
+        },
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "feud-145",
+    "q": {
+      "ar": "شي بيعمله المعلّم بالصف",
+      "de": "Etwas, das der Lehrer in der Klasse macht"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يشرح",
+          "de": "erklären"
+        },
+        "points": 40
+      },
+      {
+        "text": {
+          "ar": "يكتب عاللوح",
+          "de": "an die Tafel schreiben"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "يعطي وظيفة",
+          "de": "Hausaufgaben geben"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "يصرّخ",
+          "de": "schimpfen"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "يصحّح",
+          "de": "korrigieren"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-146",
+    "q": {
+      "ar": "شي بتعمله لما تحس بالبرد",
+      "de": "Etwas, wenn einem kalt ist"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "تلبس جاكيت",
+          "de": "Jacke anziehen"
+        },
+        "points": 38
+      },
+      {
+        "text": {
+          "ar": "تتغطّى",
+          "de": "sich zudecken"
+        },
+        "points": 24
+      },
+      {
+        "text": {
+          "ar": "تشرب شي سخن",
+          "de": "Heißes trinken"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "تفرك إيديك",
+          "de": "Hände reiben"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "تشعل الصوبا",
+          "de": "Heizung an"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-147",
+    "q": {
+      "ar": "شي بيعمله الناس بالعيد الصبح",
+      "de": "Etwas am Festmorgen"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "يلبسوا جديد",
+          "de": "Neues anziehen"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "يعايدوا عالأهل",
+          "de": "Familie besuchen"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "يفطروا سوا",
+          "de": "zusammen frühstücken"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "يعطوا عيديات",
+          "de": "Festgeld geben"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "ياكلوا معمول",
+          "de": "Ma'moul essen"
+        },
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "feud-148",
+    "q": {
+      "ar": "شي بيكون فيه مي",
+      "de": "Etwas mit Wasser"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "بحر",
+          "de": "Meer"
+        },
+        "points": 32
+      },
+      {
+        "text": {
+          "ar": "مسبح",
+          "de": "Schwimmbad"
+        },
+        "points": 22
+      },
+      {
+        "text": {
+          "ar": "كاسة",
+          "de": "Glas"
+        },
+        "points": 16
+      },
+      {
+        "text": {
+          "ar": "نهر",
+          "de": "Fluss"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "بانيو",
+          "de": "Badewanne"
+        },
+        "points": 10
+      },
+      {
+        "text": {
+          "ar": "غيمة",
+          "de": "Wolke"
+        },
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "feud-149",
+    "q": {
+      "ar": "شي بيصير بأول يوم من السنة الجديدة",
+      "de": "Etwas am Neujahrstag"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "ألعاب نارية",
+          "de": "Feuerwerk"
+        },
+        "points": 34
+      },
+      {
+        "text": {
+          "ar": "ناس بتعايد",
+          "de": "gute Wünsche"
+        },
+        "points": 26
+      },
+      {
+        "text": {
+          "ar": "نوم للظهر",
+          "de": "bis mittags schlafen"
+        },
+        "points": 18
+      },
+      {
+        "text": {
+          "ar": "قرارات جديدة",
+          "de": "gute Vorsätze"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "حفلة",
+          "de": "Party"
+        },
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "feud-150",
+    "q": {
+      "ar": "شي بتلاقيه بالتخت",
+      "de": "Etwas, das man im Bett findet"
+    },
+    "answers": [
+      {
+        "text": {
+          "ar": "مخدّة",
+          "de": "Kissen"
+        },
+        "points": 36
+      },
+      {
+        "text": {
+          "ar": "بطانية",
+          "de": "Decke"
+        },
+        "points": 28
+      },
+      {
+        "text": {
+          "ar": "شرشف",
+          "de": "Laken"
+        },
+        "points": 14
+      },
+      {
+        "text": {
+          "ar": "جوال",
+          "de": "Handy"
+        },
+        "points": 12
+      },
+      {
+        "text": {
+          "ar": "دبدوب",
+          "de": "Teddybär"
+        },
+        "points": 8
+      }
+    ]
+  }
+]

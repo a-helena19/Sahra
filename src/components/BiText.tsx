@@ -5,8 +5,8 @@ export type Bi = { ar: string; de: string };
 interface BiTextProps {
   ar: string;
   de: string;
-  /** Visual size preset. `card` = 36px Arabic / 24px German (spec). */
-  size?: 'sm' | 'md' | 'lg' | 'card';
+  /** Visual size preset. `card` = 36px Arabic / 24px German (spec); `huge` for Errate es. */
+  size?: 'sm' | 'md' | 'lg' | 'card' | 'huge';
   as?: ElementType;
   className?: string;
 }
@@ -16,6 +16,8 @@ const sizes = {
   md: { ar: 'text-xl', de: 'text-base' },
   lg: { ar: 'text-2xl', de: 'text-lg' },
   card: { ar: 'text-[36px] leading-tight', de: 'text-[24px] leading-snug' },
+  /** Errate es: readable from across the room. */
+  huge: { ar: 'text-[64px] leading-tight', de: 'text-[38px] leading-snug' },
 } as const;
 
 /** Arabic on top (RTL, larger), German underneath (LTR, slightly smaller). */

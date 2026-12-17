@@ -18,8 +18,7 @@ const GAME_NAMES = {
   mafia: 'مافيا',
   impostor: 'امبوستر',
   headsup: 'خمّنها',
-  whoAmong: 'مين فينا',
-  wouldYouRather: 'لو خيّروك',
+  feud: 'تحدّي الاستطلاع',
 } as const;
 
 export function ScoresScreen() {

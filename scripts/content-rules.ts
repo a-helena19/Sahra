@@ -1,4 +1,4 @@
-import type { CategoryFile } from '../src/data/schema';
+import type { CategoryFile, SurveyQuestion } from '../src/data/schema';
 
 export const MIN_WORDS_PER_CATEGORY = 50;
 
@@ -25,7 +25,10 @@ const BLOCKLIST_AR = ['خمر', 'بيرة', 'نبيذ', 'ويسكي', 'فودك�
 const BLOCKLIST_DE = ['bier', 'wein', 'alkohol', 'schnaps', 'wodka', 'whisky', 'betrunken', 'sekt'];
 
 export function blockedTerm(text: { ar: string; de: string }): string | null {
-  const arTokens = normalizeAr(text.ar).split(/[\s،,./-]+/);
+  // also without the article ال / وال / بال (e.g. «البيرة»)
+  const arTokens = normalizeAr(text.ar)
+    .split(/[\s،,./-]+/)
+    .flatMap((t) => [t, t.replace(/^(?:و|ب|ف|ل)?ال/, '')]);
   for (const b of BLOCKLIST_AR) if (arTokens.includes(normalizeAr(b))) return b;
   const deTokens = normalizeDe(text.de).split(/[\s,./-]+/);
   for (const b of BLOCKLIST_DE) if (deTokens.includes(b)) return b;
@@ -100,6 +103,44 @@ export function checkUniqueIds(file: string, items: { id: string }[]): Issue[] {
   for (const it of items) {
     if (seen.has(it.id)) issues.push({ file, message: `duplicate id "${it.id}"` });
     seen.add(it.id);
+  }
+  return issues;
+}
+
+export const MIN_SURVEY_QUESTIONS = 150;
+
+/** «تحدّي الاستطلاع» rules beyond the schema: ranked answers, a share of 100 people, no repeats. */
+export function checkSurvey(file: string, questions: SurveyQuestion[]): Issue[] {
+  const issues: Issue[] = [];
+  const add = (message: string) => issues.push({ file, message });
+  if (questions.length < MIN_SURVEY_QUESTIONS) {
+    add(`only ${questions.length} survey questions, need at least ${MIN_SURVEY_QUESTIONS}`);
+  }
+  issues.push(...checkUniqueIds(file, questions));
+  const seenQ = new Map<string, string>();
+  for (const q of questions) {
+    const where = `${q.id} (${q.q.ar})`;
+    const nq = normalizeAr(q.q.ar);
+    if (seenQ.has(nq)) add(`${where}: same question as ${seenQ.get(nq)}`);
+    seenQ.set(nq, q.id);
+    const bq = blockedTerm(q.q);
+    if (bq) add(`${where}: blocked term "${bq}"`);
+    const sum = q.answers.reduce((n, a) => n + a.points, 0);
+    if (sum > 100) add(`${where}: answers add up to ${sum} people, more than 100`);
+    const ar = new Set<string>();
+    const de = new Set<string>();
+    q.answers.forEach((a, i) => {
+      const prev = q.answers[i - 1];
+      if (prev && a.points > prev.points) add(`${where}: answer ${i + 1} has more points than answer ${i}`);
+      const na = normalizeAr(a.text.ar);
+      const nd = normalizeDe(a.text.de);
+      if (ar.has(na)) add(`${where}: Arabic answer "${a.text.ar}" twice`);
+      if (de.has(nd)) add(`${where}: German answer "${a.text.de}" twice`);
+      ar.add(na);
+      de.add(nd);
+      const b = blockedTerm(a.text);
+      if (b) add(`${where}: answer uses blocked term "${b}"`);
+    });
   }
   return issues;
 }

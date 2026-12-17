@@ -4,6 +4,7 @@ import { useGameStore } from '../../app/gameStore';
 import { useRoster } from '../../db/players';
 import { setSetting, useLoadedSettings } from '../../db/settings';
 import { CATEGORIES } from '../../data/words';
+import { CategoryPicker } from '../../components/CategoryPicker';
 import { Button, Field, Screen, Segmented, Stepper, Toggle, TopBar, StickyFooter } from '../../components/ui';
 import { maxImpostors, validateConfig } from './engine';
 import { startImpostorRound } from './start';
@@ -24,7 +25,6 @@ export function ImpostorSetup() {
   const c = { ...config, impostorCount: Math.min(config.impostorCount, max) };
   const error = validateConfig(n, c);
   const set = (patch: Partial<ImpostorConfig>) => setConfig({ ...c, ...patch });
-  const allSelected = c.categoryIds.length === CATEGORIES.length;
 
   async function begin() {
     setBusy(true);
@@ -52,37 +52,11 @@ export function ImpostorSetup() {
       </Field>
 
       <Field label="الفئات">
-        <button
-          type="button"
-          aria-pressed={allSelected}
-          onClick={() => set({ categoryIds: allSelected ? [] : CATEGORIES.map((x) => x.id) })}
-          className={`min-h-11 rounded-xl px-4 ${allSelected ? 'bg-accent font-bold text-black' : 'bg-surface-2'}`}
-        >
-          الكل
-        </button>
-        <div className="grid grid-cols-3 gap-2">
-          {CATEGORIES.map((cat) => {
-            const on = c.categoryIds.includes(cat.id);
-            return (
-              <button
-                key={cat.id}
-                type="button"
-                aria-pressed={on}
-                onClick={() =>
-                  set({
-                    categoryIds: on ? c.categoryIds.filter((x) => x !== cat.id) : [...c.categoryIds, cat.id],
-                  })
-                }
-                className={`flex min-h-20 flex-col items-center justify-center gap-1 rounded-xl p-1 text-center text-sm ${on ? 'bg-impostor/70 ring-2 ring-impostor' : 'bg-surface-2 opacity-60'}`}
-              >
-                <span className="text-2xl" aria-hidden>
-                  {cat.icon}
-                </span>
-                <span className="leading-tight">{cat.name.ar}</span>
-              </button>
-            );
-          })}
-        </div>
+        <CategoryPicker
+          value={c.categoryIds}
+          onChange={(categoryIds) => set({ categoryIds })}
+          activeClass="bg-impostor/70 ring-2 ring-impostor"
+        />
       </Field>
 
       <Field label="عدد الامبوسترز" hint={`من 1 حتى ${max}`}>

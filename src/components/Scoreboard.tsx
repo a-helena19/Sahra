@@ -1,8 +1,12 @@
+import { useState } from 'react';
 import type { Player, Session } from '../db/types';
 import { lastGains, ranking } from '../db/sessions';
 import { textOn } from '../features/players/colors';
 
-/** Ranking for the current evening with the latest gain next to each name; optional manual edit. */
+/**
+ * Ranking for the current evening with the latest gain next to each name; optional manual edit.
+ * While editing, rows keep their place so a fast second tap never lands on another player.
+ */
 export function Scoreboard({
   session,
   players,
@@ -17,9 +21,14 @@ export function Scoreboard({
   onAdjust?: (playerId: string, delta: number) => void;
 }) {
   const gains = lastGains(session);
-  const rows = ranking(session, playerIds).filter((r) => players[r.id]);
+  const sorted = ranking(session, playerIds).filter((r) => players[r.id]);
+  const [frozen, setFrozen] = useState<string[] | null>(null);
+  if (editable && !frozen) setFrozen(sorted.map((r) => r.id));
+  if (!editable && frozen) setFrozen(null);
+  const place = (id: string) => (frozen?.includes(id) ? frozen.indexOf(id) : Infinity);
+  const rows = frozen ? [...sorted].sort((a, b) => place(a.id) - place(b.id)) : sorted;
   // Competition ranking: equal scores share a place (1, 2, 2, 4).
-  const ranks = rows.map((r) => rows.findIndex((x) => x.score === r.score) + 1);
+  const ranks = rows.map((r) => sorted.findIndex((x) => x.score === r.score) + 1);
   return (
     <ol className="flex flex-col gap-2" data-testid="scoreboard">
       {rows.map((r, i) => {

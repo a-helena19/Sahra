@@ -63,6 +63,7 @@ test('Mafia (app narrator): full game with 12 players until a team wins', async 
       const panel = page.getByTestId('night-panel');
       await expect(panel).toBeVisible();
       const done = page.getByRole('button', { name: /^تم/ });
+      await expect(done).toBeDisabled(); // 5 s minimum, checked as soon as the panel opens
       const task = await panel.getAttribute('data-task');
       if (task === 'mafia') await pick(page, 'night-targets', victim);
       else if (task === 'doctor') {
@@ -90,7 +91,6 @@ test('Mafia (app narrator): full game with 12 players until a team wins', async 
           [...alive].find((n) => n !== name)!,
         );
       }
-      await expect(done).toBeDisabled(); // 5 s minimum
       await page.clock.fastForward(5000);
       await done.click();
     }

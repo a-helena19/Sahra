@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { blockedTerm, checkCategories, normalizeAr } from './content-rules';
+import {
+  blockedTerm,
+  checkCategories,
+  checkSurvey,
+  MIN_SURVEY_QUESTIONS,
+  normalizeAr,
+} from './content-rules';
 import type { CategoryFile } from '../src/data/schema';
 
 function makeCat(
@@ -82,5 +88,51 @@ describe('blockedTerm', () => {
   it('matches whole words only', () => {
     expect(blockedTerm({ ar: 'قهوة', de: 'Wein' })).toBe('wein');
     expect(blockedTerm({ ar: 'بكاء', de: 'weinen' })).toBeNull();
+  });
+
+  it('sees through the Arabic article', () => {
+    expect(blockedTerm({ ar: 'شربوا البيرة', de: 'x' })).toBe('بيرة');
+    expect(blockedTerm({ ar: 'والخمر', de: 'x' })).toBe('خمر');
+    expect(blockedTerm({ ar: 'الحليب', de: 'x' })).toBeNull();
+  });
+});
+
+describe('checkSurvey', () => {
+  const q = (i: number, answers = [40, 30, 20, 10]) => ({
+    id: `feud-${String(i).padStart(3, '0')}`,
+    q: { ar: `سؤال ${i}`, de: `Frage ${i}` },
+    answers: answers.map((points, j) => ({ text: { ar: `جواب${j}`, de: `Antwort${j}` }, points })),
+  });
+  const many = (n: number) => Array.from({ length: n }, (_, i) => q(i + 1));
+
+  it('accepts a valid set', () => {
+    expect(checkSurvey('f', many(MIN_SURVEY_QUESTIONS))).toEqual([]);
+  });
+
+  it('needs enough questions', () => {
+    expect(checkSurvey('f', many(3)).map((i) => i.message)).toEqual([expect.stringMatching(/only 3/)]);
+  });
+
+  it('rejects unsorted answers, more than 100 people and repeats', () => {
+    const bad = [
+      q(1, [10, 40, 20, 5]),
+      q(2, [60, 30, 10, 5]),
+      { ...q(3), answers: [...q(3).answers.slice(0, 3), q(3).answers[0]!] },
+      { ...q(4), q: q(1).q },
+      { ...q(5), q: { ar: 'سؤال عن البيرة', de: 'Frage' } },
+    ];
+    const msgs = checkSurvey('f', [
+      ...bad,
+      ...many(MIN_SURVEY_QUESTIONS).map((x, i) => ({
+        ...x,
+        id: `feud-${500 + i}`,
+        q: { ar: `س${i}`, de: `F${i}` },
+      })),
+    ]).map((i) => i.message);
+    expect(msgs.some((m) => m.includes('feud-001') && m.includes('more points'))).toBe(true);
+    expect(msgs.some((m) => m.includes('feud-002') && m.includes('105 people'))).toBe(true);
+    expect(msgs.some((m) => m.includes('feud-003') && m.includes('twice'))).toBe(true);
+    expect(msgs.some((m) => m.includes('feud-004') && m.includes('same question'))).toBe(true);
+    expect(msgs.some((m) => m.includes('feud-005') && m.includes('blocked'))).toBe(true);
   });
 });

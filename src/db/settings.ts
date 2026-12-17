@@ -2,6 +2,8 @@ import { useDbQuery } from './live';
 import { db } from './dexie';
 import type { ImpostorConfig } from '../features/impostor/types';
 import type { MafiaConfig } from '../features/mafia/types';
+import type { HeadsUpConfig } from '../features/headsup/types';
+import type { FeudConfig } from '../features/feud/types';
 
 export interface AppSettings {
   soundOn: boolean;
@@ -18,6 +20,11 @@ export interface AppSettings {
   /** Last Mafia setup and human narrator. */
   mafiaConfig: MafiaConfig | null;
   mafiaNarratorId: string | null;
+  /** Last Errate es setup. */
+  headsupConfig: HeadsUpConfig | null;
+  /** Last survey-duel setup and host. */
+  feudConfig: FeudConfig | null;
+  feudHostId: string | null;
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
@@ -31,6 +38,9 @@ export const DEFAULT_SETTINGS: AppSettings = {
   impostorLastCategory: null,
   mafiaConfig: null,
   mafiaNarratorId: null,
+  headsupConfig: null,
+  feudConfig: null,
+  feudHostId: null,
 };
 
 export async function getSetting<K extends keyof AppSettings>(key: K): Promise<AppSettings[K]> {
